@@ -29,6 +29,11 @@ export const EP35_OVERLAYS: Record<number, ClipOverlay[]> = {
   4: [
     {type: 'dua', mode: 'broken', from: 0.08, to: 1, pop: true, align: 'right', scale: 0.5, hideArabic: true, times: [0.129, 0.396, 0.634]},
   ],
+  // An extra sound at 9.2s is cut.
+  5: [
+    {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.11, to: 0.24},
+    {type: 'repeat', parts: [0.307, 0.545, 0.713], until: 1, align: 'right'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -60,6 +65,7 @@ export const EP35_CONFIG: ClipConfig = {
     2: [0.8, 8.0],
     3: [1.0, 9.0],
     4: [1.0, 9.3],
+    5: [0.9, 9.0],
     7: [3.8, 8.6],
   },
 };
