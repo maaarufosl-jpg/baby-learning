@@ -25,6 +25,10 @@ export const EP35_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'মানে, আমার স্বভাবও\nসুন্দর করে দাও!', from: 0.57, to: 0.88, top: 730},
     {type: 'footnote', text: 'মুসনাদে আহমাদ ৩৮২৩'},
   ],
+  // The Arabic is long, so the small panel shows the Bengali only, clear of Umayer's cap.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.08, to: 1, pop: true, align: 'right', scale: 0.5, hideArabic: true, times: [0.129, 0.396, 0.634]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -55,6 +59,7 @@ export const EP35_CONFIG: ClipConfig = {
   trim: {
     2: [0.8, 8.0],
     3: [1.0, 9.0],
+    4: [1.0, 9.3],
     7: [3.8, 8.6],
   },
 };
