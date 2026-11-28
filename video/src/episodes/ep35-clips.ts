@@ -34,6 +34,10 @@ export const EP35_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.11, to: 0.24},
     {type: 'repeat', parts: [0.307, 0.545, 0.713], until: 1, align: 'right'},
   ],
+  6: [
+    {type: 'say', who: 'umayer', text: 'আল্লাহুম্মা আনতা হাসসানতা খালকি,\nফাহাসসিন খুলুকি!', from: 0.17, to: 0.5, top: 830},
+    {type: 'say', who: 'safa', text: 'খুলুকি!', from: 0.54, to: 0.67, top: 880},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -66,6 +70,7 @@ export const EP35_CONFIG: ClipConfig = {
     3: [1.0, 9.0],
     4: [1.0, 9.3],
     5: [0.9, 9.0],
+    6: [1.4, 9.6],
     7: [3.8, 8.6],
   },
 };
