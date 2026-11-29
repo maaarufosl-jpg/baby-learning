@@ -25,9 +25,9 @@ export const EP35_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'মানে, আমার স্বভাবও\nসুন্দর করে দাও!', from: 0.57, to: 0.88, top: 730},
     {type: 'footnote', text: 'মুসনাদে আহমাদ ৩৮২৩'},
   ],
-  // The Arabic is long, so the small panel shows the Bengali only, clear of Umayer's cap.
+  // Regenerated clip; Gemini added a second Umayer on the right, so the _ready file is cropped to the left part (original in assets/scene-originals/ep35). The panel sits top left, clear of Ma's face.
   4: [
-    {type: 'dua', mode: 'broken', from: 0.08, to: 1, pop: true, align: 'right', scale: 0.5, hideArabic: true, times: [0.129, 0.396, 0.634]},
+    {type: 'dua', mode: 'broken', from: 0.08, to: 1, pop: true, align: 'left', scale: 0.5, hideArabic: true, times: [0.119, 0.347, 0.574]},
   ],
   // An extra sound at 9.2s is cut.
   5: [
@@ -68,7 +68,7 @@ export const EP35_CONFIG: ClipConfig = {
   trim: {
     2: [0.8, 8.0],
     3: [1.0, 9.0],
-    4: [1.0, 9.3],
+    4: [0.9, 8.6],
     5: [0.9, 9.0],
     6: [1.4, 9.6],
     7: [3.8, 8.6],
