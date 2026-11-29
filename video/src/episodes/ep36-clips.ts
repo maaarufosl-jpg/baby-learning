@@ -25,6 +25,10 @@ export const EP36_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'উনি বলেন আল্লাহু আকবার,\nআমরাও বলি আল্লাহু আকবার!', from: 0.47, to: 0.9, top: 730},
     {type: 'footnote', text: 'সহিহ বুখারি ৬১১, সহিহ মুসলিম ৩৮৩'},
   ],
+  // Ma and Umayer take turns; an extra sound after 8.9s is cut.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.08, to: 1, pop: true, align: 'right', times: [0.119, 0.545]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -55,6 +59,7 @@ export const EP36_CONFIG: ClipConfig = {
   trim: {
     2: [2.0, 9.7],
     3: [0.8, 9.2],
+    4: [0.9, 8.8],
     7: [3.8, 8.6],
   },
 };
