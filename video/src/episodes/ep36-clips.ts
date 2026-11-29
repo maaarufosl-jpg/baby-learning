@@ -19,6 +19,12 @@ export const EP36_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'শোনো, আজান হচ্ছে!', from: 0.46, to: 0.66, top: 880},
     {type: 'say', who: 'umayer', text: 'মা, আজান শুনলে কী করি?', from: 0.69, to: 0.95, top: 880},
   ],
+  // Bubbles sit higher so the source note below does not touch them.
+  3: [
+    {type: 'say', who: 'ammu', text: 'মুয়াজ্জিন যা বলেন,\nআমরাও তা বলি।', from: 0.11, to: 0.43, top: 730},
+    {type: 'say', who: 'ammu', text: 'উনি বলেন আল্লাহু আকবার,\nআমরাও বলি আল্লাহু আকবার!', from: 0.47, to: 0.9, top: 730},
+    {type: 'footnote', text: 'সহিহ বুখারি ৬১১, সহিহ মুসলিম ৩৮৩'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -48,6 +54,7 @@ export const EP36_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [2.0, 9.7],
+    3: [0.8, 9.2],
     7: [3.8, 8.6],
   },
 };
