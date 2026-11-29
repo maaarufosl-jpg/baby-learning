@@ -19,6 +19,12 @@ export const EP37_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'উফ! পচা বাতাস!', from: 0.32, to: 0.53, top: 880},
     {type: 'say', who: 'ammu', text: 'বাতাসকে বকতে নেই,\nবাতাস আল্লাহর হুকুমে চলে।', from: 0.57, to: 0.96, top: 780},
   ],
+  // Bubbles sit higher so the source note below does not touch them.
+  3: [
+    {type: 'say', who: 'ammu', text: 'জোরে বাতাস বইলে বলি,', from: 0.12, to: 0.33, top: 730},
+    {type: 'say', who: 'ammu', text: 'আল্লাহুম্মা ইন্নি আসআলুকা খাইরাহা,\nওয়া আউযুবিকা মিন শাররিহা।', from: 0.35, to: 0.86, top: 730},
+    {type: 'footnote', text: 'আবু দাউদ ৫০৯৭, ইবনে মাজাহ ৩৭২৭'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -48,6 +54,7 @@ export const EP37_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [1.0, 9.7],
+    3: [1.0, 8.8],
     7: [3.8, 8.6],
   },
 };
