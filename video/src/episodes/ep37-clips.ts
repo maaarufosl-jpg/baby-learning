@@ -25,6 +25,10 @@ export const EP37_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'আল্লাহুম্মা ইন্নি আসআলুকা খাইরাহা,\nওয়া আউযুবিকা মিন শাররিহা।', from: 0.35, to: 0.86, top: 730},
     {type: 'footnote', text: 'আবু দাউদ ৫০৯৭, ইবনে মাজাহ ৩৭২৭'},
   ],
+  // Ma starts speaking at once, so nothing is cut from the start; the small Bengali-only panel clears Umayer's cap.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0, to: 1, pop: true, align: 'right', scale: 0.5, hideArabic: true, times: [0.0, 0.505, 0.743]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -55,6 +59,7 @@ export const EP37_CONFIG: ClipConfig = {
   trim: {
     2: [1.0, 9.7],
     3: [1.0, 8.8],
+    4: [0, 9.7],
     7: [3.8, 8.6],
   },
 };
