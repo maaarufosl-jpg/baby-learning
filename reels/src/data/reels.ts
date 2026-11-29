@@ -1482,6 +1482,66 @@ export const reels: Reel[] = [
     ],
     unsure: ['পর্দায় অনুবাদে আয়াতের শেষ অংশ (নিশ্চয়ই আল্লাহ ক্ষমাশীল, পরম দয়ালু) ছোট রাখার জন্য বাদ দেওয়া হয়েছে; তিলাওয়াতে পুরো আয়াত আছে'],
   }),
+  geminiReel({
+    id: 'reel29',
+    theme: 'peach',
+    number: 29,
+    kind: 'ayah',
+    title: 'আমাদের রব সবচেয়ে মহান',
+    parts: [
+      {lines: [{style: 'title', text: 'সবচেয়ে মহান কে?'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى'},
+          {style: 'source', text: 'সূরা আল-আ\'লা, আয়াত ১', delay: 1.5},
+        ],
+        // the whole ayah
+        quran: {ref: '87:1'},
+      },
+      {
+        lines: [
+          {style: 'body', text: 'তোমার মহান রবের নামের পবিত্রতা ঘোষণা করো।'},
+          {style: 'note', text: 'তাই এসো বলি: সুবহানাল্লাহ', delay: 1.5},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'snow-peaks',
+        sound: 'mountain-wind',
+        look: 'সূর্যোদয়ের সোনালি আলোয় বরফঢাকা উঁচু পাহাড়ের সারি',
+        voice: 'সবচেয়ে মহান কে, জানো?',
+        prompt: veoVoice('A row of tall snowy mountain peaks lit by warm golden sunrise light, with a clear pale sky above.', 'soft high mountain wind', 'সবচেয়ে মহান কে, জানো?'),
+        tint: ['#F6CBA8', '#5E4A5A'],
+      },
+      {
+        art: 'clouds-valley',
+        sound: 'wind',
+        look: 'বিশাল আকাশে ধীরে ভেসে চলা গোলাপি-কমলা মেঘ (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('Soft pink and orange clouds drifting slowly high in a vast open sky at sunset, seen from above the clouds, very calm.', 'a very soft high wind'),
+        tint: ['#F4B9A0', '#6A4E6E'],
+      },
+      {
+        art: 'misty-lake',
+        sound: 'water',
+        look: 'ভোরের হালকা রঙ প্রতিফলিত শান্ত হ্রদ',
+        voice: 'আমাদের রব আল্লাহ সবচেয়ে মহান। তাই এসো বলি, সুবহানাল্লাহ।',
+        prompt: veoVoice('A calm lake perfectly reflecting a soft pastel peach and lilac sunrise sky, with tiny gentle ripples and light mist on the water.', 'tiny gentle ripples of water', 'আমাদের রব আল্লাহ সবচেয়ে মহান। তাই এসো বলি, সুবহানাল্লাহ।'),
+        tint: ['#F7D2B6', '#5C5A7A'],
+      },
+    ],
+    sources: ['সূরা আল-আ\'লা ৮৭:১ — سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى'],
+    checklist: [
+      'আরবি ও হরকত মুসহাফের সাথে মিলানো: سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى',
+      'অনুবাদ: তোমার সর্বোচ্চ (মহান) রবের নামের পবিত্রতা ঘোষণা করো।',
+      'বাচ্চাদের জন্য শিক্ষা ("তাই এসো বলি: সুবহানাল্লাহ") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ ঠিক কথাগুলো ঠিক উচ্চারণে বলেছে কি না',
+      'সূত্র: সূরা আল-আ\'লা, আয়াত ১',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['"الْأَعْلَى" অর্থ "সর্বোচ্চ"; বাচ্চাদের জন্য সহজ করে "মহান" লেখা হয়েছে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();

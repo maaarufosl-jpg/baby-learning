@@ -674,5 +674,13 @@
         "soundEnd": 8.1
       }
     }
+  },
+  "reel29": {
+    "audio": {
+      "2-1": {
+        "file": "audio/reel29/q2-1.mp3",
+        "seconds": 4.1
+      }
+    }
   }
 }
