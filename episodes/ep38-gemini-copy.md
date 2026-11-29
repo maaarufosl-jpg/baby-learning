@@ -77,7 +77,7 @@ Characters: Umayer, a 4-year-old Bangladeshi boy with big warm brown eyes, rosy 
 
 Setting: a cozy, bright Bangladeshi living room in the morning: a soft patterned rug, a few round floor cushions, a low wooden table, a sofa with a pale yellow cover, sunlight through a window, cream walls. Warm and safe. No blood or injuries are ever shown.
 
-Action: Little Safa gently bumps her hand on the edge of the low wooden table and makes a small sad face. Umayer comes to her, kindly places her tiny hand on the spot and puts his hand over it, and says the word. Safa repeats it in her tiny voice, then smiles, and Umayer gives her a gentle hug.
+Action: Little Safa gently bumps her hand on the edge of the low wooden table and makes a small sad face. Umayer comes to her, kindly puts his hand gently over her bumped hand, and says the word. Safa repeats it in her tiny voice, then smiles, and Umayer gives her a gentle hug.
 
 Dialogue: Umayer, kindly, in Bengali: "সাফা, বলো, বিসমিল্লাহ!" Safa, tiny sweet voice: "বিসমিল্লাহ!"
 ```
