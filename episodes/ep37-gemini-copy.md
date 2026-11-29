@@ -75,7 +75,7 @@ Characters: Umayer, a 4-year-old Bangladeshi boy with big warm brown eyes, rosy 
 
 Setting: a Bangladeshi apartment balcony in the afternoon: a white railing, green potted plants whose leaves sway in the wind, a small low wooden stool, and a wide soft gray-blue cloudy sky beyond the railing. Breezy but safe and calm.
 
-Action: Umayer and little Safa stand side by side on the balcony holding hands, while the wind gently sways the plants and flutters the edge of Safa's hijab. Umayer raises his small hands and says the words calmly, and Safa raises her tiny hands too and says one word in her tiny voice. Then they smile at each other, unafraid.
+Action: Umayer and little Safa stand side by side on the balcony, while the wind gently sways the plants and flutters the edge of Safa's hijab. They both raise their small hands in dua. Umayer says the words calmly, and Safa says one word in her tiny voice. Then they smile at each other, unafraid.
 
 Dialogue: Umayer, calmly, in Bengali: "আল্লাহুম্মা ইন্নি আসআলুকা খাইরাহা, ওয়া আউযুবিকা মিন শাররিহা!" Safa, tiny sweet voice: "আমিন!"
 ```
