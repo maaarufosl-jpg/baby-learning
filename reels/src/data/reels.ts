@@ -1542,6 +1542,66 @@ export const reels: Reel[] = [
     ],
     unsure: ['"الْأَعْلَى" অর্থ "সর্বোচ্চ"; বাচ্চাদের জন্য সহজ করে "মহান" লেখা হয়েছে'],
   }),
+  geminiReel({
+    id: 'reel30',
+    theme: 'teal',
+    number: 30,
+    kind: 'dua',
+    title: 'মাফ ও দয়া চাওয়ার দোয়া',
+    parts: [
+      {lines: [{style: 'title', text: 'একটা ছোট্ট দোয়া শিখি'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'وَقُل رَّبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ'},
+          {style: 'source', text: 'সূরা আল-মুমিনুন, আয়াত ১১৮', delay: 2},
+        ],
+        // the whole ayah
+        quran: {ref: '23:118'},
+      },
+      {
+        lines: [
+          {style: 'body', text: 'বলো: হে আমার রব, মাফ করো, দয়া করো। তুমিই সবচেয়ে বড় দয়ালু।'},
+          {style: 'note', text: 'প্রতিদিন এই দোয়াটা পড়ি', delay: 1.5},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'lotus-pond',
+        sound: 'rain',
+        look: 'শান্ত সবুজ পুকুরে পদ্মপাতার ওপর হালকা বৃষ্টি',
+        voice: 'এসো, আল্লাহর কাছে চাওয়ার একটা ছোট্ট দোয়া শিখি।',
+        prompt: veoVoice('Gentle rain falling on a calm green pond covered with round lily pads, small rings spreading softly on the water.', 'soft gentle rain on water', 'এসো, আল্লাহর কাছে চাওয়ার একটা ছোট্ট দোয়া শিখি।'),
+        tint: ['#8FCFC4', '#24524E'],
+      },
+      {
+        art: 'sea-moon',
+        sound: 'waves',
+        look: 'শান্ত সাগরের ওপর মেঘ ভেদ করে নামা রোদের রেখা (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('Soft rays of sunlight breaking through clouds and shining down on a quiet, calm sea, very peaceful and wide.', 'very soft distant waves'),
+        tint: ['#A7D8D6', '#2B4E5E'],
+      },
+      {
+        art: 'white-blossom',
+        sound: 'wind',
+        look: 'ভোরের নরম আলোয় শিশিরভেজা সাদা জুঁই ফুল',
+        voice: 'আল্লাহ সবচেয়ে বড় দয়ালু। তাই এসো, প্রতিদিন এই দোয়াটা পড়ি।',
+        prompt: veoVoice('Small white jasmine flowers with tiny dewdrops on green leaves, glowing in soft early morning light, moving very gently.', 'quiet fresh morning air and a light breeze', 'আল্লাহ সবচেয়ে বড় দয়ালু। তাই এসো, প্রতিদিন এই দোয়াটা পড়ি।'),
+        tint: ['#D6EFE8', '#3E6A5E'],
+      },
+    ],
+    sources: ['সূরা আল-মুমিনুন ২৩:১১৮ — وَقُل رَّبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ'],
+    checklist: [
+      'আরবি ও হরকত মুসহাফের সাথে মিলানো: وَقُل رَّبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ',
+      'অনুবাদ: আর বলো, হে আমার রব, ক্ষমা করো ও দয়া করো, আর তুমিই শ্রেষ্ঠ দয়ালু।',
+      'বাচ্চাদের জন্য সহজ অনুবাদ ("মাফ করো, দয়া করো; তুমিই সবচেয়ে বড় দয়ালু") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ ঠিক কথাগুলো ঠিক উচ্চারণে বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-মুমিনুন, আয়াত ১১৮',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, ব্যাঙ, পোকা, লেখা বা মিউজিক নেই',
+    ],
+    unsure: [],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
