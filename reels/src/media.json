@@ -621,7 +621,7 @@
       "3": {
         "file": "clips/reel26/_ready/scene3.mp4",
         "seconds": 10.1,
-        "soundEnd": 7
+        "soundEnd": 6.8
       }
     }
   },
@@ -646,7 +646,7 @@
       "3": {
         "file": "clips/reel27/_ready/scene3.mp4",
         "seconds": 10.1,
-        "soundEnd": 8.3
+        "soundEnd": 7.9
       }
     }
   },
@@ -671,7 +671,7 @@
       "3": {
         "file": "clips/reel28/_ready/scene3.mp4",
         "seconds": 10.1,
-        "soundEnd": 8.1
+        "soundEnd": 7.8
       }
     }
   },
@@ -686,7 +686,7 @@
       "1": {
         "file": "clips/reel29/_ready/scene1.mp4",
         "seconds": 10.1,
-        "soundEnd": 10
+        "soundEnd": 3.8
       },
       "2": {
         "file": "clips/reel29/_ready/scene2.mp4",
@@ -696,7 +696,7 @@
       "3": {
         "file": "clips/reel29/_ready/scene3.mp4",
         "seconds": 10.1,
-        "soundEnd": 8.2
+        "soundEnd": 8.1
       }
     }
   }
