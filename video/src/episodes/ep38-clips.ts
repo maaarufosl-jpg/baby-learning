@@ -19,6 +19,11 @@ export const EP38_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'উফ, মা, ব্যথা!', from: 0.41, to: 0.63, top: 880},
     {type: 'say', who: 'ammu', text: 'আসো সোনা,\nব্যথার জায়গায় হাত রাখো।', from: 0.72, to: 0.94, top: 780},
   ],
+  // The bubble sits higher so the source note below does not touch it.
+  3: [
+    {type: 'say', who: 'ammu', text: 'ব্যথার জায়গায় হাত রেখে\nপ্রথমে তিনবার বলি, বিসমিল্লাহ।', from: 0.17, to: 0.7, top: 730},
+    {type: 'footnote', text: 'সহিহ মুসলিম ২২০২'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   9: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -48,6 +53,7 @@ export const EP38_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [0.5, 9.5],
+    3: [1.4, 7.2],
     9: [3.8, 8.6],
   },
 };
