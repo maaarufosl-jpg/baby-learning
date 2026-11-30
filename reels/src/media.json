@@ -706,6 +706,13 @@
         "file": "audio/reel30/q2-1.mp3",
         "seconds": 10.27
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel30/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 4.9
+      }
     }
   }
 }
