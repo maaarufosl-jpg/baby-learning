@@ -19,6 +19,12 @@ export const EP39_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'আদহাকাল্লাহু সিন্নাকা!', from: 0.52, to: 0.72, top: 880},
     {type: 'say', who: 'umayer', text: 'মা, এটা কী বললে?', from: 0.75, to: 0.95, top: 880},
   ],
+  // Bubbles sit higher so the source note below does not touch them.
+  3: [
+    {type: 'say', who: 'ammu', text: 'কেউ হাসলে বলি,\nআদহাকাল্লাহু সিন্নাকা।', from: 0.13, to: 0.48, top: 730},
+    {type: 'say', who: 'ammu', text: 'মানে, আল্লাহ তোমাকে\nসবসময় হাসিখুশি রাখুন!', from: 0.5, to: 0.82, top: 730},
+    {type: 'footnote', text: 'সহিহ বুখারি ৩২৯৪'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -48,6 +54,7 @@ export const EP39_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [1.0, 9.6],
+    3: [1.0, 8.6],
     7: [3.8, 8.6],
   },
 };
