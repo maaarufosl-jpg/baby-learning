@@ -91,3 +91,19 @@ Pronunciation: Umayer must say the Arabic words clearly and completely, exactly 
 
 Dialogue: Umayer, lovingly, in Bengali: "সাফা, আদহাকাল্লাহু সিন্নাকি!" Safa, tiny sweet voice: "আমিন!"
 ```
+
+## দৃশ্য ৫ (নতুন, সাফাসহ): এবার তুমি বলো
+
+```
+8-second video, high-quality 3D animated family film style for toddlers, soft warm light, cute characters with natural proportions and five fingers on each hand. Soft natural sounds only, no music, no text, letters, names or subtitles anywhere on screen.
+
+Characters: Umayer, a 4-year-old Bangladeshi boy with big warm brown eyes, rosy cheeks, short dark brown hair, a white crocheted prayer cap, a light sky-blue knee-length panjabi, white pajama trousers and brown sandals; Safa, Umayer's 2-year-old little sister with a round chubby face and big brown eyes, wearing a white under-cap and a soft pink hijab fully covering her hair, ears and neck with a small white flower clip, a light yellow frock with tiny white dots, white leggings and pink shoes.
+
+Setting: a plain soft pastel peach background with gently floating light circles.
+
+Action: Umayer stands on the left side of the frame and little Safa on the right side, both smiling and looking straight at the camera. Umayer invites the viewer to speak with him and pauses with a nod after each part, while Safa nods along happily and claps her tiny hands softly after each part without speaking. Keep the middle and the top of the frame empty.
+
+Pronunciation: the Arabic words must be said clearly and completely, exactly as written: "Adhakallahu sinnaka". Do not replace them with any other words.
+
+Dialogue: Umayer, cheerful and slow, in Bengali: "এবার তুমি বলো! আদহাকাল্লাহু... সিন্নাকা!"
+```
