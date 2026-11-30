@@ -25,6 +25,11 @@ export const EP39_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'মানে, আল্লাহ তোমাকে\nসবসময় হাসিখুশি রাখুন!', from: 0.5, to: 0.82, top: 730},
     {type: 'footnote', text: 'সহিহ বুখারি ৩২৯৪'},
   ],
+  // Two parts in turns, a happy laugh, then both say it together.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.07, to: 0.78, pop: true, align: 'right', scale: 0.48, times: [0.099, 0.347]},
+    {type: 'dua', mode: 'full', from: 0.78, showMeaning: true, pop: false, align: 'right', scale: 0.48},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -55,6 +60,7 @@ export const EP39_CONFIG: ClipConfig = {
   trim: {
     2: [1.0, 9.6],
     3: [1.0, 8.6],
+    4: [0.7, 9.9],
     7: [3.8, 8.6],
   },
 };
