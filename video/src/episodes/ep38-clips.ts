@@ -24,6 +24,10 @@ export const EP38_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'ব্যথার জায়গায় হাত রেখে\nপ্রথমে তিনবার বলি, বিসমিল্লাহ।', from: 0.17, to: 0.7, top: 730},
     {type: 'footnote', text: 'সহিহ মুসলিম ২২০২'},
   ],
+  // Ma and Umayer say it three times in turns; extra sounds after 8.3s are cut.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.11, to: 1, pop: true, align: 'right', scale: 0.45, times: [0.139, 0.347, 0.564]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   9: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -54,6 +58,7 @@ export const EP38_CONFIG: ClipConfig = {
   trim: {
     2: [0.5, 9.5],
     3: [1.4, 7.2],
+    4: [1.1, 8.1],
     9: [3.8, 8.6],
   },
 };
