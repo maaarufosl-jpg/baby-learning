@@ -98,8 +98,9 @@ const Window: React.FC<{frames: number; from?: number; to?: number; children: Re
   );
 };
 
-const RepeatOverlay: React.FC<{frames: number; parts: number[]; until?: number; align?: 'center' | 'right' | 'left'; scale?: number}> = ({frames, parts, until = 1, align, scale}) => {
+const RepeatOverlay: React.FC<{frames: number; parts: number[]; until?: number; align?: 'center' | 'right' | 'left'; scale?: number; second?: boolean}> = ({frames, parts, until = 1, align, scale, second}) => {
   const cfg = useCfg();
+  const dua = (second && cfg.dua2) || cfg.dua;
   const frame = useCurrentFrame();
   const {width, height} = useVideoConfig();
   const layout = getLayout(width, height);
@@ -113,7 +114,7 @@ const RepeatOverlay: React.FC<{frames: number; parts: number[]; until?: number; 
   return (
     <>
       <Compact align={align} scale={scale}>
-        <DuaPanel dua={cfg.dua} display={{mode: 'full', highlightPart: active >= 0 ? active : undefined}} layout={layout} beatFrames={frames} hasSpeech={false} animateIn />
+        <DuaPanel dua={dua} display={{mode: 'full', highlightPart: active >= 0 ? active : undefined}} layout={layout} beatFrames={frames} hasSpeech={false} animateIn />
       </Compact>
       {silenceTo > silenceFrom && (
         <Sequence from={silenceFrom} durationInFrames={silenceTo - silenceFrom} layout="none">
@@ -125,8 +126,9 @@ const RepeatOverlay: React.FC<{frames: number; parts: number[]; until?: number; 
 };
 
 /** Lights up one syllable after another at given moments (fractions of the scene). */
-const TimedSyllables: React.FC<{frames: number; times: number[]; align?: 'center' | 'right' | 'left'; pop: boolean; scale?: number; hideArabic?: boolean}> = ({frames, times, align, pop, scale, hideArabic}) => {
+const TimedSyllables: React.FC<{frames: number; times: number[]; align?: 'center' | 'right' | 'left'; pop: boolean; scale?: number; hideArabic?: boolean; second?: boolean}> = ({frames, times, align, pop, scale, hideArabic, second}) => {
   const cfg = useCfg();
+  const dua = (second && cfg.dua2) || cfg.dua;
   const frame = useCurrentFrame();
   const {width, height} = useVideoConfig();
   const layout = getLayout(width, height);
@@ -134,7 +136,7 @@ const TimedSyllables: React.FC<{frames: number; times: number[]; align?: 'center
   const active = starts.reduce((acc, s, i) => (frame >= s ? i : acc), -1);
   return (
     <Compact align={align} scale={scale}>
-      <DuaPanel dua={cfg.dua} display={{mode: 'full', highlightPart: active >= 0 ? active : undefined, hideArabic}} layout={layout} beatFrames={frames} hasSpeech={false} animateIn={pop} />
+      <DuaPanel dua={dua} display={{mode: 'full', highlightPart: active >= 0 ? active : undefined, hideArabic}} layout={layout} beatFrames={frames} hasSpeech={false} animateIn={pop} />
     </Compact>
   );
 };
@@ -187,14 +189,14 @@ const Overlay: React.FC<{o: ClipOverlay; frames: number}> = ({o, frames}) => {
       if (o.mode === 'broken' && o.times)
         return (
           <Window frames={frames} from={o.from} to={o.to}>
-            <TimedSyllables frames={frames} times={o.times.map((t) => t - (o.from ?? 0))} align={o.align} pop={o.pop ?? (o.from ?? 0) < 0.1} scale={o.scale} hideArabic={o.hideArabic} />
+            <TimedSyllables frames={frames} times={o.times.map((t) => t - (o.from ?? 0))} align={o.align} pop={o.pop ?? (o.from ?? 0) < 0.1} scale={o.scale} hideArabic={o.hideArabic} second={o.second} />
           </Window>
         );
       return (
         <Window frames={frames} from={o.from} to={o.to}>
           <Compact align={o.align} scale={o.scale}>
             <DuaPanel
-              dua={cfg.dua}
+              dua={(o.second && cfg.dua2) || cfg.dua}
               display={{mode: o.mode, showMeaning: o.showMeaning, hideArabic: o.hideArabic}}
               layout={layout}
               beatFrames={Math.round(((o.to ?? 1) - (o.from ?? 0)) * frames)}
@@ -205,7 +207,7 @@ const Overlay: React.FC<{o: ClipOverlay; frames: number}> = ({o, frames}) => {
         </Window>
       );
     case 'repeat':
-      return <RepeatOverlay frames={frames} parts={o.parts} until={o.until} align={o.align} scale={o.scale} />;
+      return <RepeatOverlay frames={frames} parts={o.parts} until={o.until} align={o.align} scale={o.scale} second={o.second} />;
     case 'star':
       return (
         <Window frames={frames} from={o.at} to={Math.min(1, o.at + 0.35)}>
@@ -237,7 +239,7 @@ const Overlay: React.FC<{o: ClipOverlay; frames: number}> = ({o, frames}) => {
     case 'card':
       return (
         <Window frames={frames} from={o.from}>
-          <DuaPanel dua={cfg.dua} display={{mode: 'card'}} layout={layout.portrait ? layout : {...layout, cardCenterX: 1470, cardW: 780}} beatFrames={frames} hasSpeech={false} animateIn />
+          <DuaPanel dua={(o.second && cfg.dua2) || cfg.dua} display={{mode: 'card'}} layout={layout.portrait ? layout : {...layout, cardCenterX: 1470, cardW: 780}} beatFrames={frames} hasSpeech={false} animateIn />
         </Window>
       );
   }

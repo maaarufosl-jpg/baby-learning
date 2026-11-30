@@ -20,11 +20,13 @@ export type ClipOverlay =
       scale?: number;
       /** For 'broken': leave out the Arabic line, so a long dua's panel stays short. */
       hideArabic?: boolean;
+      /** Show the episode's second dua (`dua2`) instead of the main one. */
+      second?: boolean;
     }
-  | {type: 'repeat'; parts: number[]; until?: number; align?: 'center' | 'right' | 'left'; /** Panel size, 0.62 by default. */ scale?: number}
+  | {type: 'repeat'; parts: number[]; until?: number; align?: 'center' | 'right' | 'left'; /** Panel size, 0.62 by default. */ scale?: number; /** Use `dua2`. */ second?: boolean}
   | {type: 'star'; at: number}
   | {type: 'footnote'; text: string}
-  | {type: 'card'; from: number}
+  | {type: 'card'; from: number; /** Use `dua2`. */ second?: boolean}
   | {type: 'question'; from: number; x?: number; y?: number}
   | {type: 'recap'; from: number; to: number}
   | {type: 'say'; who: CharacterId | 'narrator' | 'everyone'; text: string; from: number; to: number; label?: string; top?: number};
@@ -35,6 +37,8 @@ export type ClipConfig = {
   number: number;
   title: string;
   dua: Dua;
+  /** A second dua taught in the same episode, picked by overlays with `second: true`. */
+  dua2?: Dua;
   /** Previous episode's dua, shown as a short reminder. */
   previousDua?: Dua;
   sceneCount: number;
