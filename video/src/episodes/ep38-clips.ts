@@ -37,10 +37,19 @@ export const EP38_OVERLAYS: Record<number, ClipOverlay[]> = {
   6: [
     {type: 'dua', mode: 'broken', second: true, from: 0, to: 1, pop: true, align: 'right', scale: 0.5, hideArabic: true, times: [0.01, 0.366, 0.713]},
   ],
+  // Gemini added soft music here; the voice was separated out and the music dropped (original in assets/scene-originals/ep38).
+  7: [
+    {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.02, to: 0.18},
+    {type: 'repeat', second: true, parts: [0.218, 0.545, 0.802], until: 1, align: 'right'},
+  ],
+  8: [
+    {type: 'say', who: 'umayer', text: 'সাফা, বলো, বিসমিল্লাহ!', from: 0.31, to: 0.53, top: 880},
+    {type: 'say', who: 'safa', text: 'বিসমিল্লাহ!', from: 0.54, to: 0.69, top: 880},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   9: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
-    {type: 'card', from: 0.38},
+    {type: 'card', from: 0.38, second: true},
   ],
 };
 
@@ -77,6 +86,8 @@ export const EP38_CONFIG: ClipConfig = {
     4: [1.1, 8.1],
     5: [0.9, 8.3],
     6: [0, 10.0],
+    7: [0, 9.6],
+    8: [0.3, 9.6],
     9: [3.8, 8.6],
   },
 };
