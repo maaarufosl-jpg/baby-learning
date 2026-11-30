@@ -28,6 +28,11 @@ export const EP38_OVERLAYS: Record<number, ClipOverlay[]> = {
   4: [
     {type: 'dua', mode: 'broken', from: 0.11, to: 1, pop: true, align: 'right', scale: 0.45, times: [0.139, 0.347, 0.564]},
   ],
+  // Ma teaches the second dua; a sound after 8.6s is cut.
+  5: [
+    {type: 'say', who: 'ammu', text: 'তারপর সাতবার বলি,', from: 0.11, to: 0.31, top: 880},
+    {type: 'say', who: 'ammu', text: 'আউযু বিল্লাহি ওয়া কুদরাতিহি,\nমিন শাররি মা আজিদু, ওয়া উহাযির।', from: 0.32, to: 0.81, top: 780},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   9: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -59,6 +64,7 @@ export const EP38_CONFIG: ClipConfig = {
     2: [0.5, 9.5],
     3: [1.4, 7.2],
     4: [1.1, 8.1],
+    5: [0.9, 8.3],
     9: [3.8, 8.6],
   },
 };
