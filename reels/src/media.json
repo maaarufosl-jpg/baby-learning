@@ -713,6 +713,11 @@
         "seconds": 10.1,
         "soundEnd": 4.9
       },
+      "2": {
+        "file": "clips/reel30/_ready/scene2.mp4",
+        "seconds": 10.1,
+        "soundEnd": 10
+      },
       "3": {
         "file": "clips/reel30/_ready/scene3.mp4",
         "seconds": 10.1,
