@@ -83,7 +83,7 @@ Characters: Umayer, a 4-year-old Bangladeshi boy with big warm brown eyes, rosy 
 
 Setting: a bright, cozy Bangladeshi living room in the morning: a sofa with a pale yellow cover, a soft patterned rug, a low wooden table, a small open travel bag on the rug, sunlight through a window with white curtains, cream walls. Happy and cheerful.
 
-Action: Umayer and little Safa happily put a few small clothes and a teddy bear into the open travel bag on the rug. Umayer stops, smiles, and says the words joyfully. Safa claps her hands and says one word in her tiny voice, and they both giggle.
+Action: Umayer and little Safa happily put a few small folded clothes and a little red ball into the open travel bag on the rug. Umayer stops, smiles, and says the words joyfully. Safa claps her hands and says one word in her tiny voice, and they both giggle.
 
 Pronunciation: Umayer must say the Arabic words clearly and completely, exactly as written: "Alhamdu lillahil-ladhi bi ni'matihi tatimmus-salihat". Do not replace them with any other words.
 
