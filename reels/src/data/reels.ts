@@ -1670,6 +1670,71 @@ export const reels: Reel[] = [
       'তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু তিন আয়াত',
     ],
   }),
+  geminiReel({
+    id: 'reel32',
+    theme: 'orange',
+    number: 32,
+    kind: 'ayah',
+    title: 'ছোট্ট সূরা: আল-আসর',
+    parts: [
+      {lines: [{style: 'title', text: 'ছোট্ট সূরা: আল-আসর'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'وَالْعَصْرِ ۝\nإِنَّ الْإِنسَانَ لَفِي خُسْرٍ ۝\nإِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ'},
+          {style: 'source', text: 'সূরা আল-আসর, আয়াত ১–৩', delay: 2},
+        ],
+        // the whole surah, ayah by ayah
+        quran: [{ref: '103:1'}, {ref: '103:2'}, {ref: '103:3'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'সময়ের শপথ। মানুষ অবশ্যই ক্ষতির মধ্যে আছে। তবে তারা নয়, যারা ঈমান আনে, ভালো কাজ করে, একে অপরকে সত্যের কথা বলে আর ধৈর্যের কথা বলে।'},
+          {style: 'note', text: 'এসো, সূরাটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'clouds-part',
+        sound: 'wind',
+        look: 'সবুজ পাহাড়ের ওপর নীল বিকেলের আকাশে দ্রুত ভেসে যাওয়া মেঘ (টাইমল্যাপস)',
+        voice: 'এসো, সময় নিয়ে একটা ছোট্ট সূরা শিখি।',
+        prompt: veoVoice('A gentle timelapse of soft white clouds moving across a blue afternoon sky above quiet green hills, with light and shadow sliding over the land.', 'a soft steady breeze', 'এসো, সময় নিয়ে একটা ছোট্ট সূরা শিখি।'),
+        tint: ['#F6C38A', '#4E5E7A'],
+      },
+      {
+        art: 'dusk-lake',
+        sound: 'water',
+        look: 'শান্ত হ্রদের ওপর বিকেলের উষ্ণ সোনালি রোদ (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('Warm late-afternoon sun shining low over a calm lake, long golden light on gentle ripples, very peaceful and wide.', 'tiny gentle ripples of water'),
+        tint: ['#F4B070', '#4A3E5A'],
+      },
+      {
+        art: 'autumn-forest',
+        sound: 'leaves',
+        look: 'বিকেলের নরম আলোয় শান্ত বনে ধীরে ঝরে পড়া রঙিন পাতা',
+        voice: 'সময় খুব দামি। তাই আমরা ভালো কাজ করবো, আর সবাইকে ভালো কথা বলবো।',
+        prompt: veoVoice('Colourful orange and yellow autumn leaves falling slowly in a quiet forest, glowing in soft warm afternoon light.', 'soft rustling leaves', 'সময় খুব দামি। তাই আমরা ভালো কাজ করবো, আর সবাইকে ভালো কথা বলবো।'),
+        tint: ['#F2A65A', '#5A3A2A'],
+      },
+    ],
+    sources: [
+      'সূরা আল-আসর ১০৩:১ — وَالْعَصْرِ',
+      'সূরা আল-আসর ১০৩:২ — إِنَّ الْإِنسَانَ لَفِي خُسْرٍ',
+      'সূরা আল-আসর ১০৩:৩ — إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ',
+    ],
+    checklist: [
+      'তিন আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো',
+      'অনুবাদ: সময়ের শপথ। নিশ্চয়ই মানুষ ক্ষতির মধ্যে আছে। তবে তারা নয়, যারা ঈমান এনেছে, সৎকাজ করেছে, পরস্পরকে সত্যের উপদেশ দিয়েছে এবং ধৈর্যের উপদেশ দিয়েছে।',
+      'বাচ্চাদের জন্য সহজ অনুবাদ ("সত্যের কথা বলে আর ধৈর্যের কথা বলে") ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("সময় খুব দামি, তাই ভালো কাজ করবো") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ ঠিক কথাগুলো ঠিক উচ্চারণে বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-আসর, আয়াত ১–৩',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু তিন আয়াত'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();

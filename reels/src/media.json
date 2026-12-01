@@ -757,5 +757,21 @@
         "soundEnd": 8.1
       }
     }
+  },
+  "reel32": {
+    "audio": {
+      "2-1": {
+        "file": "audio/reel32/q2-1.mp3",
+        "seconds": 1.83
+      },
+      "2-2": {
+        "file": "audio/reel32/q2-2.mp3",
+        "seconds": 5.85
+      },
+      "2-3": {
+        "file": "audio/reel32/q2-3.mp3",
+        "seconds": 12.54
+      }
+    }
   }
 }
