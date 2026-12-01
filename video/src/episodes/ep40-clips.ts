@@ -19,6 +19,12 @@ export const EP40_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'খুশির খবর!\nআজ আমরা নানুবাড়ি যাব!', from: 0.14, to: 0.44, top: 780},
     {type: 'say', who: 'umayer', text: 'ইয়েএ! কী মজা!', from: 0.5, to: 0.76, top: 880},
   ],
+  // Bubbles sit higher so the source note below does not touch them; an extra sound at 8.9s is cut.
+  3: [
+    {type: 'say', who: 'ammu', text: 'খুশির কিছু হলে বলি,', from: 0.13, to: 0.37, top: 730},
+    {type: 'say', who: 'ammu', text: 'আলহামদুলিল্লাহিল্লাযি বিনি\'মাতিহি\nতাতিম্মুস সালিহাত।', from: 0.41, to: 0.8, top: 730},
+    {type: 'footnote', text: 'ইবনে মাজাহ ৩৮০৩'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -48,6 +54,7 @@ export const EP40_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [0.6, 9.4],
+    3: [1.0, 8.4],
     7: [3.8, 8.6],
   },
 };
