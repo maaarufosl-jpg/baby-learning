@@ -25,6 +25,10 @@ export const EP40_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'আলহামদুলিল্লাহিল্লাযি বিনি\'মাতিহি\nতাতিম্মুস সালিহাত।', from: 0.41, to: 0.8, top: 730},
     {type: 'footnote', text: 'ইবনে মাজাহ ৩৮০৩'},
   ],
+  // Three parts in turns; the small Bengali-only panel keeps clear of Umayer's cap. Extra sounds after 8.9s are cut.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.03, to: 1, pop: true, align: 'right', scale: 0.5, hideArabic: true, times: [0.059, 0.317, 0.545]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -55,6 +59,7 @@ export const EP40_CONFIG: ClipConfig = {
   trim: {
     2: [0.6, 9.4],
     3: [1.0, 8.4],
+    4: [0.3, 8.8],
     7: [3.8, 8.6],
   },
 };
