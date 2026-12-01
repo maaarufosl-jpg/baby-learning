@@ -1602,6 +1602,74 @@ export const reels: Reel[] = [
     ],
     unsure: [],
   }),
+  geminiReel({
+    id: 'reel31',
+    theme: 'gold',
+    number: 31,
+    kind: 'ayah',
+    title: 'ছোট্ট সূরা: আল-কাওসার',
+    parts: [
+      {lines: [{style: 'title', text: 'ছোট্ট সূরা: আল-কাওসার'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ ۝ فَصَلِّ لِرَبِّكَ وَانْحَرْ ۝ إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ'},
+          {style: 'source', text: 'সূরা আল-কাওসার, আয়াত ১–৩', delay: 2},
+        ],
+        // the whole surah, ayah by ayah
+        quran: [{ref: '108:1'}, {ref: '108:2'}, {ref: '108:3'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'আমি তোমাকে কাওসার (অনেক কল্যাণ) দিয়েছি। তাই তোমার রবের জন্য নামাজ পড়ো ও কুরবানি করো। তোমার শত্রুই তো শিকড়কাটা।'},
+          {style: 'note', text: 'এসো, সূরাটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'forest-stream',
+        sound: 'stream',
+        look: 'সবুজ উপত্যকায় মসৃণ পাথরের মাঝে স্বচ্ছ ঝরনার পানি',
+        voice: 'এসো, কুরআনের সবচেয়ে ছোট সূরাটা শিখি।',
+        prompt: veoVoice('A small clear spring of fresh water bubbling up between smooth round stones in a green valley, sparkling in soft morning light.', 'gently bubbling fresh water', 'এসো, কুরআনের সবচেয়ে ছোট সূরাটা শিখি।'),
+        tint: ['#E8D9A0', '#4E5E3A'],
+      },
+      {
+        art: 'river-valley',
+        sound: 'stream',
+        look: 'সোনালি আকাশের নিচে সবুজ পাড়ের মাঝ দিয়ে ধীরে বয়ে চলা স্বচ্ছ নদী (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A wide clear river with sparkling water flowing slowly between soft green banks under a warm golden sky, very calm and wide.', 'a softly flowing river'),
+        tint: ['#F0D9A0', '#3E5A50'],
+      },
+      {
+        art: 'golden-rice',
+        sound: 'wind',
+        look: 'ভোরের আলোয় বাতাসে ঢেউ খেলা সবুজ গমের মাঠ',
+        voice: 'আল্লাহ আমাদের অনেক কিছু দেন। তাই আমরা আল্লাহর জন্য নামাজ পড়ি।',
+        prompt: veoVoice('A vast field of young green wheat moving in soft waves in the wind, glowing in warm sunrise light under a clear sky.', 'a gentle wind over the field', 'আল্লাহ আমাদের অনেক কিছু দেন। তাই আমরা আল্লাহর জন্য নামাজ পড়ি।'),
+        tint: ['#F2E2A6', '#5A6A30'],
+      },
+    ],
+    sources: [
+      'সূরা আল-কাওসার ১০৮:১ — إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ',
+      'সূরা আল-কাওসার ১০৮:২ — فَصَلِّ لِرَبِّكَ وَانْحَرْ',
+      'সূরা আল-কাওসার ১০৮:৩ — إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ',
+    ],
+    checklist: [
+      'তিন আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো',
+      'অনুবাদ: নিশ্চয়ই আমি তোমাকে কাওসার দান করেছি। অতএব তোমার রবের উদ্দেশ্যে নামাজ পড়ো ও কুরবানি করো। নিশ্চয়ই তোমার প্রতি বিদ্বেষ পোষণকারীই শিকড়কাটা (নির্বংশ)।',
+      '"কাওসার (অনেক কল্যাণ)" ব্যাখ্যা বাচ্চাদের জন্য ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("আল্লাহর জন্য নামাজ পড়ি") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ ঠিক কথাগুলো ঠিক উচ্চারণে বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-কাওসার, আয়াত ১–৩',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: [
+      '"কাওসার" শব্দের ব্যাখ্যা হিসেবে শুধু আভিধানিক অর্থ "অনেক কল্যাণ" দেওয়া হয়েছে (হাদিসের ব্যাখ্যা যোগ করা হয়নি)',
+      'তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু তিন আয়াত',
+    ],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
