@@ -31,7 +31,7 @@ const lineStyle = (l: Line, T: Theme): React.CSSProperties => {
     case 'arabicXL':
       return {fontFamily: AR, fontWeight: 700, fontSize: l.text.length > 10 ? 150 : 200, color: T.accent, direction: 'rtl', lineHeight: 1.6};
     case 'arabic':
-      return {fontFamily: AR, fontWeight: 700, fontSize: arabicSize(l.text), color: T.accent, direction: 'rtl', lineHeight: 1.75};
+      return {fontFamily: AR, fontWeight: 700, fontSize: arabicSize(l.text), color: T.accent, direction: 'rtl', lineHeight: 1.75, whiteSpace: 'pre-line'};
     case 'title':
       return {fontFamily: BN, fontWeight: 700, fontSize: 92, color: B.colors.text, lineHeight: 1.25};
     case 'body':
