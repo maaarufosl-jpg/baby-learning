@@ -1735,6 +1735,72 @@ export const reels: Reel[] = [
     ],
     unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু তিন আয়াত'],
   }),
+  geminiReel({
+    id: 'reel33',
+    theme: 'violet',
+    number: 33,
+    kind: 'ayah',
+    title: 'ছোট্ট সূরা: আল-ইখলাস',
+    parts: [
+      {lines: [{style: 'title', text: 'ছোট্ট সূরা: আল-ইখলাস'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'قُلْ هُوَ اللّٰهُ أَحَدٌ ۝\nاللّٰهُ الصَّمَدُ ۝\nلَمْ يَلِدْ وَلَمْ يُولَدْ ۝\nوَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ'},
+          {style: 'source', text: 'সূরা আল-ইখলাস, আয়াত ১–৪', delay: 2},
+        ],
+        // the whole surah, ayah by ayah
+        quran: [{ref: '112:1'}, {ref: '112:2'}, {ref: '112:3'}, {ref: '112:4'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'বলো, তিনি আল্লাহ, এক। আল্লাহ কারও মুখাপেক্ষী নন, সবাই তাঁর কাছে চায়। তিনি কাউকে জন্ম দেননি, তাঁকেও কেউ জন্ম দেয়নি। আর তাঁর সমান কেউ নেই।'},
+          {style: 'note', text: 'এসো, সূরাটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'fajr-horizon',
+        sound: 'water',
+        look: 'ভোরের আকাশে শান্ত পানির ওপর জ্বলজ্বলে একটি শুকতারা',
+        voice: 'এসো, আল্লাহকে চেনার একটা ছোট্ট সূরা শিখি।',
+        prompt: veoVoice('A single bright morning star shining alone in a soft violet dawn sky above a calm, still lake, with a faint glow on the horizon.', 'very quiet still water', 'এসো, আল্লাহকে চেনার একটা ছোট্ট সূরা শিখি।'),
+        tint: ['#C8B6E8', '#2E2A50'],
+      },
+      {
+        art: 'desert-day',
+        sound: 'wind',
+        look: 'পরিষ্কার আকাশের নিচে মসৃণ সোনালি বালিয়াড়ি, বাতাসে হালকা বালি উড়ছে (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A vast desert of smooth golden sand dunes under a clear soft sky, with a light wind gently moving fine sand over the ridges, very calm and wide.', 'a soft desert wind'),
+        tint: ['#D8C0E0', '#5A4060'],
+      },
+      {
+        art: 'sunrise-hills',
+        sound: 'waves',
+        look: 'বিশাল খোলা সাগরের দিগন্তে উঠে আসা একটি সূর্য',
+        voice: 'আল্লাহ এক। তাঁর মতো আর কেউ নেই। তাই আমরা শুধু আল্লাহর ইবাদত করি।',
+        prompt: veoVoice('One bright sun slowly rising over a wide open ocean horizon, soft lilac and gold colours spreading across the calm water.', 'very soft gentle waves', 'আল্লাহ এক। তাঁর মতো আর কেউ নেই। তাই আমরা শুধু আল্লাহর ইবাদত করি।'),
+        tint: ['#E2C6F0', '#3E3A6A'],
+      },
+    ],
+    sources: [
+      'সূরা আল-ইখলাস ১১২:1 — قُلْ هُوَ اللّٰهُ أَحَدٌ',
+      'সূরা আল-ইখলাস ১১২:2 — اللّٰهُ الصَّمَدُ',
+      'সূরা আল-ইখলাস ১১২:3 — لَمْ يَلِدْ وَلَمْ يُولَدْ',
+      'সূরা আল-ইখলাস ১১২:4 — وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ',
+    ],
+    checklist: [
+      'চার আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো',
+      'অনুবাদ: বলো, তিনি আল্লাহ, এক। আল্লাহ অমুখাপেক্ষী (সবাই তাঁর মুখাপেক্ষী)। তিনি কাউকে জন্ম দেননি এবং তাঁকেও জন্ম দেওয়া হয়নি। এবং তাঁর সমতুল্য কেউ নেই।',
+      '"আস-সামাদ" এর সহজ অনুবাদ ("কারও মুখাপেক্ষী নন, সবাই তাঁর কাছে চায়") ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("আল্লাহ এক, তাই শুধু আল্লাহর ইবাদত করি") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ ঠিক কথাগুলো ঠিক উচ্চারণে বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-ইখলাস, আয়াত ১–৪',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু চার আয়াত'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
