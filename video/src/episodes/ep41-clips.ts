@@ -24,6 +24,11 @@ export const EP41_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'সব অবস্থায়\nআল্লাহর শুকরিয়া!', from: 0.63, to: 0.84, top: 730},
     {type: 'footnote', text: 'ইবনে মাজাহ ৩৮০৩'},
   ],
+  // Two parts in turns, then both say it together; the end after 7.9s is cut at the user's request. The smaller panel keeps clear of his cap.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0, to: 0.53, pop: true, align: 'right', scale: 0.48, times: [0.02, 0.287]},
+    {type: 'dua', mode: 'full', from: 0.53, showMeaning: true, pop: false, align: 'right', scale: 0.48},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -54,6 +59,7 @@ export const EP41_CONFIG: ClipConfig = {
   trim: {
     2: [0.8, 9.3],
     3: [2.0, 8.7],
+    4: [0, 7.9],
     7: [3.8, 8.6],
   },
 };
