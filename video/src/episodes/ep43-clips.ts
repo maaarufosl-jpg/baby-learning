@@ -25,6 +25,10 @@ export const EP43_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'আয়িবুনা তায়িবুনা,\nআবিদুনা লিরাব্বিনা হামিদুন।', from: 0.29, to: 0.93, top: 730},
     {type: 'footnote', text: 'সহিহ বুখারি ৩০৮৫, সহিহ মুসলিম ১৩৪২'},
   ],
+  // Sent labelled as scene 3, but it is the repeat-after-Ma scene. Two parts in turns.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.08, to: 1, pop: true, align: 'right', scale: 0.48, times: [0.109, 0.515]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -55,6 +59,7 @@ export const EP43_CONFIG: ClipConfig = {
   trim: {
     2: [1.0, 9.3],
     3: [0.7, 9.6],
+    4: [0.8, 10.0],
     7: [3.8, 8.6],
   },
 };
