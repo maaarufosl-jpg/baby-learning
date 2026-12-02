@@ -18,6 +18,12 @@ export const EP41_OVERLAYS: Record<number, ClipOverlay[]> = {
   2: [
     {type: 'say', who: 'umayer', text: 'না! আমার টাওয়ার ভেঙে গেল!', from: 0.7, to: 0.91, top: 880},
   ],
+  // Bubbles sit higher so the source note below does not touch them; an extra sound at 9.1s is cut.
+  3: [
+    {type: 'say', who: 'ammu', text: 'মন খারাপ হলেও বলি,\nআলহামদুলিল্লাহি আলা কুল্লি হাল।', from: 0.27, to: 0.61, top: 730},
+    {type: 'say', who: 'ammu', text: 'সব অবস্থায়\nআল্লাহর শুকরিয়া!', from: 0.63, to: 0.84, top: 730},
+    {type: 'footnote', text: 'ইবনে মাজাহ ৩৮০৩'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -47,6 +53,7 @@ export const EP41_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [0.8, 9.3],
+    3: [2.0, 8.7],
     7: [3.8, 8.6],
   },
 };
