@@ -809,6 +809,13 @@
         "file": "audio/reel33/q2-4.mp3",
         "seconds": 4.86
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel33/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 4.7
+      }
     }
   }
 }
