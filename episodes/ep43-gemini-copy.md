@@ -49,7 +49,7 @@ Characters: Ma, the children's young mother with a kind gentle face, wearing a l
 
 Setting: the front door area of the family's cozy Bangladeshi city apartment in the evening: a wooden front door standing open, a small shoe rack, a soft doormat, a small travel bag resting on the floor, warm lamp light inside, cream walls. Homely and welcoming.
 
-Action: Ma, kneeling beside Umayer, says the words very slowly in two parts and Umayer repeats each part right after her, then they say it all together happily, while soft golden sparkles float around them. Keep the characters low and to the left so the top right of the frame shows only the plain cream wall, with no door, frames or objects there.
+Action: Ma, kneeling beside Umayer, says the words very slowly in two parts and Umayer repeats each part right after her, smiling happily, while soft golden sparkles float around them. Keep the characters low and to the left so the top right of the frame shows only the plain cream wall, with no door, frames or objects there.
 
 Pronunciation: the Arabic words must be said clearly and completely, exactly as written: part one "Ayibuna ta'ibuna", part two "'abiduna li-rabbina hamidun". Do not replace them with any other words.
 
