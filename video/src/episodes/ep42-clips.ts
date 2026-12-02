@@ -19,6 +19,12 @@ export const EP42_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'মা, নানুর পিঠা কী মজা!', from: 0.23, to: 0.47, top: 880},
     {type: 'say', who: 'ammu', text: 'চলো, নানুর জন্য দোয়া করি!', from: 0.55, to: 0.79, top: 880},
   ],
+  // Bubbles sit higher so the source note below does not touch them.
+  3: [
+    {type: 'say', who: 'ammu', text: 'কারো বাড়িতে খেলে বলি,', from: 0.15, to: 0.32, top: 730},
+    {type: 'say', who: 'ammu', text: 'আল্লাহুম্মা বারিক লাহুম ফিমা রাযাকতাহুম,\nওয়াগফির লাহুম ওয়ারহামহুম।', from: 0.34, to: 0.88, top: 730},
+    {type: 'footnote', text: 'সহিহ মুসলিম ২০৪২'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -48,6 +54,7 @@ export const EP42_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [1.0, 8.6],
+    3: [1.2, 9.2],
     7: [3.8, 8.6],
   },
 };
