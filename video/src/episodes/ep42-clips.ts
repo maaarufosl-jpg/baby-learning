@@ -25,6 +25,10 @@ export const EP42_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'আল্লাহুম্মা বারিক লাহুম ফিমা রাযাকতাহুম,\nওয়াগফির লাহুম ওয়ারহামহুম।', from: 0.34, to: 0.88, top: 730},
     {type: 'footnote', text: 'সহিহ মুসলিম ২০৪২'},
   ],
+  // Three parts in turns; the small Bengali-only panel keeps clear of Umayer's cap. An extra sound after 9.6s is cut.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.07, to: 1, pop: true, align: 'right', scale: 0.5, hideArabic: true, times: [0.099, 0.337, 0.584]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -55,6 +59,7 @@ export const EP42_CONFIG: ClipConfig = {
   trim: {
     2: [1.0, 8.6],
     3: [1.2, 9.2],
+    4: [0.7, 9.5],
     7: [3.8, 8.6],
   },
 };
