@@ -34,6 +34,10 @@ export const EP43_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.11, to: 0.23},
     {type: 'repeat', parts: [0.327, 0.554], until: 1, align: 'center', scale: 0.38},
   ],
+  6: [
+    {type: 'say', who: 'umayer', text: 'আয়িবুনা তায়িবুনা,\nআবিদুনা লিরাব্বিনা হামিদুন!', from: 0.15, to: 0.55, top: 830},
+    {type: 'say', who: 'safa', text: 'আলহামদুলিল্লাহ!', from: 0.57, to: 0.71, top: 880},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -66,6 +70,7 @@ export const EP43_CONFIG: ClipConfig = {
     3: [0.7, 9.6],
     4: [0.8, 10.0],
     5: [1.0, 8.5],
+    6: [1.0, 9.9],
     7: [3.8, 8.6],
   },
 };
