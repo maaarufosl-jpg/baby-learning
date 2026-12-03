@@ -19,6 +19,16 @@ export const EP44_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'মা, দেখো!\nবৃষ্টি থেমে গেছে, রংধনু!', from: 0.11, to: 0.5, top: 780},
     {type: 'say', who: 'ammu', text: 'বৃষ্টি আল্লাহর রহমত।\nচলো, একটা দোয়া বলি!', from: 0.57, to: 0.95, top: 780},
   ],
+  // Bubbles sit higher so the source note below does not touch them; an extra sound at 9.0s is cut.
+  3: [
+    {type: 'say', who: 'ammu', text: 'বৃষ্টির পর বলি,', from: 0.13, to: 0.27, top: 730},
+    {type: 'say', who: 'ammu', text: 'মুতিরনা বিফাদলিল্লাহি\nওয়া রাহমাতিহ।', from: 0.28, to: 0.7, top: 730},
+    {type: 'footnote', text: 'সহিহ বুখারি ৮৪৬, সহিহ মুসলিম ৭১'},
+  ],
+  // Three parts in turns; an extra sound at 9.0s is cut.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.03, to: 1, pop: true, align: 'right', scale: 0.5, times: [0.05, 0.277, 0.574]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -48,6 +58,8 @@ export const EP44_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [1.0, 9.6],
+    3: [1.0, 8.4],
+    4: [0.3, 8.6],
     7: [3.8, 8.6],
   },
 };
