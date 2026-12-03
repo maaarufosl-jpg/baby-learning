@@ -1801,6 +1801,73 @@ export const reels: Reel[] = [
     ],
     unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু চার আয়াত'],
   }),
+  geminiReel({
+    id: 'reel34',
+    theme: 'mint',
+    number: 34,
+    kind: 'ayah',
+    title: 'ছোট্ট সূরা: আল-ফালাক',
+    parts: [
+      {lines: [{style: 'title', text: 'ছোট্ট সূরা: আল-ফালাক'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝\nمِن شَرِّ مَا خَلَقَ ۝\nوَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝\nوَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝\nوَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ'},
+          {style: 'source', text: 'সূরা আল-ফালাক, আয়াত ১–৫', delay: 2},
+        ],
+        // the whole surah, ayah by ayah
+        quran: [{ref: '113:1'}, {ref: '113:2'}, {ref: '113:3'}, {ref: '113:4'}, {ref: '113:5'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'বলো, আমি ভোরের রবের কাছে আশ্রয় চাই: তিনি যা সৃষ্টি করেছেন তার অনিষ্ট থেকে, অন্ধকার রাতের অনিষ্ট থেকে, যারা গিঁটে ফুঁ দিয়ে জাদু করে তাদের অনিষ্ট থেকে, আর হিংসুকের অনিষ্ট থেকে।'},
+          {style: 'note', text: 'এসো, সূরাটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'fajr-horizon',
+        sound: 'wind',
+        look: 'অন্ধকার পাহাড়ের ওপর ভোরের প্রথম আলো ফুটছে',
+        voice: 'এসো, আল্লাহর কাছে আশ্রয় চাওয়ার একটা ছোট্ট সূরা শিখি।',
+        prompt: veoVoice('The first light of dawn breaking over dark mountain ridges, the sky slowly turning from deep blue to soft gold.', 'a quiet early morning breeze', 'এসো, আল্লাহর কাছে আশ্রয় চাওয়ার একটা ছোট্ট সূরা শিখি।'),
+        tint: ['#A8E0C8', '#1E3A4A'],
+      },
+      {
+        art: 'starry-lake',
+        sound: 'water',
+        look: 'শান্ত হ্রদের ওপর তারাভরা রাতের আকাশ ধীরে ভোর হয়ে যাচ্ছে (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A gentle timelapse of a dark starry night sky over a calm lake slowly brightening into a soft dawn, the stars fading as the light grows, very calm and wide.', 'very quiet still water'),
+        tint: ['#9ED6C0', '#1C2E44'],
+      },
+      {
+        art: 'canopy',
+        sound: 'leaves',
+        look: 'কুয়াশা সরে যাওয়া শান্ত বনে উঁচু গাছের ফাঁক দিয়ে সকালের উজ্জ্বল রোদ',
+        voice: 'ভয় পেলে আমরা আল্লাহর কাছে আশ্রয় চাই। আল্লাহই আমাদের রক্ষা করেন।',
+        prompt: veoVoice('Bright morning sunlight shining through tall green trees in a peaceful forest, soft mist slowly lifting from the ground.', 'soft rustling leaves', 'ভয় পেলে আমরা আল্লাহর কাছে আশ্রয় চাই। আল্লাহই আমাদের রক্ষা করেন।'),
+        tint: ['#C4ECD8', '#2E5A44'],
+      },
+    ],
+    sources: [
+      'সূরা আল-ফালাক ১১৩:1 — قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ',
+      'সূরা আল-ফালাক ১১৩:2 — مِن شَرِّ مَا خَلَقَ',
+      'সূরা আল-ফালাক ১১৩:3 — وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ',
+      'সূরা আল-ফালাক ১১৩:4 — وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ',
+      'সূরা আল-ফালাক ১১৩:5 — وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ',
+    ],
+    checklist: [
+      'পাঁচ আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো',
+      'অনুবাদ: বলো, আমি আশ্রয় চাই ভোরের রবের কাছে, তিনি যা সৃষ্টি করেছেন তার অনিষ্ট থেকে, অন্ধকার রাতের অনিষ্ট থেকে যখন তা ছেয়ে যায়, গিঁটে ফুঁ দেওয়া নারীদের অনিষ্ট থেকে, এবং হিংসুকের অনিষ্ট থেকে যখন সে হিংসা করে।',
+      '"النَّفَّاثَاتِ فِي الْعُقَدِ" এর সহজ অনুবাদ ("যারা গিঁটে ফুঁ দিয়ে জাদু করে") বাচ্চাদের জন্য ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("ভয় পেলে আল্লাহর কাছে আশ্রয় চাই") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-ফালাক, আয়াত ১–৫',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু পাঁচ আয়াত', 'অনুবাদে "যখন তা ছেয়ে যায়" ও "যখন সে হিংসা করে" অংশ ছোট রাখার জন্য বাদ দেওয়া হয়েছে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
