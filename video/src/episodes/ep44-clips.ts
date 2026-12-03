@@ -1,0 +1,53 @@
+import clips from './ep44.clips.json';
+import type {ClipConfig, ClipOverlay, SceneMedia} from './clip-types';
+import {EP43_CONFIG} from './ep43-clips';
+
+/**
+ * Episode 44 "বৃষ্টি থামলে কী বলি?" from Gemini clips (scene numbers follow episodes/ep44-gemini-copy.md).
+ * Times are fractions of the whole clip (0 = start, 1 = end), before trimming.
+ */
+export const EP44_SCENE_COUNT = 7;
+
+export const EP44_OVERLAYS: Record<number, ClipOverlay[]> = {
+  // The short shared opener: the salam, then the recap.
+  1: [
+    {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!', from: 0.08, to: 0.55, top: 860},
+    {type: 'recap', from: 0.45, to: 1},
+  ],
+  // Umayer spots the rainbow and calls Ma; she answers.
+  2: [
+    {type: 'say', who: 'umayer', text: 'মা, দেখো!\nবৃষ্টি থেমে গেছে, রংধনু!', from: 0.11, to: 0.5, top: 780},
+    {type: 'say', who: 'ammu', text: 'বৃষ্টি আল্লাহর রহমত।\nচলো, একটা দোয়া বলি!', from: 0.57, to: 0.95, top: 780},
+  ],
+  // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
+  7: [
+    {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
+    {type: 'card', from: 0.38},
+  ],
+};
+
+export const ep44Clips = clips as Record<string, SceneMedia>;
+
+export const EP44_CONFIG: ClipConfig = {
+  number: 44,
+  title: 'বৃষ্টি থামলে কী বলি?',
+  dua: {
+    name: 'বৃষ্টির পরের দোয়া',
+    arabic: 'مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ',
+    parts: ['মুতিরনা', 'বিফাদলিল্লাহি', 'ওয়া রাহমাতিহ'],
+    meaning: 'আল্লাহর দয়া আর রহমতে আমাদের বৃষ্টি হয়েছে',
+    source: 'সহিহ বুখারি ৮৪৬, সহিহ মুসলিম ৭১',
+  },
+  previousDua: EP43_CONFIG.dua,
+  sceneCount: EP44_SCENE_COUNT,
+  clips: ep44Clips,
+  overlays: EP44_OVERLAYS,
+  // The opening greeting is a short cut of episode 1's first scene (public/clips/shared/opener.mp4).
+  borrowClip: {1: {file: 'clips/shared/opener.mp4', seconds: 4.1}, 7: {file: 'clips/ep07/_ready/scene10.mp4', seconds: 10.1}},
+  introSeconds: 2.5,
+  // Seconds of each Gemini clip to keep, so the episode stays short.
+  trim: {
+    2: [1.0, 9.6],
+    7: [3.8, 8.6],
+  },
+};
