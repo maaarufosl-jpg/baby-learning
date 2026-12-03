@@ -29,6 +29,11 @@ export const EP44_OVERLAYS: Record<number, ClipOverlay[]> = {
   4: [
     {type: 'dua', mode: 'broken', from: 0.03, to: 1, pop: true, align: 'right', scale: 0.5, times: [0.05, 0.277, 0.574]},
   ],
+  // Umayer on the left, Safa on the right; the panel sits between them.
+  5: [
+    {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.1, to: 0.23},
+    {type: 'repeat', parts: [0.337, 0.554, 0.802], until: 1, align: 'center', scale: 0.45},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -60,6 +65,7 @@ export const EP44_CONFIG: ClipConfig = {
     2: [1.0, 9.6],
     3: [1.0, 8.4],
     4: [0.3, 8.6],
+    5: [0.9, 9.3],
     7: [3.8, 8.6],
   },
 };
