@@ -19,6 +19,12 @@ export const EP45_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'মা, আমি মসজিদে ঢুকব!', from: 0.15, to: 0.38, top: 880},
     {type: 'say', who: 'ammu', text: 'দাঁড়াও! আগে ডান পা দিয়ে ঢুকি,\nআর একটা দোয়া পড়ি।', from: 0.42, to: 0.82, top: 780},
   ],
+  // Ma speaks from the very start; a small sound at 6.6s is cut. Bubbles sit higher so the source note below does not touch them.
+  3: [
+    {type: 'say', who: 'ammu', text: 'মসজিদে ঢুকতে বলি,', from: 0, to: 0.2, top: 730},
+    {type: 'say', who: 'ammu', text: 'আল্লাহুম্মাফতাহ লি\nআবওয়াবা রাহমাতিক।', from: 0.22, to: 0.63, top: 730},
+    {type: 'footnote', text: 'সহিহ মুসলিম ৭১৩'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -48,6 +54,7 @@ export const EP45_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [1.2, 8.3],
+    3: [0, 6.4],
     7: [3.8, 8.6],
   },
 };
