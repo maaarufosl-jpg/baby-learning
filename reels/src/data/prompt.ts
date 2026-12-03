@@ -18,7 +18,7 @@ export const veo = (subject: string, sounds: string, seconds = 8) =>
  * Described the same way in every prompt so Gemini's voice stays as close to it as possible.
  */
 export const VOICE =
-  'the same gentle narrator in every clip: a soft, sweet young Bangladeshi boy of about 12, with a fairly high, clear voice, calm, warm and kind, smiling slightly, never robotic';
+  'only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic';
 
 export const veoVoice = (subject: string, sounds: string, line: string) =>
   [
@@ -26,6 +26,6 @@ export const veoVoice = (subject: string, sounds: string, line: string) =>
     subject,
     'Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours.',
     'Keep the middle of the frame soft and uncluttered so text can be placed over it.',
-    `Audio: soft natural sounds (${sounds}) and ${VOICE}, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "${line}"`,
+    `Audio: soft natural sounds (${sounds}) and ${VOICE}, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "${line}" The same little boy says the whole line; no other voice speaks.`,
     'No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music.',
   ].join(' ');

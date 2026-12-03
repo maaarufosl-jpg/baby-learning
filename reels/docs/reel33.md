@@ -18,7 +18,7 @@
 ### ভিডিও ১: ভোরের আকাশে শান্ত পানির ওপর জ্বলজ্বলে একটি শুকতারা
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A single bright morning star shining alone in a soft violet dawn sky above a calm, still lake, with a faint glow on the horizon. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: soft natural sounds (very quiet still water) and the same gentle narrator in every clip: a soft, sweet young Bangladeshi boy of about 12, with a fairly high, clear voice, calm, warm and kind, smiling slightly, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "এসো, আল্লাহকে চেনার একটা ছোট্ট সূরা শিখি।" No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music.
+Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A single bright morning star shining alone in a soft violet dawn sky above a calm, still lake, with a faint glow on the horizon. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: soft natural sounds (very quiet still water) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "এসো, আল্লাহকে চেনার একটা ছোট্ট সূরা শিখি।" The same little boy says the whole line; no other voice speaks. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music.
 ```
 
 ### ভিডিও ২: পরিষ্কার আকাশের নিচে মসৃণ সোনালি বালিয়াড়ি, বাতাসে হালকা বালি উড়ছে (তিলাওয়াতের সময়, কোনো কথা নেই)
@@ -30,7 +30,7 @@ Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A vast 
 ### ভিডিও ৩: বিশাল খোলা সাগরের দিগন্তে উঠে আসা একটি সূর্য
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. One bright sun slowly rising over a wide open ocean horizon, soft lilac and gold colours spreading across the calm water. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: soft natural sounds (very soft gentle waves) and the same gentle narrator in every clip: a soft, sweet young Bangladeshi boy of about 12, with a fairly high, clear voice, calm, warm and kind, smiling slightly, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "আল্লাহ এক। তাঁর মতো আর কেউ নেই। তাই আমরা শুধু আল্লাহর ইবাদত করি।" No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music.
+Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. One bright sun slowly rising over a wide open ocean horizon, soft lilac and gold colours spreading across the calm water. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: soft natural sounds (very soft gentle waves) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "আল্লাহ এক। তাঁর মতো আর কেউ নেই। তাই আমরা শুধু আল্লাহর ইবাদত করি।" The same little boy says the whole line; no other voice speaks. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।
@@ -48,17 +48,17 @@ Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. One bri
 | সময় | কী | বিষয় |
 |---|---|---|
 | ০:০০ | লেখা | ছোট্ট সূরা: আল-ইখলাস |
-| ০:০৭ | লেখা | قُلْ هُوَ اللّٰهُ أَحَدٌ ۝
+| ০:০৬ | লেখা | قُلْ هُوَ اللّٰهُ أَحَدٌ ۝
 اللّٰهُ الصَّمَدُ ۝
 لَمْ يَلِدْ وَلَمْ يُولَدْ ۝
 وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ |
-| ০:০৭ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১২:১ |
-| ০:০৯ | লেখা | সূরা আল-ইখলাস, আয়াত ১–৪ |
-| ০:১১ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১২:২ |
-| ০:১৪ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১২:৩ |
-| ০:১৭ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১২:৪ |
-| ০:২২ | লেখা | বলো, তিনি আল্লাহ, এক। আল্লাহ কারও মুখাপেক্ষী নন, সবাই তাঁর কাছে চায়। তিনি কাউকে জন্ম দেননি, তাঁকেও কেউ জন্ম দেয়নি। আর তাঁর সমান কেউ নেই। |
-| ০:২৪ | লেখা | এসো, সূরাটা মুখস্থ করি |
+| ০:০৬ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১২:১ |
+| ০:০৮ | লেখা | সূরা আল-ইখলাস, আয়াত ১–৪ |
+| ০:০৯ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১২:২ |
+| ০:১২ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১২:৩ |
+| ০:১৫ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১২:৪ |
+| ০:২১ | লেখা | বলো, তিনি আল্লাহ, এক। আল্লাহ কারও মুখাপেক্ষী নন, সবাই তাঁর কাছে চায়। তিনি কাউকে জন্ম দেননি, তাঁকেও কেউ জন্ম দেয়নি। আর তাঁর সমান কেউ নেই। |
+| ০:২৩ | লেখা | এসো, সূরাটা মুখস্থ করি |
 | ০:৩০ | শেষ | দৃশ্য মিলিয়ে যায়, শুধু "ছোট্ট মুমিন" নাম প্রায় দেড় সেকেন্ড |
 
 পুরো সময় দৃশ্যের ওপর নরম অন্ধকার স্তর থাকবে, ওপরে ছোট লোগো। প্রকৃতির শব্দ বাজবে, কণ্ঠের সময় একটু কমে যাবে।
