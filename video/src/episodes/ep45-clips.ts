@@ -25,6 +25,10 @@ export const EP45_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'আল্লাহুম্মাফতাহ লি\nআবওয়াবা রাহমাতিক।', from: 0.22, to: 0.63, top: 730},
     {type: 'footnote', text: 'সহিহ মুসলিম ৭১৩'},
   ],
+  // Three parts in turns.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.1, to: 1, pop: true, align: 'right', scale: 0.44, times: [0.129, 0.376, 0.614]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -55,6 +59,7 @@ export const EP45_CONFIG: ClipConfig = {
   trim: {
     2: [1.2, 8.3],
     3: [0, 6.4],
+    4: [1.0, 8.5],
     7: [3.8, 8.6],
   },
 };
