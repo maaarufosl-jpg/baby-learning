@@ -19,6 +19,12 @@ export const EP46_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'মা, ঢোকার সময় দোয়া পড়েছি!\nবের হওয়ার সময়ও দোয়া আছে?', from: 0.12, to: 0.55, top: 780},
     {type: 'say', who: 'ammu', text: 'হ্যাঁ! বের হতে বাম পা আগে দিই।', from: 0.58, to: 0.85, top: 880},
   ],
+  // Bubbles sit higher so the source note below does not touch them.
+  3: [
+    {type: 'say', who: 'ammu', text: 'মসজিদ থেকে বের হতে বলি,', from: 0.13, to: 0.37, top: 730},
+    {type: 'say', who: 'ammu', text: 'আল্লাহুম্মা ইন্নি\nআসআলুকা মিন ফাদলিক।', from: 0.39, to: 0.7, top: 730},
+    {type: 'footnote', text: 'সহিহ মুসলিম ৭১৩'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -48,6 +54,7 @@ export const EP46_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [1.0, 9.0],
+    3: [1.1, 7.2],
     7: [3.8, 8.6],
   },
 };
