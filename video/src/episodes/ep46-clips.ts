@@ -25,6 +25,11 @@ export const EP46_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'আল্লাহুম্মা ইন্নি\nআসআলুকা মিন ফাদলিক।', from: 0.39, to: 0.7, top: 730},
     {type: 'footnote', text: 'সহিহ মুসলিম ৭১৩'},
   ],
+  // Gemini repeated "আসআলুকা" a second time (Ma and Umayer, 4.5-6.2s of the source clip); the _ready file joins
+  // 0-4.5s and 6.2-8.0s with a short crossfade, so it is 6.1s long and times here are fractions of that.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.05, to: 1, pop: true, align: 'right', scale: 0.44, times: [0.098, 0.508, 0.738]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -55,6 +60,7 @@ export const EP46_CONFIG: ClipConfig = {
   trim: {
     2: [1.0, 9.0],
     3: [1.1, 7.2],
+    4: [0.3, 5.9],
     7: [3.8, 8.6],
   },
 };
