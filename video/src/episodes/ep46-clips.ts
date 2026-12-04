@@ -28,7 +28,12 @@ export const EP46_OVERLAYS: Record<number, ClipOverlay[]> = {
   // Gemini repeated "আসআলুকা" a second time (Ma and Umayer, 4.5-6.2s of the source clip); the _ready file joins
   // 0-4.5s and 6.2-8.0s with a short crossfade, so it is 6.1s long and times here are fractions of that.
   4: [
-    {type: 'dua', mode: 'broken', from: 0.05, to: 1, pop: true, align: 'right', scale: 0.44, times: [0.098, 0.508, 0.738]},
+    {type: 'dua', mode: 'broken', from: 0.05, to: 1, pop: true, align: 'right', scale: 0.48, hideArabic: true, times: [0.098, 0.508, 0.738]},
+  ],
+  // Umayer on the left, Safa on the right; the small panel sits top right. Extra sounds after 8.6s are cut.
+  5: [
+    {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.07, to: 0.2},
+    {type: 'repeat', parts: [0.347, 0.614, 0.733], until: 1, align: 'right', scale: 0.4},
   ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
@@ -61,6 +66,7 @@ export const EP46_CONFIG: ClipConfig = {
     2: [1.0, 9.0],
     3: [1.1, 7.2],
     4: [0.3, 5.9],
+    5: [0.6, 8.5],
     7: [3.8, 8.6],
   },
 };
