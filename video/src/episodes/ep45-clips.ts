@@ -29,6 +29,16 @@ export const EP45_OVERLAYS: Record<number, ClipOverlay[]> = {
   4: [
     {type: 'dua', mode: 'broken', from: 0.1, to: 1, pop: true, align: 'right', scale: 0.44, times: [0.129, 0.376, 0.614]},
   ],
+  // Umayer on the left, Safa on the right; the small panel sits top right, clear of Umayer's cap.
+  5: [
+    {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.03, to: 0.16},
+    {type: 'repeat', parts: [0.257, 0.396, 0.554], until: 1, align: 'right', scale: 0.4},
+  ],
+  // Gemini had them walk back out of the mosque towards the camera after the dua, so the clip stops when Safa finishes.
+  6: [
+    {type: 'say', who: 'umayer', text: 'আল্লাহুম্মাফতাহ লি\nআবওয়াবা রাহমাতিক!', from: 0.12, to: 0.41, top: 830},
+    {type: 'say', who: 'safa', text: 'আমিন!', from: 0.42, to: 0.55, top: 880},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -60,6 +70,8 @@ export const EP45_CONFIG: ClipConfig = {
     2: [1.2, 8.3],
     3: [0, 6.4],
     4: [1.0, 8.5],
+    5: [0.2, 8.6],
+    6: [1.0, 5.6],
     7: [3.8, 8.6],
   },
 };
