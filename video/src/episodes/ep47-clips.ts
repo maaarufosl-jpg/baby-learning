@@ -25,9 +25,9 @@ export const EP47_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'ওয়া আশহাদু আন্না মুহাম্মাদান\nআবদুহু ওয়া রাসুলুহ।', from: 0.54, to: 0.9, top: 730},
     {type: 'footnote', text: 'সহিহ মুসলিম ২৩৪'},
   ],
-  // Two parts in turns; Umayer is still finishing at the very end of the clip, so nothing is cut there.
+  // Two parts in turns (the second shown as two lines so it fits the panel); Umayer is still finishing at the very end of the clip, so nothing is cut there.
   4: [
-    {type: 'dua', mode: 'broken', from: 0.1, to: 1, pop: true, align: 'right', scale: 0.5, hideArabic: true, times: [0.129, 0.653]},
+    {type: 'dua', mode: 'broken', from: 0.1, to: 1, pop: true, align: 'right', scale: 0.5, hideArabic: true, times: [0.129, 0.653, 0.76]},
   ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
@@ -44,7 +44,7 @@ export const EP47_CONFIG: ClipConfig = {
   dua: {
     name: 'অজুর পরের দোয়া',
     arabic: 'أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ',
-    parts: ['আশহাদু আল্লা ইলাহা ইল্লাল্লাহ', 'ওয়া আশহাদু আন্না মুহাম্মাদান আবদুহু ওয়া রাসুলুহ'],
+    parts: ['আশহাদু আল্লা ইলাহা ইল্লাল্লাহ', 'ওয়া আশহাদু আন্না মুহাম্মাদান', 'আবদুহু ওয়া রাসুলুহ'],
     meaning: 'আমি সাক্ষ্য দিই আল্লাহ ছাড়া কোনো মাবুদ নেই, আর মুহাম্মদ (সা.) তাঁর বান্দা ও রাসুল',
     source: 'সহিহ মুসলিম ২৩৪',
   },
