@@ -1868,6 +1868,88 @@ export const reels: Reel[] = [
     ],
     unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু পাঁচ আয়াত', 'অনুবাদে "যখন তা ছেয়ে যায়" ও "যখন সে হিংসা করে" অংশ ছোট রাখার জন্য বাদ দেওয়া হয়েছে'],
   }),
+  geminiReel({
+    id: 'reel35',
+    theme: 'rose',
+    number: 35,
+    kind: 'ayah',
+    title: 'ছোট্ট সূরা: আন-নাস',
+    parts: [
+      {lines: [{style: 'title', text: 'ছোট্ট সূরা: আন-নাস'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝\nمَلِكِ النَّاسِ ۝\nإِلٰهِ النَّاسِ ۝'},
+          {style: 'source', text: 'সূরা আন-নাস, আয়াত ১–৩', delay: 2},
+        ],
+        // the surah in two halves, ayah by ayah (41 s is too long for one clip)
+        quran: [{ref: '114:1'}, {ref: '114:2'}, {ref: '114:3'}],
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝\nالَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝\nمِنَ الْجِنَّةِ وَالنَّاسِ'},
+          {style: 'source', text: 'সূরা আন-নাস, আয়াত ৪–৬', delay: 2},
+        ],
+        quran: [{ref: '114:4'}, {ref: '114:5'}, {ref: '114:6'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'বলো, আমি আশ্রয় চাই মানুষের রবের কাছে, মানুষের বাদশাহর কাছে, মানুষের ইলাহের কাছে: কুমন্ত্রণা দিয়ে লুকিয়ে যাওয়া শয়তানের অনিষ্ট থেকে, যে মানুষের মনে কুমন্ত্রণা দেয়, জিন ও মানুষের মধ্য থেকে।'},
+          {style: 'note', text: 'এসো, সূরাটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // four Gemini clips; clips 1 and 4 carry Gemini's Bengali voice, clips 2 and 3 carry the qari's recitation
+    scenes: [
+      {
+        art: 'dawn-cove',
+        sound: 'waves',
+        look: 'ভোরের নরম আলোয় নুড়ি-পাথরের শান্ত সৈকতে ছোট ছোট ঢেউ',
+        voice: 'এসো, কুরআনের শেষ সূরাটা শিখি।',
+        prompt: veoVoice('Small gentle waves washing softly over a quiet shore of smooth round pebbles in soft pink dawn light.', 'very soft gentle waves on pebbles', 'এসো, কুরআনের শেষ সূরাটা শিখি।'),
+        tint: ['#F2C2C8', '#4A3E5A'],
+      },
+      {
+        art: 'river-valley',
+        sound: 'stream',
+        look: 'সকালের আলোয় আঁকাবাঁকা নদীসহ বিশাল শান্ত উপত্যকা, আকাশে ধীরে ভাসছে মেঘ (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A wide peaceful green valley with a winding river, soft clouds drifting slowly across the sky in gentle morning light, very calm and wide.', 'a softly flowing distant river'),
+        tint: ['#F0C8CC', '#3E4E5A'],
+      },
+      {
+        art: 'misty-lake',
+        sound: 'water',
+        look: 'সূর্যোদয়ে শান্ত পাহাড়ি হ্রদের ওপর ধীরে ভেসে যাওয়া কুয়াশা (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('A calm mountain lake at sunrise with soft mist drifting slowly across the still water, gentle pink and gold light, very calm and wide.', 'very quiet still water'),
+        tint: ['#F4CCD2', '#3A4A5E'],
+      },
+      {
+        art: 'wildflowers',
+        sound: 'wind',
+        look: 'উজ্জ্বল নীল আকাশের নিচে সাদা ডেইজি ফুলের শান্ত মাঠ',
+        voice: 'মনে খারাপ চিন্তা এলে আমরা আল্লাহর কাছে আশ্রয় চাই। আল্লাহ আমাদের ভালো রাখেন।',
+        prompt: veoVoice('A calm field of small white daisies swaying gently under a bright clear blue sky with soft white clouds.', 'a light gentle breeze', 'মনে খারাপ চিন্তা এলে আমরা আল্লাহর কাছে আশ্রয় চাই। আল্লাহ আমাদের ভালো রাখেন।'),
+        tint: ['#F6D6DA', '#4E6A4A'],
+      },
+    ],
+    sources: [
+      'সূরা আন-নাস ১১৪:1 — قُلْ أَعُوذُ بِرَبِّ النَّاسِ',
+      'সূরা আন-নাস ১১৪:2 — مَلِكِ النَّاسِ',
+      'সূরা আন-নাস ১১৪:3 — إِلٰهِ النَّاسِ',
+      'সূরা আন-নাস ১১৪:4 — مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ',
+      'সূরা আন-নাস ১১৪:5 — الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ',
+      'সূরা আন-নাস ১১৪:6 — مِنَ الْجِنَّةِ وَالنَّاسِ',
+    ],
+    checklist: [
+      'ছয় আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো',
+      'অনুবাদ: বলো, আমি আশ্রয় চাই মানুষের রবের কাছে, মানুষের অধিপতির কাছে, মানুষের ইলাহের কাছে, আত্মগোপনকারী কুমন্ত্রণাদাতার অনিষ্ট থেকে, যে মানুষের অন্তরে কুমন্ত্রণা দেয়, জিনের মধ্য থেকে ও মানুষের মধ্য থেকে।',
+      '"الْوَسْوَاسِ الْخَنَّاسِ" এর সহজ অনুবাদ ("কুমন্ত্রণা দিয়ে লুকিয়ে যাওয়া শয়তান") ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("মনে খারাপ চিন্তা এলে আল্লাহর কাছে আশ্রয় চাই") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আন-নাস, আয়াত ১–৬',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু ছয় আয়াত', '"আল-ওয়াসওয়াস" কে সহজ করে "শয়তান" বলা হয়েছে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();

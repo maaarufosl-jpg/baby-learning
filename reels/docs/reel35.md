@@ -1,0 +1,104 @@
+# রিল ৩৫: ছোট্ট সূরা: আন-নাস
+
+ধরন: ছোট আয়াত · দৈর্ঘ্য: প্রায় ৬১ সেকেন্ড · খাড়া ১০৮০×১৯২০ · ৪টি প্রকৃতির দৃশ্য
+
+## পোস্টের ক্যাপশন (কপি করে রিলের বিবরণে দিন)
+
+```
+ছোট্ট সূরা শিখি: সূরা আন-নাস, খারাপ চিন্তা এলে আল্লাহর কাছে আশ্রয় চাই 🌼 (সূরা আন-নাস, আয়াত ১–৬) #ছোট_সূরা #ছোট্ট_মুমিন #IslamicReels
+```
+
+## Gemini ভিডিও (৪টি, প্রতিটি ৮ সেকেন্ড)
+
+1. "ভিডিও ১" এর প্রম্পট পুরোটা কপি করে Gemini-তে দিন। ভিডিও খাড়া (9:16) রাখুন।
+2. ভিডিও তৈরি হলে চ্যাটে পাঠান, লিখুন: "রিল ৩৫, ভিডিও ১"।
+3. একইভাবে পরের ভিডিও।
+4. মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক এলে ভিডিওটা বাদ দিয়ে আবার বানান।
+
+### ভিডিও ১: ভোরের নরম আলোয় নুড়ি-পাথরের শান্ত সৈকতে ছোট ছোট ঢেউ
+
+```
+Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Small gentle waves washing softly over a quiet shore of smooth round pebbles in soft pink dawn light. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: soft natural sounds (very soft gentle waves on pebbles) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "এসো, কুরআনের শেষ সূরাটা শিখি।" The same little boy says the whole line; no other voice speaks. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music.
+```
+
+### ভিডিও ২: সকালের আলোয় আঁকাবাঁকা নদীসহ বিশাল শান্ত উপত্যকা, আকাশে ধীরে ভাসছে মেঘ (তিলাওয়াতের সময়, কোনো কথা নেই)
+
+```
+Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A wide peaceful green valley with a winding river, soft clouds drifting slowly across the sky in gentle morning light, very calm and wide. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — a softly flowing distant river. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+```
+
+### ভিডিও ৩: সূর্যোদয়ে শান্ত পাহাড়ি হ্রদের ওপর ধীরে ভেসে যাওয়া কুয়াশা (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই)
+
+```
+Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A calm mountain lake at sunrise with soft mist drifting slowly across the still water, gentle pink and gold light, very calm and wide. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — very quiet still water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+```
+
+### ভিডিও ৪: উজ্জ্বল নীল আকাশের নিচে সাদা ডেইজি ফুলের শান্ত মাঠ
+
+```
+Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A calm field of small white daisies swaying gently under a bright clear blue sky with soft white clouds. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: soft natural sounds (a light gentle breeze) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "মনে খারাপ চিন্তা এলে আমরা আল্লাহর কাছে আশ্রয় চাই। আল্লাহ আমাদের ভালো রাখেন।" The same little boy says the whole line; no other voice speaks. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music.
+```
+
+ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।
+
+## দৃশ্য (কোনো মানুষ বা প্রাণী নেই)
+
+| দৃশ্য | কী দেখা যাবে | শব্দ |
+|---|---|---|
+| ১ | ভোরের নরম আলোয় নুড়ি-পাথরের শান্ত সৈকতে ছোট ছোট ঢেউ | সৈকতে ছোট ঢেউ |
+| ২ | সকালের আলোয় আঁকাবাঁকা নদীসহ বিশাল শান্ত উপত্যকা, আকাশে ধীরে ভাসছে মেঘ (তিলাওয়াতের সময়, কোনো কথা নেই) | ছোট নদীর পানির শব্দ |
+| ৩ | সূর্যোদয়ে শান্ত পাহাড়ি হ্রদের ওপর ধীরে ভেসে যাওয়া কুয়াশা (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই) | water |
+| ৪ | উজ্জ্বল নীল আকাশের নিচে সাদা ডেইজি ফুলের শান্ত মাঠ | ঘাসের ওপর বাতাস |
+
+## পর্দায় ও কণ্ঠে যা থাকবে
+
+| সময় | কী | বিষয় |
+|---|---|---|
+| ০:০০ | লেখা | ছোট্ট সূরা: আন-নাস |
+| ০:০৭ | লেখা | قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝
+مَلِكِ النَّاسِ ۝
+إِلٰهِ النَّاسِ ۝ |
+| ০:০৭ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১৪:১ |
+| ০:০৯ | লেখা | সূরা আন-নাস, আয়াত ১–৩ |
+| ০:১৪ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১৪:২ |
+| ০:১৯ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১৪:৩ |
+| ০:২৫ | লেখা | مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝
+الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝
+مِنَ الْجِنَّةِ وَالنَّاسِ |
+| ০:২৫ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১৪:৪ |
+| ০:২৭ | লেখা | সূরা আন-নাস, আয়াত ৪–৬ |
+| ০:৩৪ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১৪:৫ |
+| ০:৪২ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ১১৪:৬ |
+| ০:৫০ | লেখা | বলো, আমি আশ্রয় চাই মানুষের রবের কাছে, মানুষের বাদশাহর কাছে, মানুষের ইলাহের কাছে: কুমন্ত্রণা দিয়ে লুকিয়ে যাওয়া শয়তানের অনিষ্ট থেকে, যে মানুষের মনে কুমন্ত্রণা দেয়, জিন ও মানুষের মধ্য থেকে। |
+| ০:৫২ | লেখা | এসো, সূরাটা মুখস্থ করি |
+| ০:৫৮ | শেষ | দৃশ্য মিলিয়ে যায়, শুধু "ছোট্ট মুমিন" নাম প্রায় দেড় সেকেন্ড |
+
+পুরো সময় দৃশ্যের ওপর নরম অন্ধকার স্তর থাকবে, ওপরে ছোট লোগো। প্রকৃতির শব্দ বাজবে, কণ্ঠের সময় একটু কমে যাবে।
+
+## সূত্র
+
+- সূরা আন-নাস ১১৪:1 — قُلْ أَعُوذُ بِرَبِّ النَّاسِ
+- সূরা আন-নাস ১১৪:2 — مَلِكِ النَّاسِ
+- সূরা আন-নাস ১১৪:3 — إِلٰهِ النَّاسِ
+- সূরা আন-নাস ১১৪:4 — مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ
+- সূরা আন-নাস ১১৪:5 — الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ
+- সূরা আন-নাস ১১৪:6 — مِنَ الْجِنَّةِ وَالنَّاسِ
+
+## আলেমের যাচাই-তালিকা
+
+- [ ] ছয় আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো
+- [ ] অনুবাদ: বলো, আমি আশ্রয় চাই মানুষের রবের কাছে, মানুষের অধিপতির কাছে, মানুষের ইলাহের কাছে, আত্মগোপনকারী কুমন্ত্রণাদাতার অনিষ্ট থেকে, যে মানুষের অন্তরে কুমন্ত্রণা দেয়, জিনের মধ্য থেকে ও মানুষের মধ্য থেকে।
+- [ ] "الْوَسْوَاسِ الْخَنَّاسِ" এর সহজ অনুবাদ ("কুমন্ত্রণা দিয়ে লুকিয়ে যাওয়া শয়তান") ঠিক আছে কি না
+- [ ] বাচ্চাদের জন্য শিক্ষা ("মনে খারাপ চিন্তা এলে আল্লাহর কাছে আশ্রয় চাই") ঠিক আছে কি না
+- [ ] Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)
+- [ ] সূত্র: সূরা আন-নাস, আয়াত ১–৬
+- [ ] Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই
+- [ ] দৃশ্যে কোনো মানুষ, প্রাণী বা পাখি নেই (দৃশ্যগুলো কোডে আঁকা)
+- [ ] প্রকৃতির শব্দে (AI দিয়ে তৈরি) কোনো বাদ্যযন্ত্র বা গানের মতো সুর নেই
+- [ ] বাংলা বর্ণনার (AI কণ্ঠ) প্রতিটি বাক্য শুনে ঠিক আছে, বিশেষ করে নামের বাংলা উচ্চারণ
+- [ ] কুরআনের তিলাওয়াত (মিশারি রাশিদ আল-আফাসি) ঠিক জায়গা থেকে শুরু ও শেষ হয়েছে, কোনো শব্দ কাটা পড়েনি
+
+## যেখানে আমি পুরো নিশ্চিত নই
+
+- তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু ছয় আয়াত
+- "আল-ওয়াসওয়াস" কে সহজ করে "শয়তান" বলা হয়েছে
