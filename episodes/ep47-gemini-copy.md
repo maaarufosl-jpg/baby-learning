@@ -83,9 +83,9 @@ Characters: Umayer, a 4-year-old Bangladeshi boy with big warm brown eyes, rosy 
 
 Setting: an open, bright wudu place on a Bangladeshi home's veranda in the afternoon, outside the house and NOT inside a bathroom (no toilet, bathtub or bathroom fixtures anywhere): a low white wash basin with a shiny tap fixed to the outer wall, a small wooden stool in front of it, a soft folded towel on a hook, a few green potted plants, pale blue tiles behind the basin, soft sunlight. Fresh and peaceful.
 
-Action: Umayer helps little Safa, who stands on the small wooden stool, wash her tiny hands under the gently running tap. Then he turns off the tap, raises his right index finger, and says the words softly. Safa raises her tiny finger too, says one word in her tiny voice, and they both smile.
+Action: Little Safa has just finished washing her tiny hands and stands on the small wooden stool; the tap is already off. Right at the start, Umayer turns to her, raises his right index finger and says his line slowly and softly. Then Safa raises her tiny finger too and repeats her line slowly in her tiny voice. After that both of them just smile sweetly; Safa gives a gentle little smile and does not clap.
 
-Pronunciation: Umayer must say the Arabic words clearly and completely, exactly as written: "Ashhadu an la ilaha illallah, wa ashhadu anna Muhammadan 'abduhu wa rasuluh". Do not replace them with any other words.
+Pronunciation: Umayer begins with the very first word "Ashhadu" and says only this, slowly and completely: "Ash-ha-du al-laa i-laa-ha il-lal-laah". Safa then says only: "Laa i-laa-ha il-lal-laah". Do not skip, shorten, add or replace any words.
 
-Dialogue: Umayer, softly, in Bengali: "আশহাদু আল্লা ইলাহা ইল্লাল্লাহ, ওয়া আশহাদু আন্না মুহাম্মাদান আবদুহু ওয়া রাসুলুহ!" Safa, tiny sweet voice: "ইল্লাল্লাহ!"
+Dialogue: Umayer, softly, in Bengali: "আশহাদু আল্লা ইলাহা ইল্লাল্লাহ।" Safa, tiny sweet voice: "লা ইলাহা ইল্লাল্লাহ!"
 ```
