@@ -1950,6 +1950,86 @@ export const reels: Reel[] = [
     ],
     unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু ছয় আয়াত', '"আল-ওয়াসওয়াস" কে সহজ করে "শয়তান" বলা হয়েছে'],
   }),
+  geminiReel({
+    id: 'reel36',
+    theme: 'coral',
+    number: 36,
+    kind: 'ayah',
+    title: 'ছোট্ট সূরা: কুরাইশ',
+    parts: [
+      {lines: [{style: 'title', text: 'ছোট্ট সূরা: কুরাইশ'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'لِإِيلَافِ قُرَيْشٍ ۝\nإِيلَافِهِمْ رِحْلَةَ الشِّتَاءِ وَالصَّيْفِ ۝'},
+          {style: 'source', text: 'সূরা কুরাইশ, আয়াত ১–২', delay: 2},
+        ],
+        // the surah in two halves, ayah by ayah (33 s is too long for one clip)
+        quran: [{ref: '106:1'}, {ref: '106:2'}],
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'فَلْيَعْبُدُوا رَبَّ هٰذَا الْبَيْتِ ۝\nالَّذِي أَطْعَمَهُم مِّن جُوعٍ وَآمَنَهُم مِّنْ خَوْفٍ'},
+          {style: 'source', text: 'সূরা কুরাইশ, আয়াত ৩–৪', delay: 2},
+        ],
+        quran: [{ref: '106:3'}, {ref: '106:4'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'কুরাইশরা শীত ও গরমের সফরে অভ্যস্ত ছিল। তাই তারা যেন এই ঘরের (কাবার) রবের ইবাদত করে, যিনি তাদের ক্ষুধায় খাবার দিয়েছেন আর ভয় থেকে নিরাপদ রেখেছেন।'},
+          {style: 'note', text: 'এসো, সূরাটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // four Gemini clips; clips 1 and 4 carry Gemini's Bengali voice, clips 2 and 3 carry the qari's recitation
+    scenes: [
+      {
+        art: 'snowy-pines',
+        sound: 'wind',
+        look: 'শান্ত পাইন বনে আস্তে আস্তে তুষার পড়ছে (শীত)',
+        voice: 'এসো, আরেকটা ছোট্ট সূরা শিখি।',
+        prompt: veoVoice('Soft snow gently falling in a quiet pine forest in winter, white snow resting on the green branches, calm grey-blue light.', 'a very soft winter breeze', 'এসো, আরেকটা ছোট্ট সূরা শিখি।'),
+        tint: ['#F2C0B0', '#3A4A5E'],
+      },
+      {
+        art: 'desert-day',
+        sound: 'wind',
+        look: 'গ্রীষ্মের উজ্জ্বল আকাশের নিচে স্বচ্ছ পানির পাশে খেজুর গাছের মরূদ্যান (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A peaceful desert oasis with tall date palm trees beside a small pool of clear water, golden sand around it, under a bright summer sky, very calm and wide.', 'a warm soft desert breeze through palm leaves'),
+        tint: ['#F4B49A', '#5A4A3A'],
+      },
+      {
+        art: 'valley-lake',
+        sound: 'water',
+        look: 'সবুজ পাহাড়ের মাঝে শান্ত, নিরাপদ হ্রদ, নরম সকালের আলো (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('A calm, sheltered lake surrounded by soft green hills in gentle morning light, the water perfectly still with tiny ripples, very peaceful and wide.', 'very quiet still water'),
+        tint: ['#F0BCA8', '#2E4A4A'],
+      },
+      {
+        art: 'orange-tree',
+        sound: 'leaves',
+        look: 'উষ্ণ রোদে পাকা লাল ডালিমে ভরা ডাল',
+        voice: 'আল্লাহ আমাদের খাবার দেন, নিরাপদে রাখেন। তাই আমরা আল্লাহর ইবাদত করি।',
+        prompt: veoVoice('Green branches heavy with ripe red pomegranates glowing in warm golden sunlight, leaves moving gently in the breeze.', 'soft rustling leaves', 'আল্লাহ আমাদের খাবার দেন, নিরাপদে রাখেন। তাই আমরা আল্লাহর ইবাদত করি।'),
+        tint: ['#F6C2AE', '#5E3A34'],
+      },
+    ],
+    sources: [
+      'সূরা কুরাইশ ১০৬:1 — لِإِيلَافِ قُرَيْشٍ',
+      'সূরা কুরাইশ ১০৬:2 — إِيلَافِهِمْ رِحْلَةَ الشِّتَاءِ وَالصَّيْفِ',
+      'সূরা কুরাইশ ১০৬:3 — فَلْيَعْبُدُوا رَبَّ هٰذَا الْبَيْتِ',
+      'সূরা কুরাইশ ১০৬:4 — الَّذِي أَطْعَمَهُم مِّن جُوعٍ وَآمَنَهُم مِّنْ خَوْفٍ',
+    ],
+    checklist: [
+      'চার আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো',
+      'অনুবাদ: কুরাইশের আসক্তির কারণে, শীত ও গ্রীষ্মের সফরে তাদের আসক্তির কারণে, তারা যেন এই ঘরের রবের ইবাদত করে, যিনি তাদের ক্ষুধায় আহার দিয়েছেন এবং ভয় থেকে নিরাপদ করেছেন।',
+      'বাচ্চাদের জন্য সহজ অনুবাদ ("কুরাইশরা শীত ও গরমের সফরে অভ্যস্ত ছিল") ও "এই ঘর (কাবা)" ব্যাখ্যা ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("আল্লাহ খাবার দেন, নিরাপদে রাখেন, তাই ইবাদত করি") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা কুরাইশ, আয়াত ১–৪',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু চার আয়াত', 'প্রথম দুই আয়াতের অনুবাদ বাচ্চাদের জন্য সহজ করে একটা বাক্যে লেখা হয়েছে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
