@@ -6,7 +6,7 @@
 
 **সূত্র:** সহিহ মুসলিম ২৩৪ (অজুর পর এই সাক্ষ্য দিলে জান্নাতের আটটি দরজা খুলে যায়)। হাদিসের পূর্ণ রূপে "ওয়াহদাহু লা শারিকা লাহ" অংশও আছে; ছোটদের জন্য সংক্ষিপ্ত রূপ রাখা হয়েছে। ছাড়ার আগে আলেমকে দিয়ে যাচাই করিয়ে নিন।
 
-**খেয়াল রাখুন:** নবীজি ﷺ-কে কোথাও দেখানো হয়নি। অজুর পুরো নিয়ম দেখানো হয়নি, শুধু অজু শেষের মুহূর্ত।
+**খেয়াল রাখুন:** অজুর জায়গাটা বাথরুমের ভেতরে না রেখে বারান্দায় রাখা হয়েছে, কারণ বাথরুমে আল্লাহর নাম/দোয়া পড়া অপছন্দনীয়। নবীজি ﷺ-কে কোথাও দেখানো হয়নি। অজুর পুরো নিয়ম দেখানো হয়নি, শুধু অজু শেষের মুহূর্ত।
 
 **ছোট পর্ব:** দৃশ্য ১ (ছোট সালাম) আর দৃশ্য ৭ (বিদায়) বানাতে হবে না, ওগুলো আমি বানিয়ে রাখব। শুধু দৃশ্য ২ থেকে ৬ বানালেই হবে, মোট ৫টা ভিডিও।
 
@@ -19,7 +19,7 @@
 
 Characters: Umayer, a 4-year-old Bangladeshi boy with big warm brown eyes, rosy cheeks, short dark brown hair, a white crocheted prayer cap, a light sky-blue knee-length panjabi, white pajama trousers; Ma, the children's young mother with a kind gentle face, wearing a long lavender-blue khimar that covers her hair, ears, neck and chest and falls to her waist, over a sage-green abaya.
 
-Setting: a clean, bright Bangladeshi home's wudu corner in the afternoon: a low white sink with a shiny tap, a small wooden stool in front of it, a soft folded towel on a hook, a few green potted plants, pale blue tiled walls, sunlight from a small window. Fresh and peaceful.
+Setting: an open, bright wudu place on a Bangladeshi home's veranda in the afternoon, outside the house and NOT inside a bathroom (no toilet, bathtub or bathroom fixtures anywhere): a low white wash basin with a shiny tap fixed to the outer wall, a small wooden stool in front of it, a soft folded towel on a hook, a few green potted plants, pale blue tiles behind the basin, soft sunlight. Fresh and peaceful.
 
 Action: Umayer, his sleeves rolled up, turns off the tap after finishing his wudu; tiny water drops sparkle on his face and hands. He turns to Ma happily and speaks. Ma smiles, gently pats his face dry with the soft towel and answers warmly.
 
@@ -33,7 +33,7 @@ Dialogue: Umayer, happy, in Bengali: "মা, আমার অজু শেষ!"
 
 Characters: Ma, the children's young mother with a kind gentle face, wearing a long lavender-blue khimar that covers her hair, ears, neck and chest and falls to her waist, over a sage-green abaya; Umayer, a 4-year-old Bangladeshi boy with big warm brown eyes, rosy cheeks, short dark brown hair, a white crocheted prayer cap, a light sky-blue knee-length panjabi, white pajama trousers.
 
-Setting: a clean, bright Bangladeshi home's wudu corner in the afternoon: a low white sink with a shiny tap, a small wooden stool in front of it, a soft folded towel on a hook, a few green potted plants, pale blue tiled walls, sunlight from a small window. Fresh and peaceful.
+Setting: an open, bright wudu place on a Bangladeshi home's veranda in the afternoon, outside the house and NOT inside a bathroom (no toilet, bathtub or bathroom fixtures anywhere): a low white wash basin with a shiny tap fixed to the outer wall, a small wooden stool in front of it, a soft folded towel on a hook, a few green potted plants, pale blue tiles behind the basin, soft sunlight. Fresh and peaceful.
 
 Action: Ma kneels beside Umayer near the sink and teaches him warmly and slowly, raising her right index finger gently. Umayer listens with big shining eyes and nods. Keep the characters low and to the left so the top right of the frame shows only the plain pale blue tiled wall, with no window, towel or objects there.
 
@@ -49,7 +49,7 @@ Dialogue: Ma, slowly and clearly, in Bengali: "অজুর পরে বলি,
 
 Characters: Ma, the children's young mother with a kind gentle face, wearing a long lavender-blue khimar that covers her hair, ears, neck and chest and falls to her waist, over a sage-green abaya; Umayer, a 4-year-old Bangladeshi boy with big warm brown eyes, rosy cheeks, short dark brown hair, a white crocheted prayer cap, a light sky-blue knee-length panjabi, white pajama trousers.
 
-Setting: a clean, bright Bangladeshi home's wudu corner in the afternoon: a low white sink with a shiny tap, a small wooden stool in front of it, a soft folded towel on a hook, a few green potted plants, pale blue tiled walls, sunlight from a small window. Fresh and peaceful.
+Setting: an open, bright wudu place on a Bangladeshi home's veranda in the afternoon, outside the house and NOT inside a bathroom (no toilet, bathtub or bathroom fixtures anywhere): a low white wash basin with a shiny tap fixed to the outer wall, a small wooden stool in front of it, a soft folded towel on a hook, a few green potted plants, pale blue tiles behind the basin, soft sunlight. Fresh and peaceful.
 
 Action: Ma, kneeling beside Umayer near the sink, says the words very slowly in two parts and Umayer repeats each part right after her, raising his small right index finger, while soft golden sparkles float around them. Keep the characters low and to the left so the top right of the frame shows only the plain pale blue tiled wall, with no window, towel or objects there.
 
@@ -81,7 +81,7 @@ Dialogue: Umayer, cheerful and slow, in Bengali: "এবার তুমি ব�
 
 Characters: Umayer, a 4-year-old Bangladeshi boy with big warm brown eyes, rosy cheeks, short dark brown hair, a white crocheted prayer cap, a light sky-blue knee-length panjabi, white pajama trousers; Safa, Umayer's 2-year-old little sister with a round chubby face and big brown eyes, wearing a white under-cap and a soft pink hijab fully covering her hair, ears and neck with a small white flower clip and a light yellow frock with tiny white dots.
 
-Setting: a clean, bright Bangladeshi home's wudu corner in the afternoon: a low white sink with a shiny tap, a small wooden stool in front of it, a soft folded towel on a hook, a few green potted plants, pale blue tiled walls, sunlight from a small window. Fresh and peaceful.
+Setting: an open, bright wudu place on a Bangladeshi home's veranda in the afternoon, outside the house and NOT inside a bathroom (no toilet, bathtub or bathroom fixtures anywhere): a low white wash basin with a shiny tap fixed to the outer wall, a small wooden stool in front of it, a soft folded towel on a hook, a few green potted plants, pale blue tiles behind the basin, soft sunlight. Fresh and peaceful.
 
 Action: Umayer helps little Safa, who stands on the small wooden stool, wash her tiny hands under the gently running tap. Then he turns off the tap, raises his right index finger, and says the words softly. Safa raises her tiny finger too, says one word in her tiny voice, and they both smile.
 
