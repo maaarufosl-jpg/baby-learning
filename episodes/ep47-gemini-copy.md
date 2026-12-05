@@ -87,5 +87,5 @@ Action: Umayer helps little Safa, who stands on the small wooden stool, wash her
 
 Pronunciation: Umayer must say the Arabic words clearly and completely, exactly as written: "Ashhadu an la ilaha illallah, wa ashhadu anna Muhammadan 'abduhu wa rasuluh". Do not replace them with any other words.
 
-Dialogue: Umayer, softly, in Bengali: "আশহাদু আল্লা ইলাহা ইল্লাল্লাহ, ওয়া আশহাদু আন্না মুহাম্মাদান আবদুহু ওয়া রাসুলুহ!" Safa, tiny sweet voice: "আমিন!"
+Dialogue: Umayer, softly, in Bengali: "আশহাদু আল্লা ইলাহা ইল্লাল্লাহ, ওয়া আশহাদু আন্না মুহাম্মাদান আবদুহু ওয়া রাসুলুহ!" Safa, tiny sweet voice: "ইল্লাল্লাহ!"
 ```
