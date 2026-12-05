@@ -25,6 +25,10 @@ export const EP47_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'ওয়া আশহাদু আন্না মুহাম্মাদান\nআবদুহু ওয়া রাসুলুহ।', from: 0.54, to: 0.9, top: 730},
     {type: 'footnote', text: 'সহিহ মুসলিম ২৩৪'},
   ],
+  // Two parts in turns; Umayer is still finishing at the very end of the clip, so nothing is cut there.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.1, to: 1, pop: true, align: 'right', scale: 0.5, hideArabic: true, times: [0.129, 0.653]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -55,6 +59,7 @@ export const EP47_CONFIG: ClipConfig = {
   trim: {
     2: [1.5, 9.3],
     3: [1.0, 9.2],
+    4: [1.0, 10.1],
     7: [3.8, 8.6],
   },
 };
