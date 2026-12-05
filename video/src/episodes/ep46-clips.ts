@@ -35,6 +35,11 @@ export const EP46_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.07, to: 0.2},
     {type: 'repeat', parts: [0.347, 0.614, 0.733], until: 1, align: 'right', scale: 0.4},
   ],
+  // They say the dua at the doorway, then step out towards the camera; Safa says "আমিন" near the end.
+  6: [
+    {type: 'say', who: 'umayer', text: 'আল্লাহুম্মা ইন্নি\nআসআলুকা মিন ফাদলিক!', from: 0.14, to: 0.48, top: 830},
+    {type: 'say', who: 'safa', text: 'আমিন!', from: 0.78, to: 0.91, top: 880},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -67,6 +72,7 @@ export const EP46_CONFIG: ClipConfig = {
     3: [1.1, 7.2],
     4: [0.3, 5.9],
     5: [0.6, 8.5],
+    6: [1.0, 9.3],
     7: [3.8, 8.6],
   },
 };
