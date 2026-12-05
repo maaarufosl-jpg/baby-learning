@@ -14,10 +14,10 @@ export const EP47_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!', from: 0.08, to: 0.55, top: 860},
     {type: 'recap', from: 0.45, to: 1},
   ],
-  // Umayer finishes wudu; Ma dries his face with the towel as she answers.
+  // Regenerated on the veranda (the first take was set in a bathroom; kept in assets/scene-originals/ep47). Umayer finishes wudu; Ma dries his face with the towel as she answers.
   2: [
-    {type: 'say', who: 'umayer', text: 'মা, আমার অজু শেষ!', from: 0.15, to: 0.4, top: 880},
-    {type: 'say', who: 'ammu', text: 'মাশাআল্লাহ!\nঅজুর পরে একটা সুন্দর দোয়া বলি।', from: 0.45, to: 0.88, top: 780},
+    {type: 'say', who: 'umayer', text: 'মা, আমার অজু শেষ!', from: 0.23, to: 0.45, top: 880},
+    {type: 'say', who: 'ammu', text: 'মাশাআল্লাহ!\nঅজুর পরে একটা সুন্দর দোয়া বলি।', from: 0.53, to: 0.9, top: 780},
   ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
@@ -47,7 +47,7 @@ export const EP47_CONFIG: ClipConfig = {
   introSeconds: 2.5,
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
-    2: [1.2, 9.0],
+    2: [1.5, 9.3],
     7: [3.8, 8.6],
   },
 };
