@@ -963,6 +963,11 @@
         "file": "clips/reel36/_ready/scene1.mp4",
         "seconds": 10.1,
         "soundEnd": 4.4
+      },
+      "3": {
+        "file": "clips/reel36/_ready/scene3.mp4",
+        "seconds": 10.1,
+        "soundEnd": 10
       }
     }
   }
