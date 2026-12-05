@@ -19,6 +19,12 @@ export const EP47_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'মা, আমার অজু শেষ!', from: 0.23, to: 0.45, top: 880},
     {type: 'say', who: 'ammu', text: 'মাশাআল্লাহ!\nঅজুর পরে একটা সুন্দর দোয়া বলি।', from: 0.53, to: 0.9, top: 780},
   ],
+  // Bubbles sit higher so the source note below does not touch them.
+  3: [
+    {type: 'say', who: 'ammu', text: 'অজুর পরে বলি,\nআশহাদু আল্লা ইলাহা ইল্লাল্লাহ,', from: 0.11, to: 0.53, top: 730},
+    {type: 'say', who: 'ammu', text: 'ওয়া আশহাদু আন্না মুহাম্মাদান\nআবদুহু ওয়া রাসুলুহ।', from: 0.54, to: 0.9, top: 730},
+    {type: 'footnote', text: 'সহিহ মুসলিম ২৩৪'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -48,6 +54,7 @@ export const EP47_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [1.5, 9.3],
+    3: [1.0, 9.2],
     7: [3.8, 8.6],
   },
 };
