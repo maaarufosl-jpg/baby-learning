@@ -1,6 +1,6 @@
 import clips from './ep49.clips.json';
 import type {ClipConfig, ClipOverlay, SceneMedia} from './clip-types';
-import {EP49_CONFIG} from './ep48-clips';
+import {EP48_CONFIG} from './ep48-clips';
 
 /**
  * Episode 49 "ঘুমের আগে তিনটা সুন্দর কথা" from Gemini clips (scene numbers follow episodes/ep49-gemini-copy.md).
@@ -18,6 +18,11 @@ export const EP49_OVERLAYS: Record<number, ClipOverlay[]> = {
   2: [
     {type: 'say', who: 'umayer', text: 'মা, আমি ঘুমের দোয়া বলেছি!', from: 0.12, to: 0.38, top: 880},
     {type: 'say', who: 'ammu', text: 'মাশাআল্লাহ! এবার আঙুলে গুনে\nতিনটা সুন্দর কথা বলি।', from: 0.41, to: 0.84, top: 830},
+  ],
+  // Ma counts the three words on her fingers. Bubble sits higher so the source note below does not touch it; a stray sound after 8.3s is cut.
+  3: [
+    {type: 'say', who: 'ammu', text: 'ঘুমের আগে বলি,\nসুবহানাল্লাহ, আলহামদুলিল্লাহ, আল্লাহু আকবার।', from: 0.11, to: 0.78, top: 730},
+    {type: 'footnote', text: 'সহিহ বুখারি ৩৭০৫, সহিহ মুসলিম ২৭২৭'},
   ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
@@ -48,6 +53,7 @@ export const EP49_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [0.8, 8.5],
+    3: [0.8, 8.3],
     7: [3.8, 8.6],
   },
 };
