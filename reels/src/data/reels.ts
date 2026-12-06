@@ -2030,6 +2030,71 @@ export const reels: Reel[] = [
     ],
     unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু চার আয়াত', 'প্রথম দুই আয়াতের অনুবাদ বাচ্চাদের জন্য সহজ করে একটা বাক্যে লেখা হয়েছে'],
   }),
+  geminiReel({
+    id: 'reel37',
+    theme: 'sky',
+    number: 37,
+    kind: 'ayah',
+    title: 'ছোট্ট সূরা: আন-নাসর',
+    parts: [
+      {lines: [{style: 'title', text: 'ছোট্ট সূরা: আন-নাসর'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'إِذَا جَاءَ نَصْرُ اللّٰهِ وَالْفَتْحُ ۝\nوَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللّٰهِ أَفْوَاجًا ۝\nفَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ ۚ إِنَّهُ كَانَ تَوَّابًا'},
+          {style: 'source', text: 'সূরা আন-নাসর, আয়াত ১–৩', delay: 2},
+        ],
+        // the whole surah, ayah by ayah
+        quran: [{ref: '110:1'}, {ref: '110:2'}, {ref: '110:3'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'যখন আল্লাহর সাহায্য ও বিজয় আসবে, আর তুমি দেখবে মানুষ দলে দলে আল্লাহর দ্বীনে আসছে, তখন তোমার রবের প্রশংসা করো আর তাঁর কাছে মাফ চাও। তিনি তো তওবা কবুল করেন।'},
+          {style: 'note', text: 'এসো, সূরাটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'clouds-part',
+        sound: 'wind',
+        look: 'কালো মেঘ সরে গিয়ে সবুজ মাঠের ওপর উজ্জ্বল রোদ',
+        voice: 'এসো, আল্লাহর সাহায্যের একটা ছোট্ট সূরা শিখি।',
+        prompt: veoVoice('Dark grey clouds slowly parting to let bright golden sunlight pour down over wide green fields, the land lighting up.', 'a soft breeze after rain', 'এসো, আল্লাহর সাহায্যের একটা ছোট্ট সূরা শিখি।'),
+        tint: ['#A9CDEB', '#3A4E6A'],
+      },
+      {
+        art: 'streams-join',
+        sound: 'stream',
+        look: 'সবুজ উপত্যকায় কয়েকটা ছোট পাহাড়ি ঝরনা মিলে এক চওড়া স্বচ্ছ নদী (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('Several small clear mountain streams flowing together and joining into one wide, clear river in a green valley, seen from above, very calm and wide.', 'gently flowing water'),
+        tint: ['#9CC8E8', '#2E4A5E'],
+      },
+      {
+        art: 'golden-meadow',
+        sound: 'wind',
+        look: 'সকালের উজ্জ্বল রোদে হলুদ সরিষা ফুলের বিশাল মাঠ',
+        voice: 'আল্লাহ আমাদের সাহায্য করেন। তাই আমরা আল্লাহর প্রশংসা করি, আর তাঁর কাছে মাফ চাই।',
+        prompt: veoVoice('A vast field of bright yellow mustard flowers swaying gently under a clear blue morning sky with soft white clouds.', 'a light gentle breeze', 'আল্লাহ আমাদের সাহায্য করেন। তাই আমরা আল্লাহর প্রশংসা করি, আর তাঁর কাছে মাফ চাই।'),
+        tint: ['#C6E0F4', '#6A6A2E'],
+      },
+    ],
+    sources: [
+      'সূরা আন-নাসর ১১০:1 — إِذَا جَاءَ نَصْرُ اللّٰهِ وَالْفَتْحُ',
+      'সূরা আন-নাসর ১১০:2 — وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللّٰهِ أَفْوَاجًا',
+      'সূরা আন-নাসর ১১০:3 — فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ ۚ إِنَّهُ كَانَ تَوَّابًا',
+    ],
+    checklist: [
+      'তিন আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো',
+      'অনুবাদ: যখন আল্লাহর সাহায্য ও বিজয় আসবে, এবং তুমি মানুষকে দলে দলে আল্লাহর দ্বীনে প্রবেশ করতে দেখবে, তখন তোমার রবের প্রশংসাসহ তাসবিহ পাঠ করো এবং তাঁর কাছে ক্ষমা প্রার্থনা করো; নিশ্চয়ই তিনি তওবা কবুলকারী।',
+      '"فَسَبِّحْ بِحَمْدِ رَبِّكَ" এর সহজ অনুবাদ ("তোমার রবের প্রশংসা করো") বাচ্চাদের জন্য ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("আল্লাহ সাহায্য করেন, তাই প্রশংসা করি ও মাফ চাই") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আন-নাসর, আয়াত ১–৩',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু তিন আয়াত', '"তাসবিহ পাঠ করো" অংশটা সহজ করে "প্রশংসা করো" লেখা হয়েছে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();

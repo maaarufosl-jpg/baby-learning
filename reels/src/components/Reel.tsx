@@ -104,7 +104,7 @@ const SceneLayer: React.FC<{reel: Reel; i: number; media: Media; seconds: number
       {clip ? (
         <OffthreadVideo
           src={staticFile(clip.file)}
-          playbackRate={Math.min(1, Math.max(scene.voice ? 0.7 : 0.38, clip.seconds / need))}
+          playbackRate={Math.min(1, Math.max(scene.voice ? 0.7 : 0.33, clip.seconds / need))}
           volume={(f) => (loud ? 1 : 0.7) * duck(offset + f / fps)}
           style={{width: '100%', height: '100%', objectFit: 'cover'}}
         />
