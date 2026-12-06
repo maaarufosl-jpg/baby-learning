@@ -18,19 +18,19 @@
 ### ভিডিও ১: ভোরের আলোয় বরফঢাকা পাহাড়চূড়া
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Snow-capped mountain peaks glowing pink and gold in the first light of dawn, thin clouds drifting below the peaks. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — cold mountain wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Snow-capped mountain peaks glowing pink and gold in the first light of dawn, thin clouds drifting below the peaks. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — cold mountain wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: বাতাসে দোলা রঙিন বুনো ফুলের মাঠ
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A field of colourful wildflowers swaying softly in the breeze on a sunny hillside, shallow depth of field, blue sky above. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — light breeze through flowers. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A field of colourful wildflowers swaying softly in the breeze on a sunny hillside, shallow depth of field, blue sky above. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — light breeze through flowers. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ৩: পাহাড়ের ওপর তারাভরা রাতের আকাশ, ছায়াপথ ধীরে ঘুরছে
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A clear starry night sky with the Milky Way slowly turning above the dark silhouette of hills, time-lapse, deep blue tones. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — quiet night air and soft crickets. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A clear starry night sky with the Milky Way slowly turning above the dark silhouette of hills, time-lapse, deep blue tones. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — quiet night air and soft crickets. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।

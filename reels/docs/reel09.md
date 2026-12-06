@@ -18,19 +18,19 @@
 ### ভিডিও ১: সবুজ ধানক্ষেতে নরম বৃষ্টি
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Soft rain falling on bright green rice paddies, drops landing on the young rice leaves, misty hills far away. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — gentle rain. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Soft rain falling on bright green rice paddies, drops landing on the young rice leaves, misty hills far away. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — gentle rain. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: সোনালি পাকা ধানের শিষ বাতাসে দুলছে
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Golden ripe rice stalks heavy with grain swaying in the wind at sunset, warm light, close shot. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — wind through the rice field. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Golden ripe rice stalks heavy with grain swaying in the wind at sunset, warm light, close shot. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — wind through the rice field. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ৩: পাকা আমে ভরা গাছের ডাল, পাতার ফাঁকে রোদ
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Ripe mangoes hanging from a leafy mango tree branch, sunlight filtering through the leaves, gentle movement in the breeze. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — soft breeze and faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Ripe mangoes hanging from a leafy mango tree branch, sunlight filtering through the leaves, gentle movement in the breeze. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — soft breeze and faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।

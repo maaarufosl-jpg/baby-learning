@@ -18,19 +18,19 @@
 ### ভিডিও ১: নীলাভ সন্ধ্যায় স্থির হ্রদে পাহাড়ের প্রতিচ্ছবি
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A perfectly still mountain lake at blue hour, the mountains mirrored on the glassy water, very calm. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — near silence with very soft water lapping. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A perfectly still mountain lake at blue hour, the mountains mirrored on the glassy water, very calm. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — near silence with very soft water lapping. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: ভোরে বনের মাঝে হ্রদের ওপর কুয়াশা ভাসছে
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Morning mist floating slowly over a quiet forest lake at dawn, pine trees on the shore, soft pale light. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — quiet morning air and faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Morning mist floating slowly over a quiet forest lake at dawn, pine trees on the shore, soft pale light. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — quiet morning air and faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ৩: উপত্যকার ওপর দিয়ে ধীরে ভেসে যাওয়া সাদা মেঘ
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. White fluffy clouds drifting slowly over a wide green valley, time-lapse, cloud shadows moving gently across the land. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — soft wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. White fluffy clouds drifting slowly over a wide green valley, time-lapse, cloud shadows moving gently across the land. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — soft wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।

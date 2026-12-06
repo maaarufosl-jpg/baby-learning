@@ -18,19 +18,19 @@
 ### ভিডিও ১: ভোরে শান্ত চওড়া নদী, পানিতে আকাশের নরম রং
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A wide calm river at dawn with light mist on the water. The soft pastel sky is reflected on the smooth surface, gentle ripples. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — quiet lapping water and faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A wide calm river at dawn with light mist on the water. The soft pastel sky is reflected on the smooth surface, gentle ripples. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — quiet lapping water and faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: নীল আকাশের নিচে ডালে ফুটে থাকা সাদা ফুল, পাপড়ি ভেসে যাচ্ছে
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Branches full of white blossoms against a clear blue sky, a few petals drifting slowly through the air. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — soft breeze through branches. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Branches full of white blossoms against a clear blue sky, a few petals drifting slowly through the air. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — soft breeze through branches. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ৩: সবুজ পাহাড়ি ঝরনা, পাথরের ওপর দিয়ে সাদা পানি নামছে
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A clear waterfall flowing down mossy rocks in a lush green mountain forest, white water falling into a small clear pool. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — the steady sound of falling water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A clear waterfall flowing down mossy rocks in a lush green mountain forest, white water falling into a small clear pool. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — the steady sound of falling water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।

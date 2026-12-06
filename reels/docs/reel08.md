@@ -18,19 +18,19 @@
 ### ভিডিও ১: সবুজ মাঠের মাঝে একা দাঁড়িয়ে থাকা বড় ছায়াঘেরা গাছ
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A single large leafy tree standing in a green meadow on a sunny morning, its branches moving gently in the breeze. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — wind in the leaves and faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A single large leafy tree standing in a green meadow on a sunny morning, its branches moving gently in the breeze. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — wind in the leaves and faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: নিচ থেকে গাছের ডালপালা আর পাতার ফাঁকে আকাশ
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Looking straight up into the green canopy of a tall tree, sunlight flickering through the moving leaves against a blue sky. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — leaves rustling. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Looking straight up into the green canopy of a tall tree, sunlight flickering through the moving leaves against a blue sky. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — leaves rustling. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ৩: পাকা ফলে ভরা গাছের ডাল, হালকা রোদ
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Branches of a fruit tree heavy with ripe oranges glowing in soft afternoon sunlight, leaves moving slightly in the wind. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — gentle breeze. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Branches of a fruit tree heavy with ripe oranges glowing in soft afternoon sunlight, leaves moving slightly in the wind. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — gentle breeze. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।

@@ -18,13 +18,13 @@
 ### ভিডিও ১: সোনালি বিকেলে বাতাসে দোল খাওয়া লম্বা ঘাসের মাঠ
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A wide meadow of tall grass swaying gently in the wind at golden hour, warm low sunlight shining through the grass tips. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — wind moving through the grass. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A wide meadow of tall grass swaying gently in the wind at golden hour, warm low sunlight shining through the grass tips. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — wind moving through the grass. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: সকালের আলোয় শিশিরভেজা গোলাপি আর সাদা ফুলের বাগান
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A garden of soft pink and white roses covered in morning dew, petals moving very slightly in the breeze, warm morning light. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — light breeze and faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A garden of soft pink and white roses covered in morning dew, petals moving very slightly in the breeze, warm morning light. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — light breeze and faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।

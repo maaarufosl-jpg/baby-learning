@@ -18,19 +18,19 @@
 ### ভিডিও ১: পাহাড়ি হ্রদের ওপর তারাভরা রাতের আকাশ
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A deep starry night sky over a calm mountain lake, stars reflected on the water, slow time-lapse of the stars moving. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — quiet night with soft water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A deep starry night sky over a calm mountain lake, stars reflected on the water, slow time-lapse of the stars moving. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — quiet night with soft water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: তারাভরা আকাশের নিচে মরুভূমির বালিয়াড়ি
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Gentle sand dunes under a vast starry night sky with a thin moon, the Milky Way glowing above, very still. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — very soft desert night wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Gentle sand dunes under a vast starry night sky with a thin moon, the Milky Way glowing above, very still. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — very soft desert night wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ৩: ভোরের আগে দিগন্তে প্রথম আলো (ফজরের সময়)
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. The first light of dawn appearing on the horizon over quiet hills, deep blue sky slowly turning orange and pink, a few stars fading. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — still early morning air and very faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. The first light of dawn appearing on the horizon over quiet hills, deep blue sky slowly turning orange and pink, a few stars fading. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — still early morning air and very faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।

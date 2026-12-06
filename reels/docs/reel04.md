@@ -18,19 +18,19 @@
 ### ভিডিও ১: পাহাড়ি ছড়ায় পাথরের ওপর দিয়ে স্বচ্ছ পানি বয়ে যাচ্ছে
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Crystal clear water flowing over smooth stones in a shallow mountain stream, sunlight sparkling on the surface, close and calm. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — clear flowing water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Crystal clear water flowing over smooth stones in a shallow mountain stream, sunlight sparkling on the surface, close and calm. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — clear flowing water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: ভোরে সবুজ পাতার ওপর শিশিরবিন্দু, ধীরে গড়িয়ে পড়ছে
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Macro shot of fresh dew drops on bright green leaves at early morning, one drop slowly rolling down the leaf, soft sunlight behind. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — quiet morning air and faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Macro shot of fresh dew drops on bright green leaves at early morning, one drop slowly rolling down the leaf, soft sunlight behind. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — quiet morning air and faint distant birdsong. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ৩: শান্ত হ্রদের পানিতে বৃষ্টির ফোঁটা, ছোট ছোট বৃত্ত
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Soft rain falling on the still surface of a calm lake, gentle rings spreading on the water, misty green shore in the background. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — soft rain on water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Soft rain falling on the still surface of a calm lake, gentle rings spreading on the water, misty green shore in the background. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — soft rain on water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।

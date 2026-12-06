@@ -18,19 +18,19 @@
 ### ভিডিও ১: নীল আকাশে একা সূর্য, নিচে সোনালি বালিয়াড়ি
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A single bright sun in a clear blue sky above soft golden sand dunes, gentle wind moving fine sand. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — soft desert wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A single bright sun in a clear blue sky above soft golden sand dunes, gentle wind moving fine sand. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — soft desert wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: ভোরের আলোয় একটা উঁচু বরফঢাকা পাহাড়চূড়া
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. One tall snow-capped mountain peak glowing in soft dawn light, thin mist at its foot, calm sky. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — cool mountain wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. One tall snow-capped mountain peak glowing in soft dawn light, thin mist at its foot, calm sky. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — cool mountain wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ৩: রাতের শান্ত সমুদ্রের ওপর একটা পূর্ণ চাঁদ
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A single full moon above a calm night sea, its silver light shimmering in a path across the water. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — gentle sea waves at night. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A single full moon above a calm night sea, its silver light shimmering in a path across the water. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — gentle sea waves at night. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।

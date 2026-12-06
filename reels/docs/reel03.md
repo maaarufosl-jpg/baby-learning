@@ -18,19 +18,19 @@
 ### ভিডিও ১: পাহাড়ের ওপর ঘন ধূসর মেঘ, ধীরে চলছে
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Heavy dark grey clouds slowly moving over a quiet mountain range, the light dim and moody, calm and not frightening. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — low wind and a very distant soft rumble of thunder. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Heavy dark grey clouds slowly moving over a quiet mountain range, the light dim and moody, calm and not frightening. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — low wind and a very distant soft rumble of thunder. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: মেঘ সরে যাচ্ছে, ফাঁক দিয়ে সূর্যের আলোর রেখা নামছে
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. The dark clouds slowly part over green mountains and bright rays of sunlight beam down through the gap, lighting up the valley. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — gentle wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. The dark clouds slowly part over green mountains and bright rays of sunlight beam down through the gap, lighting up the valley. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — gentle wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ৩: বৃষ্টির পর সবুজ উপত্যকার ওপর রংধনু
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A soft rainbow over a fresh green valley right after rain, drops glistening on the grass, clear blue sky returning. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — dripping water and soft breeze. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A soft rainbow over a fresh green valley right after rain, drops glistening on the grass, clear blue sky returning. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — dripping water and soft breeze. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।

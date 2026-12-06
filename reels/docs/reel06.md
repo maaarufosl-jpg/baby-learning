@@ -18,19 +18,19 @@
 ### ভিডিও ১: সন্ধ্যায় শান্ত হ্রদে ডুবন্ত সূর্যের আলো
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A calm lake at dusk, the setting sun glowing softly on the water, purple and orange sky slowly darkening. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — quiet evening air and soft lapping water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A calm lake at dusk, the setting sun glowing softly on the water, purple and orange sky slowly darkening. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — quiet evening air and soft lapping water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: চাঁদের আলোয় ধীরে ভেসে যাওয়া মেঘ
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Soft clouds drifting slowly across a bright full moon in a dark blue night sky, silver light on the cloud edges. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — gentle night wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Soft clouds drifting slowly across a bright full moon in a dark blue night sky, silver light on the cloud edges. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — gentle night wind. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ৩: চাঁদের আলোয় বনের মাঝ দিয়ে বয়ে যাওয়া নদী
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. A quiet river winding through a dark forest under a bright moon and stars, moonlight shimmering on the water. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — softly flowing water at night. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A quiet river winding through a dark forest under a bright moon and stars, moonlight shimmering on the water. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — softly flowing water at night. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।

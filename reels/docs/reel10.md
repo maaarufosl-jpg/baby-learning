@@ -18,19 +18,19 @@
 ### ভিডিও ১: কুয়াশা ঢাকা পাহাড়ি বনে নরম বৃষ্টি
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Gentle rain falling over a misty green hill forest, layers of trees fading into soft fog. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — soft steady rain on leaves. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Gentle rain falling over a misty green hill forest, layers of trees fading into soft fog. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — soft steady rain on leaves. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: সবুজ মাঠের মাঝ দিয়ে বয়ে যাওয়া নদীতে বৃষ্টি
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Light rain falling on a calm river winding through green fields, rings spreading on the water, soft grey sky. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — rain falling on water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Light rain falling on a calm river winding through green fields, rings spreading on the water, soft grey sky. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — rain falling on water. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ৩: ফুলের মাঠে বৃষ্টি, তারপর মেঘ সরে আলো
 
 ```
-Vertical 9:16 video, 8 seconds, photorealistic cinematic nature footage. Soft rain over a green meadow dotted with small white and yellow flowers, clouds slowly parting and warm light returning. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — gentle rain and a light breeze. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Soft rain over a green meadow dotted with small white and yellow flowers, clouds slowly parting and warm light returning. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — gentle rain and a light breeze. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।
