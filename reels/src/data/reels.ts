@@ -2095,6 +2095,89 @@ export const reels: Reel[] = [
     ],
     unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু তিন আয়াত', '"তাসবিহ পাঠ করো" অংশটা সহজ করে "প্রশংসা করো" লেখা হয়েছে'],
   }),
+  geminiReel({
+    id: 'reel38',
+    theme: 'teal',
+    number: 38,
+    kind: 'ayah',
+    title: 'ছোট্ট সূরা: আল-কাফিরুন',
+    parts: [
+      {lines: [{style: 'title', text: 'ছোট্ট সূরা: আল-কাফিরুন'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'قُلْ يَا أَيُّهَا الْكَافِرُونَ ۝\nلَا أَعْبُدُ مَا تَعْبُدُونَ ۝\nوَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ ۝'},
+          {style: 'source', text: 'সূরা আল-কাফিরুন, আয়াত ১–৩', delay: 2},
+        ],
+        // the surah in two halves, ayah by ayah (44 s is too long for one clip)
+        quran: [{ref: '109:1'}, {ref: '109:2'}, {ref: '109:3'}],
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'وَلَا أَنَا عَابِدٌ مَّا عَبَدتُّمْ ۝\nوَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ ۝\nلَكُمْ دِينُكُمْ وَلِيَ دِينِ'},
+          {style: 'source', text: 'সূরা আল-কাফিরুন, আয়াত ৪–৬', delay: 2},
+        ],
+        quran: [{ref: '109:4'}, {ref: '109:5'}, {ref: '109:6'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'বলো, হে অবিশ্বাসীরা! তোমরা যার ইবাদত করো, আমি তার ইবাদত করি না, আর কখনো করব না। আর আমি যাঁর ইবাদত করি, তোমরা তাঁর ইবাদত করো না। তোমাদের ধর্ম তোমাদের, আমার ধর্ম আমার।'},
+          {style: 'note', text: 'এসো, সূরাটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // four Gemini clips; clips 1 and 4 carry Gemini's Bengali voice, clips 2 and 3 carry the qari's recitation
+    scenes: [
+      {
+        art: 'lone-tree',
+        sound: 'wind',
+        look: 'ভোরের আলোয় সবুজ পাহাড়ের ওপর একটা সোজা, শক্ত গাছ, নিচে কুয়াশা',
+        voice: 'এসো, আজ নতুন একটা ছোট্ট সূরা শিখি।',
+        prompt: veoVoice('A single tall, straight tree standing firm on top of a green hill at sunrise, soft mist in the valley below, golden light on its leaves.', 'a soft morning breeze', 'এসো, আজ নতুন একটা ছোট্ট সূরা শিখি।'),
+        tint: ['#9EDCD4', '#24484A'],
+      },
+      {
+        art: 'river-valley',
+        sound: 'water',
+        look: 'সবুজ উপত্যকায় পাশাপাশি বয়ে চলা দুই রঙের দুটো নদী, একটা নীল আরেকটা সবুজ (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('Two rivers of different colours, one clear blue and one emerald green, flowing calmly side by side through a wide green valley, seen from high above, very calm and wide.', 'gently flowing water'),
+        tint: ['#92D4CC', '#1E4446'],
+      },
+      {
+        art: 'sunset-beach',
+        sound: 'waves',
+        look: 'শান্ত সমুদ্রের পানিতে সূর্যের আলোর সোজা উজ্জ্বল পথ (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('A calm turquoise sea at golden hour, a straight shining path of sunlight on the gentle water leading to the horizon, very peaceful and wide.', 'soft gentle waves'),
+        tint: ['#A6E0D8', '#2A4E50'],
+      },
+      {
+        art: 'canopy',
+        sound: 'leaves',
+        look: 'রোদ পড়া সবুজ বনের মাঝ দিয়ে একটা পরিষ্কার সোজা পথ',
+        voice: 'আমরা শুধু আল্লাহরই ইবাদত করি, আর কারো না।',
+        prompt: veoVoice('A clear, straight path running through a bright green forest, warm sunbeams falling through the leaves onto the path, leaves moving gently.', 'soft rustling leaves', 'আমরা শুধু আল্লাহরই ইবাদত করি, আর কারো না।'),
+        tint: ['#B0E4DC', '#2E4A3A'],
+      },
+    ],
+    sources: [
+      'সূরা আল-কাফিরুন ১০৯:1 — قُلْ يَا أَيُّهَا الْكَافِرُونَ',
+      'সূরা আল-কাফিরুন ১০৯:2 — لَا أَعْبُدُ مَا تَعْبُدُونَ',
+      'সূরা আল-কাফিরুন ১০৯:3 — وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ',
+      'সূরা আল-কাফিরুন ১০৯:4 — وَلَا أَنَا عَابِدٌ مَّا عَبَدتُّمْ',
+      'সূরা আল-কাফিরুন ১০৯:5 — وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ',
+      'সূরা আল-কাফিরুন ১০৯:6 — لَكُمْ دِينُكُمْ وَلِيَ دِينِ',
+    ],
+    checklist: [
+      'ছয় আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো (বিশেষ করে عَابِدٌ مَّا ও عَبَدتُّمْ এর তাশদিদ)',
+      'অনুবাদ: বলো, হে কাফিররা! আমি তার ইবাদত করি না যার ইবাদত তোমরা করো, এবং তোমরাও তাঁর ইবাদতকারী নও যাঁর ইবাদত আমি করি। আর আমি তার ইবাদতকারী হব না যার ইবাদত তোমরা করেছ, এবং তোমরাও তাঁর ইবাদতকারী নও যাঁর ইবাদত আমি করি। তোমাদের দ্বীন তোমাদের, আমার দ্বীন আমার।',
+      'বাচ্চাদের জন্য সহজ অনুবাদ (৩ ও ৫ নং আয়াত একবার বলা, "দ্বীন" কে "ধর্ম" লেখা) ঠিক আছে কি না',
+      '"কাফিরুন" কে "অবিশ্বাসীরা" অনুবাদ করা ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("আমরা শুধু আল্লাহরই ইবাদত করি, আর কারো না") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-কাফিরুন, আয়াত ১–৬',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['তিলাওয়াতের শুরুতে বিসমিল্লাহ নেই; শুধু ছয় আয়াত', '৩ ও ৫ নং আয়াত একই, তাই বাংলা অনুবাদে একবারই বলা হয়েছে', 'তিলাওয়াত ৪৪ সেকেন্ড, তাই রিলটা প্রায় ১ মিনিটের হবে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
