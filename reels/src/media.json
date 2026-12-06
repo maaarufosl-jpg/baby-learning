@@ -1056,6 +1056,11 @@
         "file": "clips/reel38/_ready/scene3.mp4",
         "seconds": 10.1,
         "soundEnd": 10
+      },
+      "4": {
+        "file": "clips/reel38/_ready/scene4.mp4",
+        "seconds": 10.1,
+        "soundEnd": 5
       }
     }
   }
