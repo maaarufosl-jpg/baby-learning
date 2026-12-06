@@ -25,6 +25,10 @@ export const EP48_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'এটা তো মসজিদের দোয়াটা!', from: 0.62, to: 0.83, top: 730},
     {type: 'footnote', text: 'সহিহ বুখারি ৩৩০৩, সহিহ মুসলিম ২৭২৯'},
   ],
+  // Two parts in turns: Ma, Umayer, Ma, Umayer. A stray word after 9.1s is cut.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.09, to: 1, pop: true, align: 'right', scale: 0.48, times: [0.119, 0.475]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -55,6 +59,7 @@ export const EP48_CONFIG: ClipConfig = {
   trim: {
     2: [0.5, 8.3],
     3: [0.8, 8.4],
+    4: [0.9, 9.1],
     7: [3.8, 8.6],
   },
 };
