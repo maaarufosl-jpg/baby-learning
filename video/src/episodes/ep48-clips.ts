@@ -19,6 +19,12 @@ export const EP48_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'মা, মোরগ ডাকছে!', from: 0.16, to: 0.5, top: 880},
     {type: 'say', who: 'ammu', text: 'মোরগ ডাকলে একটা\nসুন্দর দোয়া বলি।', from: 0.59, to: 0.82, top: 830},
   ],
+  // Ma teaches it, Umayer recognises it from episode 46. Bubbles sit higher so the source note below does not touch them.
+  3: [
+    {type: 'say', who: 'ammu', text: 'মোরগ ডাকলে বলি,\nআল্লাহুম্মা ইন্নি আসআলুকা মিন ফাদলিক।', from: 0.1, to: 0.57, top: 730},
+    {type: 'say', who: 'umayer', text: 'এটা তো মসজিদের দোয়াটা!', from: 0.62, to: 0.83, top: 730},
+    {type: 'footnote', text: 'সহিহ বুখারি ৩৩০৩, সহিহ মুসলিম ২৭২৯'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -48,6 +54,7 @@ export const EP48_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [0.5, 8.3],
+    3: [0.8, 8.4],
     7: [3.8, 8.6],
   },
 };
