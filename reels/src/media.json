@@ -995,6 +995,13 @@
         "file": "audio/reel37/q2-3.mp3",
         "seconds": 10.03
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel37/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 4.3
+      }
     }
   }
 }
