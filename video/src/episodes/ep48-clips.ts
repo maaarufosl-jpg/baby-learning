@@ -29,6 +29,17 @@ export const EP48_OVERLAYS: Record<number, ClipOverlay[]> = {
   4: [
     {type: 'dua', mode: 'broken', from: 0.09, to: 1, pop: true, align: 'right', scale: 0.48, times: [0.119, 0.475]},
   ],
+  // Umayer on the left, Safa smiling on the right (no clapping from this episode on). A hum at 8.5-9.3s is muted in the _ready file so the pause after the second part stays.
+  5: [
+    {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.11, to: 0.22},
+    {type: 'repeat', parts: [0.277, 0.584], until: 1, align: 'center', scale: 0.33},
+  ],
+  // The rooster crows, Safa copies it, Umayer says the dua, Safa says amin.
+  6: [
+    {type: 'say', who: 'safa', text: 'কুক্কুরুকু!', from: 0.06, to: 0.3, top: 880},
+    {type: 'say', who: 'umayer', text: 'আল্লাহুম্মা ইন্নি\nআসআলুকা মিন ফাদলিক!', from: 0.41, to: 0.73, top: 830},
+    {type: 'say', who: 'safa', text: 'আমিন!', from: 0.76, to: 0.88, top: 880},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -60,6 +71,8 @@ export const EP48_CONFIG: ClipConfig = {
     2: [0.5, 8.3],
     3: [0.8, 8.4],
     4: [0.9, 9.1],
+    5: [0.9, 10.1],
+    6: [0.3, 9.0],
     7: [3.8, 8.6],
   },
 };
