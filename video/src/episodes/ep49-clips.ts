@@ -1,0 +1,53 @@
+import clips from './ep49.clips.json';
+import type {ClipConfig, ClipOverlay, SceneMedia} from './clip-types';
+import {EP49_CONFIG} from './ep48-clips';
+
+/**
+ * Episode 49 "ঘুমের আগে তিনটা সুন্দর কথা" from Gemini clips (scene numbers follow episodes/ep49-gemini-copy.md).
+ * Times are fractions of the whole clip (0 = start, 1 = end), before trimming.
+ */
+export const EP49_SCENE_COUNT = 7;
+
+export const EP49_OVERLAYS: Record<number, ClipOverlay[]> = {
+  // The short shared opener: the salam, then the recap.
+  1: [
+    {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!', from: 0.08, to: 0.55, top: 860},
+    {type: 'recap', from: 0.45, to: 1},
+  ],
+  // Umayer in bed, proud of the sleep dua (episode 4); Ma answers with her fingers up. A stray sound after 8.5s is cut.
+  2: [
+    {type: 'say', who: 'umayer', text: 'মা, আমি ঘুমের দোয়া বলেছি!', from: 0.12, to: 0.38, top: 880},
+    {type: 'say', who: 'ammu', text: 'মাশাআল্লাহ! এবার আঙুলে গুনে\nতিনটা সুন্দর কথা বলি।', from: 0.41, to: 0.84, top: 830},
+  ],
+  // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
+  7: [
+    {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
+    {type: 'card', from: 0.38},
+  ],
+};
+
+export const ep49Clips = clips as Record<string, SceneMedia>;
+
+export const EP49_CONFIG: ClipConfig = {
+  number: 49,
+  title: 'ঘুমের আগে তিনটা সুন্দর কথা',
+  dua: {
+    name: 'ঘুমের আগের তাসবিহ',
+    arabic: 'سُبْحَانَ اللَّهِ، الْحَمْدُ لِلَّهِ، اللَّهُ أَكْبَرُ',
+    parts: ['সুবহানাল্লাহ', 'আলহামদুলিল্লাহ', 'আল্লাহু আকবার'],
+    meaning: 'আল্লাহ পবিত্র, সব প্রশংসা আল্লাহর, আল্লাহ সবচেয়ে বড়',
+    source: 'সহিহ বুখারি ৩৭০৫, সহিহ মুসলিম ২৭২৭',
+  },
+  previousDua: EP48_CONFIG.dua,
+  sceneCount: EP49_SCENE_COUNT,
+  clips: ep49Clips,
+  overlays: EP49_OVERLAYS,
+  // The opening greeting is a short cut of episode 1's first scene (public/clips/shared/opener.mp4).
+  borrowClip: {1: {file: 'clips/shared/opener.mp4', seconds: 4.1}, 7: {file: 'clips/ep07/_ready/scene10.mp4', seconds: 10.1}},
+  introSeconds: 2.5,
+  // Seconds of each Gemini clip to keep, so the episode stays short.
+  trim: {
+    2: [0.8, 8.5],
+    7: [3.8, 8.6],
+  },
+};
