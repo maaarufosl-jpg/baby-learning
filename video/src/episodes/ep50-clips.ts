@@ -19,6 +19,12 @@ export const EP50_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'মা, আমি অজু করেছি!\nএবার কুরআন পড়বো।', from: 0.22, to: 0.55, top: 830},
     {type: 'say', who: 'ammu', text: 'মাশাআল্লাহ! কুরআন পড়ার আগে\nদুটো কথা বলি।', from: 0.57, to: 0.93, top: 830},
   ],
+  // Cropped closer so the empty book stand in front of Ma is gone (original in assets/scene-originals/ep50). Bubbles sit higher so the source note below does not touch them.
+  3: [
+    {type: 'say', who: 'ammu', text: 'কুরআন পড়ার আগে বলি,\nআউযু বিল্লাহি মিনাশ শাইতানির রাজিম,', from: 0.11, to: 0.53, top: 730},
+    {type: 'say', who: 'ammu', text: 'বিসমিল্লাহির রাহমানির রাহিম।', from: 0.54, to: 0.83, top: 730},
+    {type: 'footnote', text: 'সূরা নাহল ১৬:৯৮'},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -48,6 +54,7 @@ export const EP50_CONFIG: ClipConfig = {
   // Seconds of each Gemini clip to keep, so the episode stays short.
   trim: {
     2: [0.5, 9.5],
+    3: [0.9, 8.4],
     7: [3.8, 8.6],
   },
 };
