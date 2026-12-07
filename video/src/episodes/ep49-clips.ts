@@ -28,6 +28,16 @@ export const EP49_OVERLAYS: Record<number, ClipOverlay[]> = {
   4: [
     {type: 'dua', mode: 'broken', from: 0.03, to: 1, pop: true, align: 'right', scale: 0.5, times: [0.04, 0.337, 0.614]},
   ],
+  // Background music removed with demucs (original in assets/scene-originals/ep49). Umayer left, Safa smiling right; small panel top centre.
+  5: [
+    {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.03, to: 0.13},
+    {type: 'repeat', parts: [0.24, 0.47, 0.71], until: 1, align: 'center', scale: 0.37},
+  ],
+  // Umayer's "আলহামদুলিল্লাহ" came out as "ইলা"; the _ready file carries his full word from scene 4 with that moment slowed to fit (original in assets/scene-originals/ep49). A stray sound after 9.2s is cut.
+  6: [
+    {type: 'say', who: 'umayer', text: 'সুবহানাল্লাহ, আলহামদুলিল্লাহ,\nআল্লাহু আকবার।', from: 0.21, to: 0.56, top: 830},
+    {type: 'say', who: 'safa', text: 'আল্লাহু আকবার!', from: 0.58, to: 0.72, top: 880},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -59,6 +69,8 @@ export const EP49_CONFIG: ClipConfig = {
     2: [0.8, 8.5],
     3: [0.8, 8.3],
     4: [0.2, 9.6],
+    5: [0.2, 10.0],
+    6: [1.2, 9.2],
     7: [3.8, 8.6],
   },
 };
