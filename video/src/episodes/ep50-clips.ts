@@ -1,0 +1,53 @@
+import clips from './ep50.clips.json';
+import type {ClipConfig, ClipOverlay, SceneMedia} from './clip-types';
+import {EP49_CONFIG} from './ep49-clips';
+
+/**
+ * Episode 50 "কুরআন পড়ার আগে কী বলি?" from Gemini clips (scene numbers follow episodes/ep50-gemini-copy.md).
+ * Times are fractions of the whole clip (0 = start, 1 = end), before trimming.
+ */
+export const EP50_SCENE_COUNT = 7;
+
+export const EP50_OVERLAYS: Record<number, ClipOverlay[]> = {
+  // The short shared opener: the salam, then the recap.
+  1: [
+    {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!', from: 0.08, to: 0.55, top: 860},
+    {type: 'recap', from: 0.45, to: 1},
+  ],
+  // After wudu Umayer sits at the closed book on its stand (the cover shows only an ornament, no letters); Ma answers.
+  2: [
+    {type: 'say', who: 'umayer', text: 'মা, আমি অজু করেছি!\nএবার কুরআন পড়বো।', from: 0.22, to: 0.55, top: 830},
+    {type: 'say', who: 'ammu', text: 'মাশাআল্লাহ! কুরআন পড়ার আগে\nদুটো কথা বলি।', from: 0.57, to: 0.93, top: 830},
+  ],
+  // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
+  7: [
+    {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
+    {type: 'card', from: 0.38},
+  ],
+};
+
+export const ep50Clips = clips as Record<string, SceneMedia>;
+
+export const EP50_CONFIG: ClipConfig = {
+  number: 50,
+  title: 'কুরআন পড়ার আগে কী বলি?',
+  dua: {
+    name: 'কুরআন পড়ার আগে',
+    arabic: 'أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ، بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ',
+    parts: ['আউযু বিল্লাহি মিনাশ শাইতানির রাজিম', 'বিসমিল্লাহির রাহমানির রাহিম'],
+    meaning: 'আমি বিতাড়িত শয়তান থেকে আল্লাহর আশ্রয় চাই; পরম দয়ালু, অতি দয়াময় আল্লাহর নামে',
+    source: 'সূরা নাহল ১৬:৯৮',
+  },
+  previousDua: EP49_CONFIG.dua,
+  sceneCount: EP50_SCENE_COUNT,
+  clips: ep50Clips,
+  overlays: EP50_OVERLAYS,
+  // The opening greeting is a short cut of episode 1's first scene (public/clips/shared/opener.mp4).
+  borrowClip: {1: {file: 'clips/shared/opener.mp4', seconds: 4.1}, 7: {file: 'clips/ep07/_ready/scene10.mp4', seconds: 10.1}},
+  introSeconds: 2.5,
+  // Seconds of each Gemini clip to keep, so the episode stays short.
+  trim: {
+    2: [0.5, 9.5],
+    7: [3.8, 8.6],
+  },
+};
