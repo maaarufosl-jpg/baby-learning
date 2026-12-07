@@ -25,6 +25,20 @@ export const EP50_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'বিসমিল্লাহির রাহমানির রাহিম।', from: 0.54, to: 0.83, top: 730},
     {type: 'footnote', text: 'সূরা নাহল ১৬:৯৮'},
   ],
+  // Umayer's first part came out garbled ("...মিনাশ শীম"); the _ready file carries his correct take from scene 5 (music removed), that moment slowed slightly to fit. Original in assets/scene-originals/ep50.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.03, to: 1, pop: true, align: 'right', scale: 0.5, times: [0.046, 0.565]},
+  ],
+  // Background music removed with demucs (original in assets/scene-originals/ep50). Umayer left, Safa smiling right; small panel top centre.
+  5: [
+    {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.11, to: 0.21},
+    {type: 'repeat', parts: [0.25, 0.68], until: 1, align: 'center', scale: 0.37},
+  ],
+  // Safa toddles over, Umayer says both parts, Safa says Bismillah. A second, stray word after 8.8s is cut.
+  6: [
+    {type: 'say', who: 'umayer', text: 'আউযু বিল্লাহি মিনাশ শাইতানির রাজিম,\nবিসমিল্লাহির রাহমানির রাহিম।', from: 0.32, to: 0.77, top: 830},
+    {type: 'say', who: 'safa', text: 'বিসমিল্লাহ!', from: 0.79, to: 0.87, top: 880},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -55,6 +69,9 @@ export const EP50_CONFIG: ClipConfig = {
   trim: {
     2: [0.5, 9.5],
     3: [0.9, 8.4],
+    4: [0.2, 10.7],
+    5: [0.9, 10.0],
+    6: [0.8, 8.8],
     7: [3.8, 8.6],
   },
 };
