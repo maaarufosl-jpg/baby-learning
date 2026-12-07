@@ -729,14 +729,18 @@
     "audio": {
       "2-1": {
         "file": "audio/reel31/q2-1.mp3",
-        "seconds": 6.74
+        "seconds": 6.14
       },
       "2-2": {
         "file": "audio/reel31/q2-2.mp3",
-        "seconds": 3.58
+        "seconds": 6.74
       },
       "2-3": {
         "file": "audio/reel31/q2-3.mp3",
+        "seconds": 3.58
+      },
+      "2-4": {
+        "file": "audio/reel31/q2-4.mp3",
         "seconds": 5.25
       }
     },
@@ -762,14 +766,18 @@
     "audio": {
       "2-1": {
         "file": "audio/reel32/q2-1.mp3",
-        "seconds": 1.83
+        "seconds": 6.14
       },
       "2-2": {
         "file": "audio/reel32/q2-2.mp3",
-        "seconds": 5.85
+        "seconds": 1.83
       },
       "2-3": {
         "file": "audio/reel32/q2-3.mp3",
+        "seconds": 5.85
+      },
+      "2-4": {
+        "file": "audio/reel32/q2-4.mp3",
         "seconds": 12.54
       }
     },
@@ -795,18 +803,22 @@
     "audio": {
       "2-1": {
         "file": "audio/reel33/q2-1.mp3",
-        "seconds": 3.03
+        "seconds": 6.14
       },
       "2-2": {
         "file": "audio/reel33/q2-2.mp3",
-        "seconds": 2.56
+        "seconds": 3.03
       },
       "2-3": {
         "file": "audio/reel33/q2-3.mp3",
-        "seconds": 3.03
+        "seconds": 2.56
       },
       "2-4": {
         "file": "audio/reel33/q2-4.mp3",
+        "seconds": 3.03
+      },
+      "2-5": {
+        "file": "audio/reel33/q2-5.mp3",
         "seconds": 4.86
       }
     },
@@ -832,22 +844,26 @@
     "audio": {
       "2-1": {
         "file": "audio/reel34/q2-1.mp3",
-        "seconds": 3.5
+        "seconds": 6.14
       },
       "2-2": {
         "file": "audio/reel34/q2-2.mp3",
-        "seconds": 3.66
+        "seconds": 3.5
       },
       "2-3": {
         "file": "audio/reel34/q2-3.mp3",
-        "seconds": 5.07
+        "seconds": 3.66
       },
       "2-4": {
         "file": "audio/reel34/q2-4.mp3",
-        "seconds": 6.06
+        "seconds": 5.07
       },
       "2-5": {
         "file": "audio/reel34/q2-5.mp3",
+        "seconds": 6.06
+      },
+      "2-6": {
+        "file": "audio/reel34/q2-6.mp3",
         "seconds": 5.67
       }
     },
@@ -877,15 +893,15 @@
       },
       "2-2": {
         "file": "audio/reel35/q2-2.mp3",
-        "seconds": 5.33
+        "seconds": 6.14
       },
       "2-3": {
         "file": "audio/reel35/q2-3.mp3",
-        "seconds": 5.41
+        "seconds": 5.33
       },
       "2-4": {
         "file": "audio/reel35/q2-4.mp3",
-        "seconds": 8.02
+        "seconds": 5.41
       },
       "2-5": {
         "file": "audio/reel35/q2-5.mp3",
@@ -935,15 +951,15 @@
     "audio": {
       "2-1": {
         "file": "audio/reel36/q2-1.mp3",
-        "seconds": 4.65
+        "seconds": 6.14
       },
       "2-2": {
         "file": "audio/reel36/q2-2.mp3",
-        "seconds": 8.91
+        "seconds": 4.65
       },
       "2-3": {
         "file": "audio/reel36/q2-3.mp3",
-        "seconds": 6.01
+        "seconds": 8.91
       },
       "2-4": {
         "file": "audio/reel36/q2-4.mp3",
@@ -985,14 +1001,18 @@
     "audio": {
       "2-1": {
         "file": "audio/reel37/q2-1.mp3",
-        "seconds": 6.95
+        "seconds": 6.14
       },
       "2-2": {
         "file": "audio/reel37/q2-2.mp3",
-        "seconds": 8.23
+        "seconds": 6.95
       },
       "2-3": {
         "file": "audio/reel37/q2-3.mp3",
+        "seconds": 8.23
+      },
+      "2-4": {
+        "file": "audio/reel37/q2-4.mp3",
         "seconds": 10.03
       }
     },
@@ -1018,15 +1038,15 @@
     "audio": {
       "2-1": {
         "file": "audio/reel38/q2-1.mp3",
-        "seconds": 7.55
+        "seconds": 6.14
       },
       "2-2": {
         "file": "audio/reel38/q2-2.mp3",
-        "seconds": 7.47
+        "seconds": 7.55
       },
       "2-3": {
         "file": "audio/reel38/q2-3.mp3",
-        "seconds": 8.28
+        "seconds": 7.47
       },
       "3-1": {
         "file": "audio/reel38/q3-1.mp3",
@@ -1039,6 +1059,10 @@
       "3-3": {
         "file": "audio/reel38/q3-3.mp3",
         "seconds": 6.24
+      },
+      "2-4": {
+        "file": "audio/reel38/q2-4.mp3",
+        "seconds": 8.28
       }
     },
     "clips": {
