@@ -149,4 +149,5 @@ export const EPISODE_THUMBNAILS = [
   {number: 47, image: 'thumb/ep47-bg.jpg', line1: 'অজুর পরে', line2: 'কী বলি?', corner: 'tr' as Corner},
   {number: 48, image: 'thumb/ep48-bg.jpg', line1: 'মোরগ ডাকলে', line2: 'কী বলি?', corner: 'tl' as Corner},
   {number: 49, image: 'thumb/ep49-bg.jpg', line1: 'ঘুমের আগে', line2: 'তিনটা সুন্দর কথা', corner: 'tl' as Corner},
+  {number: 50, image: 'thumb/ep50-bg.jpg', line1: 'কুরআন পড়ার আগে', line2: 'কী বলি?', corner: 'tl' as Corner},
 ];
