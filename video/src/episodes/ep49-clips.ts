@@ -24,6 +24,10 @@ export const EP49_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'ঘুমের আগে বলি,\nসুবহানাল্লাহ, আলহামদুলিল্লাহ, আল্লাহু আকবার।', from: 0.11, to: 0.78, top: 730},
     {type: 'footnote', text: 'সহিহ বুখারি ৩৭০৫, সহিহ মুসলিম ২৭২৭'},
   ],
+  // Three words in turns: Ma, Umayer, each time. The plain wall on the right holds the panel.
+  4: [
+    {type: 'dua', mode: 'broken', from: 0.03, to: 1, pop: true, align: 'right', scale: 0.5, times: [0.04, 0.337, 0.614]},
+  ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
     {type: 'say', who: 'everyone', text: 'আসসালামু আলাইকুম!\nপরের পর্বে দেখা হবে!', from: 0.39, to: 0.8},
@@ -54,6 +58,7 @@ export const EP49_CONFIG: ClipConfig = {
   trim: {
     2: [0.8, 8.5],
     3: [0.8, 8.3],
+    4: [0.2, 9.6],
     7: [3.8, 8.6],
   },
 };
