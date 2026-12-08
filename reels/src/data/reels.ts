@@ -2390,6 +2390,66 @@ export const reels: Reel[] = [
     ],
     unsure: ['পুরো আয়াত নেওয়া হয়েছে, কারণ শায়খ "আল্লা ইলাহা" এর আগে থামেননি; দোয়া অংশ কোথা থেকে শুরু, তা নোটে বলা আছে', '"নাকদিরা আলাইহি" এর অর্থ নিয়ে তাফসিরে ব্যাখ্যা আছে; বাচ্চাদের জন্য সবচেয়ে প্রচলিত অর্থ ("কষ্টে/সংকটে ফেলব না") নেওয়া হয়েছে, আলেমকে দিয়ে যাচাই জরুরি'],
   }),
+  geminiReel({
+    id: 'reel42',
+    theme: 'lime',
+    number: 42,
+    kind: 'dua',
+    title: 'অন্তর ঠিক পথে রাখার দোয়া',
+    parts: [
+      {lines: [{style: 'title', text: 'একটা ছোট্ট দোয়া শিখি'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'رَبَّنَا لَا تُزِغْ قُلُوبَنَا\nبَعْدَ إِذْ هَدَيْتَنَا\nوَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ\nإِنَّكَ أَنتَ الْوَهَّابُ'},
+          {style: 'source', text: 'সূরা আলে ইমরান, আয়াত ৮', delay: 2},
+        ],
+        // the whole ayah, which is the whole dua
+        quran: {ref: '3:8'},
+      },
+      {
+        lines: [
+          {style: 'body', text: 'হে আমাদের রব, তুমি আমাদের সঠিক পথ দেখানোর পর আমাদের অন্তর বাঁকা করে দিয়ো না, আর তোমার কাছ থেকে আমাদের দয়া দাও। নিশ্চয়ই তুমিই সবচেয়ে বড় দাতা।'},
+          {style: 'note', text: 'প্রতিদিন এই দোয়াটা পড়ি', delay: 1.5},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'mist-valley',
+        sound: 'wind',
+        look: 'ভোরের কুয়াশা ঢাকা বনের ভেতর দিয়ে সূর্যের আলো ঢুকছে',
+        voice: 'এসো, অন্তর ঠিক পথে রাখার একটা দোয়া শিখি।',
+        prompt: veoVoice('Golden morning sunlight slowly breaking through thick fog in a quiet green forest, soft beams of light spreading between the tall trees.', 'a soft morning breeze in the trees', 'এসো, অন্তর ঠিক পথে রাখার একটা দোয়া শিখি।'),
+        tint: ['#D6E8A0', '#34442A'],
+      },
+      {
+        art: 'snow-peaks',
+        sound: 'wind',
+        look: 'উজ্জ্বল নীল আকাশের নিচে বরফঢাকা পাহাড়ের ছায়া পড়া স্বচ্ছ শান্ত হ্রদ (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A perfectly clear, calm mountain lake reflecting snowy peaks under a bright blue sky, the water like a mirror, very calm and wide.', 'a very soft mountain breeze'),
+        tint: ['#CDE4A4', '#2A4450'],
+      },
+      {
+        art: 'wildflowers',
+        sound: 'wind',
+        look: 'উজ্জ্বল রোদে রংবেরঙের বুনো ফুলে ভরা মাঠ, হালকা বাতাসে দুলছে',
+        voice: 'হে আমাদের রব, সঠিক পথ দেখানোর পর আমাদের অন্তর বাঁকা করো না, তোমার দয়া দাও, তুমিই সবচেয়ে বড় দাতা।',
+        prompt: veoVoice('A sunny meadow full of colourful wildflowers swaying gently in a light breeze, soft green hills behind under a clear sky.', 'a light gentle breeze', 'হে আমাদের রব, সঠিক পথ দেখানোর পর আমাদের অন্তর বাঁকা করো না, তোমার দয়া দাও, তুমিই সবচেয়ে বড় দাতা।'),
+        tint: ['#E0EEB2', '#4A5A2E'],
+      },
+    ],
+    sources: ['সূরা আলে ইমরান ৩:৮ — رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ'],
+    checklist: [
+      'আরবি ও হরকত মুসহাফের সাথে মিলানো: رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ',
+      'অনুবাদ: হে আমাদের রব, তুমি আমাদের হিদায়াত দেওয়ার পর আমাদের অন্তরকে বক্র করো না এবং তোমার পক্ষ থেকে আমাদের রহমত দান করো; নিশ্চয়ই তুমিই মহাদাতা।',
+      '"لَا تُزِغْ قُلُوبَنَا" এর বাচ্চাদের অনুবাদ ("অন্তর বাঁকা করো না") আর "الْوَهَّابُ" কে "সবচেয়ে বড় দাতা" লেখা ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর পুরো দোয়ার অর্থ বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আলে ইমরান, আয়াত ৮',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['শেষের বাংলা কণ্ঠে সময়ের জন্য "তোমার কাছ থেকে দয়া দাও" কে ছোট করে "তোমার দয়া দাও" বলা হয়েছে; পর্দার অনুবাদে পুরোটা আছে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
