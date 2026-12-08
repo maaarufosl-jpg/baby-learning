@@ -1173,6 +1173,13 @@
         "file": "audio/reel41/q2-1.mp3",
         "seconds": 26.57
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel41/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 4.3
+      }
     }
   }
 }
