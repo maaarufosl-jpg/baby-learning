@@ -1,11 +1,11 @@
 # রিল ৪০: দুনিয়া ও আখিরাতের ভালো চাওয়ার দোয়া
 
-ধরন: ছোট দোয়া · দৈর্ঘ্য: প্রায় ৩৪ সেকেন্ড · খাড়া ১০৮০×১৯২০ · ৩টি প্রকৃতির দৃশ্য
+ধরন: ছোট দোয়া · দৈর্ঘ্য: প্রায় ৩৫ সেকেন্ড · খাড়া ১০৮০×১৯২০ · ৩টি প্রকৃতির দৃশ্য
 
 ## পোস্টের ক্যাপশন (কপি করে রিলের বিবরণে দিন)
 
 ```
-ছোট্ট দোয়া: রব্বানা আতিনা, হে আমাদের রব, দুনিয়াতেও ভালো দাও, আখিরাতেও ভালো দাও 🤲 (সূরা আল-বাকারা, আয়াত ২০১) #কুরআনের_দোয়া #ছোট্ট_মুমিন #IslamicReels
+ছোট্ট দোয়া: রব্বানা আতিনা, হে আমাদের রব, দুনিয়াতেও ভালো দাও, আখিরাতেও ভালো দাও, আর আগুনের শাস্তি থেকে বাঁচাও 🤲 (সূরা আল-বাকারা, আয়াত ২০১) #কুরআনের_দোয়া #ছোট্ট_মুমিন #IslamicReels
 ```
 
 ## Gemini ভিডিও (৩টি, প্রতিটি ৮ সেকেন্ড)
@@ -30,7 +30,7 @@ PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel
 ### ভিডিও ৩: শান্ত ঘাসের মাঠের ওপর দিয়ে ধীরে ভেসে যাওয়া গোলাপি-কমলা সন্ধ্যার মেঘ
 
 ```
-PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Soft pink and orange sunset clouds drifting slowly across a wide sky above a calm grassy meadow, the grass moving gently. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: soft natural sounds (a light evening breeze) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "হে আল্লাহ, আমাদের দুনিয়াতেও ভালো দাও, পরকালেও ভালো দাও।" The same little boy says the whole line; no other voice speaks. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music. Make it vertical 9:16, not landscape.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Soft pink and orange sunset clouds drifting slowly across a wide sky above a calm grassy meadow, the grass moving gently. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: soft natural sounds (a light evening breeze) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "হে আল্লাহ, আমাদের দুনিয়াতেও ভালো দাও, পরকালেও ভালো দাও, আর আগুনের শাস্তি থেকে বাঁচাও।" The same little boy says the whole line; no other voice speaks. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।
@@ -48,15 +48,15 @@ PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel
 | সময় | কী | বিষয় |
 |---|---|---|
 | ০:০০ | লেখা | একটা ছোট্ট দোয়া শিখি |
-| ০:০৭ | লেখা | وَمِنْهُم مَّن يَقُولُ
+| ০:০৮ | লেখা | وَمِنْهُم مَّن يَقُولُ
 رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً
 وَفِي الْآخِرَةِ حَسَنَةً
 وَقِنَا عَذَابَ النَّارِ |
-| ০:০৭ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ২:২০১ |
-| ০:০৯ | লেখা | সূরা আল-বাকারা, আয়াত ২০১ |
+| ০:০৮ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ২:২০১ |
+| ০:১০ | লেখা | সূরা আল-বাকারা, আয়াত ২০১ |
 | ০:২৪ | লেখা | তাদের কেউ কেউ বলে: হে আমাদের রব, আমাদের দুনিয়াতেও ভালো দাও, আখিরাতেও ভালো দাও, আর আগুনের শাস্তি থেকে বাঁচাও। |
-| ০:২৫ | লেখা | দোয়াটা শুরু হয় "রব্বানা" থেকে, এসো প্রতিদিন পড়ি |
-| ০:৩১ | শেষ | দৃশ্য মিলিয়ে যায়, শুধু "ছোট্ট মুমিন" নাম প্রায় দেড় সেকেন্ড |
+| ০:২৬ | লেখা | দোয়াটা শুরু হয় "রব্বানা" থেকে, এসো প্রতিদিন পড়ি |
+| ০:৩২ | শেষ | দৃশ্য মিলিয়ে যায়, শুধু "ছোট্ট মুমিন" নাম প্রায় দেড় সেকেন্ড |
 
 পুরো সময় দৃশ্যের ওপর নরম অন্ধকার স্তর থাকবে, ওপরে ছোট লোগো। প্রকৃতির শব্দ বাজবে, কণ্ঠের সময় একটু কমে যাবে।
 
