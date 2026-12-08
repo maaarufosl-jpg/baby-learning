@@ -2358,8 +2358,8 @@ export const reels: Reel[] = [
         art: 'sea-moon',
         sound: 'waves',
         look: 'ঘন মেঘের নিচে রাতের অন্ধকার সমুদ্র, ধীরে ঢেউ উঠছে, হালকা চাঁদের আলো',
-        voice: 'এসো, বিপদে পড়লে পড়ার একটা দোয়া শিখি।',
-        prompt: veoVoice('A dark sea at night under heavy clouds, big waves rolling slowly, a faint silver moonlight glowing through a gap in the clouds.', 'deep slow ocean waves', 'এসো, বিপদে পড়লে পড়ার একটা দোয়া শিখি।'),
+        voice: 'এসো, বিপদে পড়লে একটা দোয়া শিখি।',
+        prompt: veoVoice('A dark sea at night under heavy clouds, big waves rolling slowly, a faint silver moonlight glowing through a gap in the clouds.', 'deep slow ocean waves', 'এসো, বিপদে পড়লে একটা দোয়া শিখি।'),
         tint: ['#C4B2EC', '#241E44'],
       },
       {

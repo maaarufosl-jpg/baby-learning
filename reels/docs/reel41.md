@@ -18,7 +18,7 @@
 ### ভিডিও ১: ঘন মেঘের নিচে রাতের অন্ধকার সমুদ্র, ধীরে ঢেউ উঠছে, হালকা চাঁদের আলো
 
 ```
-PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A dark sea at night under heavy clouds, big waves rolling slowly, a faint silver moonlight glowing through a gap in the clouds. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: soft natural sounds (deep slow ocean waves) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "এসো, বিপদে পড়লে পড়ার একটা দোয়া শিখি।" The same little boy says the whole line; no other voice speaks. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music. Make it vertical 9:16, not landscape.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A dark sea at night under heavy clouds, big waves rolling slowly, a faint silver moonlight glowing through a gap in the clouds. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: soft natural sounds (deep slow ocean waves) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "এসো, বিপদে পড়লে একটা দোয়া শিখি।" The same little boy says the whole line; no other voice speaks. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: গভীর নীল পানির নিচে, ওপর থেকে নরম আলোর রেখা নেমে আসছে, কোনো মাছ নেই (তিলাওয়াতের সময়, কোনো কথা নেই)
@@ -48,15 +48,15 @@ PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel
 | সময় | কী | বিষয় |
 |---|---|---|
 | ০:০০ | লেখা | একটা ছোট্ট দোয়া শিখি |
-| ০:০৭ | লেখা | وَذَا النُّونِ إِذ ذَّهَبَ مُغَاضِبًا
+| ০:০৫ | লেখা | وَذَا النُّونِ إِذ ذَّهَبَ مُغَاضِبًا
 فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ
 فَنَادَىٰ فِي الظُّلُمَاتِ
 أَن لَّا إِلٰهَ إِلَّا أَنتَ سُبْحَانَكَ
 إِنِّي كُنتُ مِنَ الظَّالِمِينَ |
-| ০:০৭ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ২১:৮৭ |
-| ০:০৯ | লেখা | সূরা আল-আম্বিয়া, আয়াত ৮৭ |
-| ০:৩৪ | লেখা | আর মাছের সাথী ইউনুসের কথা মনে করো। সে রাগ করে চলে গিয়েছিল, আর ভেবেছিল আমি তাকে কষ্টে ফেলব না। তারপর সে অন্ধকারের মধ্যে ডেকে বলল: তুমি ছাড়া কোনো উপাস্য নেই, তুমি পবিত্র, আমি তো অন্যায়কারীদের একজন ছিলাম। |
-| ০:৩৬ | লেখা | দোয়াটা শুরু হয় "লা ইলাহা ইল্লা আনতা" থেকে, বিপদে পড়লে পড়ি |
+| ০:০৫ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ২১:৮৭ |
+| ০:০৭ | লেখা | সূরা আল-আম্বিয়া, আয়াত ৮৭ |
+| ০:৩২ | লেখা | আর মাছের সাথী ইউনুসের কথা মনে করো। সে রাগ করে চলে গিয়েছিল, আর ভেবেছিল আমি তাকে কষ্টে ফেলব না। তারপর সে অন্ধকারের মধ্যে ডেকে বলল: তুমি ছাড়া কোনো উপাস্য নেই, তুমি পবিত্র, আমি তো অন্যায়কারীদের একজন ছিলাম। |
+| ০:৩৩ | লেখা | দোয়াটা শুরু হয় "লা ইলাহা ইল্লা আনতা" থেকে, বিপদে পড়লে পড়ি |
 | ০:৪২ | শেষ | দৃশ্য মিলিয়ে যায়, শুধু "ছোট্ট মুমিন" নাম প্রায় দেড় সেকেন্ড |
 
 পুরো সময় দৃশ্যের ওপর নরম অন্ধকার স্তর থাকবে, ওপরে ছোট লোগো। প্রকৃতির শব্দ বাজবে, কণ্ঠের সময় একটু কমে যাবে।
