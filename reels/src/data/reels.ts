@@ -2269,6 +2269,66 @@ export const reels: Reel[] = [
     ],
     unsure: ['এখানে বিসমিল্লাহকে সূরার প্রথম আয়াত ধরা হয়েছে (হাফস অনুযায়ী), তাই এর পাশে আয়াত চিহ্ন আছে', 'তিলাওয়াতের শেষে "আমিন" নেই (এটা কুরআনের অংশ নয়)', 'বাংলা অনুবাদ বাচ্চাদের জন্য ছোট করা হয়েছে; বিসমিল্লাহর অনুবাদ আলাদা করে লেখা হয়নি'],
   }),
+  geminiReel({
+    id: 'reel40',
+    theme: 'peach',
+    number: 40,
+    kind: 'dua',
+    title: 'দুনিয়া ও আখিরাতের ভালো চাওয়ার দোয়া',
+    parts: [
+      {lines: [{style: 'title', text: 'একটা ছোট্ট দোয়া শিখি'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'وَمِنْهُم مَّن يَقُولُ\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً\nوَفِي الْآخِرَةِ حَسَنَةً\nوَقِنَا عَذَابَ النَّارِ'},
+          {style: 'source', text: 'সূরা আল-বাকারা, আয়াত ২০১', delay: 2},
+        ],
+        // the whole ayah (the qari reads straight on into رَبَّنَا, so the dua alone cannot be cut cleanly)
+        quran: {ref: '2:201'},
+      },
+      {
+        lines: [
+          {style: 'body', text: 'তাদের কেউ কেউ বলে: হে আমাদের রব, আমাদের দুনিয়াতেও ভালো দাও, আখিরাতেও ভালো দাও, আর আগুনের শাস্তি থেকে বাঁচাও।'},
+          {style: 'note', text: 'দোয়াটা শুরু হয় "রব্বানা" থেকে, এসো প্রতিদিন পড়ি', delay: 1.5},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'tea-hills',
+        sound: 'wind',
+        look: 'সকালের নরম রোদে সবুজ ধানের সিঁড়ি-খেত, হালকা কুয়াশা',
+        voice: 'এসো, দুনিয়া আর পরকালের ভালো চাওয়ার একটা দোয়া শিখি।',
+        prompt: veoVoice('Green rice terraces stepping down a hillside, glowing in soft morning sunlight with light mist drifting between them.', 'a soft morning breeze', 'এসো, দুনিয়া আর পরকালের ভালো চাওয়ার একটা দোয়া শিখি।'),
+        tint: ['#F8CDB4', '#3E4A30'],
+      },
+      {
+        art: 'forest-stream',
+        sound: 'stream',
+        look: 'ফুলে ভরা গাছের মাঝ দিয়ে বয়ে চলা স্বচ্ছ ঝরনা, সবুজ উপত্যকা (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A lush green valley with a clear stream winding gently between blossoming trees full of soft pink and white flowers, warm soft light, very calm and wide.', 'a gently flowing stream'),
+        tint: ['#F6C6AE', '#2E4A3E'],
+      },
+      {
+        art: 'two-trees-sunset',
+        sound: 'wind',
+        look: 'শান্ত ঘাসের মাঠের ওপর দিয়ে ধীরে ভেসে যাওয়া গোলাপি-কমলা সন্ধ্যার মেঘ',
+        voice: 'হে আল্লাহ, আমাদের দুনিয়াতেও ভালো দাও, পরকালেও ভালো দাও।',
+        prompt: veoVoice('Soft pink and orange sunset clouds drifting slowly across a wide sky above a calm grassy meadow, the grass moving gently.', 'a light evening breeze', 'হে আল্লাহ, আমাদের দুনিয়াতেও ভালো দাও, পরকালেও ভালো দাও।'),
+        tint: ['#FAD2BC', '#5A3A3A'],
+      },
+    ],
+    sources: ['সূরা আল-বাকারা ২:২০১ — وَمِنْهُم مَّن يَقُولُ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ'],
+    checklist: [
+      'আরবি ও হরকত মুসহাফের সাথে মিলানো: وَمِنْهُم مَّن يَقُولُ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ',
+      'অনুবাদ: আর তাদের মধ্যে কেউ কেউ বলে, হে আমাদের রব, আমাদের দুনিয়াতে কল্যাণ দাও এবং আখিরাতেও কল্যাণ দাও, এবং আমাদের আগুনের শাস্তি থেকে রক্ষা করো।',
+      '"হাসানাহ" কে বাচ্চাদের জন্য "ভালো" লেখা ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই; "আখিরাত" এর বদলে "পরকাল" বলা)',
+      'সূত্র: সূরা আল-বাকারা, আয়াত ২০১',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['পুরো আয়াত নেওয়া হয়েছে, কারণ শায়খ "রব্বানা" এর আগে থামেননি; দোয়া অংশ শুরু হয় "রব্বানা" থেকে, তা নোটে বলা আছে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();

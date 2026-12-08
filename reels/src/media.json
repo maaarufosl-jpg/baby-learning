@@ -1141,5 +1141,13 @@
         "soundEnd": 7.4
       }
     }
+  },
+  "reel40": {
+    "audio": {
+      "2-1": {
+        "file": "audio/reel40/q2-1.mp3",
+        "seconds": 16.17
+      }
+    }
   }
 }
