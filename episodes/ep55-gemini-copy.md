@@ -81,7 +81,9 @@ Dialogue: Umayer, cheerful and slow, in Bengali: "এবার তুমি ব�
 
 Characters: Umayer, a 4-year-old Bangladeshi boy with big warm brown eyes, rosy cheeks, short dark brown hair, a white crocheted prayer cap, a light sky-blue knee-length panjabi, white pajama trousers, with a small plain green cloth bag on his shoulder; Safa, Umayer's 2-year-old little sister with a round chubby face and big brown eyes, wearing a white under-cap and a soft pink hijab fully covering her hair, ears and neck with a small white flower clip and a light yellow frock with tiny white dots.
 
-Setting: the same cozy Bangladeshi children's bedroom in the bright morning: a small neatly made bed with a plain soft blue blanket, a low wooden table, a soft round rug on the floor, plain smooth cream walls with no pictures, frames, posters or writing, a window with soft morning sunlight. Fresh and cheerful.
+Setting: the same cozy Bangladeshi children's bedroom in the bright morning: a small neatly made bed with a plain soft blue blanket, a soft round rug on the floor, a window with soft morning sunlight. The walls are completely bare, painted plain smooth cream: there are no picture frames, paintings, photos, posters, drawings, toys, teddy bears or stuffed animals anywhere in the room. Fresh and cheerful.
+
+Camera: one steady medium shot of the two children against the plain bare wall; the camera stays still.
 
 Action: Umayer stands by the bed, ready to leave for madrasa, and takes a calm little breath. Little Safa toddles over and stands beside him, looking up at him with wide eyes. Umayer smiles bravely, raises his hands a little and says the words softly. Safa answers in her tiny voice with a big proud smile, and they both smile sweetly.
 
