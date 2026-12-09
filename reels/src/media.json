@@ -1204,6 +1204,11 @@
         "file": "clips/reel42/_ready/scene1.mp4",
         "seconds": 10.1,
         "soundEnd": 5.2
+      },
+      "2": {
+        "file": "clips/reel42/_ready/scene2.mp4",
+        "seconds": 10.1,
+        "soundEnd": 10
       }
     }
   }
