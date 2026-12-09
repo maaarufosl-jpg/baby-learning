@@ -1,6 +1,6 @@
 # রিল ৪২: অন্তর ঠিক পথে রাখার দোয়া
 
-ধরন: ছোট দোয়া · দৈর্ঘ্য: প্রায় ৩৬ সেকেন্ড · খাড়া ১০৮০×১৯২০ · ৩টি প্রকৃতির দৃশ্য
+ধরন: ছোট দোয়া · দৈর্ঘ্য: প্রায় ৩৫ সেকেন্ড · খাড়া ১০৮০×১৯২০ · ৩টি প্রকৃতির দৃশ্য
 
 ## পোস্টের ক্যাপশন (কপি করে রিলের বিবরণে দিন)
 
@@ -18,7 +18,7 @@
 ### ভিডিও ১: ভোরের কুয়াশা ঢাকা বনের ভেতর দিয়ে সূর্যের আলো ঢুকছে
 
 ```
-PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Golden morning sunlight slowly breaking through thick fog in a quiet green forest, soft beams of light spreading between the tall trees. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: soft natural sounds (a soft morning breeze in the trees) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "এসো, অন্তর ঠিক পথে রাখার একটা দোয়া শিখি।" The same little boy says the whole line; no other voice speaks. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music. Make it vertical 9:16, not landscape.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Golden morning sunlight slowly breaking through thick fog in a quiet green forest, soft beams of light spreading between the tall trees. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. NARRATOR VOICE: A YOUNG CHILD, a little boy about 8 years old, with a clearly childlike, high-pitched voice. NOT an adult man, NOT an adult woman. Audio: soft natural sounds (a soft morning breeze in the trees) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "এসো, অন্তর ঠিক পথে রাখার একটা দোয়া শিখি।" The same little boy says the whole line; no other voice speaks. Remember: the voice must sound like a small child. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music. Make it vertical 9:16, not landscape.
 ```
 
 ### ভিডিও ২: উজ্জ্বল নীল আকাশের নিচে বরফঢাকা পাহাড়ের ছায়া পড়া স্বচ্ছ শান্ত হ্রদ (তিলাওয়াতের সময়, কোনো কথা নেই)
@@ -30,7 +30,7 @@ PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel
 ### ভিডিও ৩: উজ্জ্বল রোদে রংবেরঙের বুনো ফুলে ভরা মাঠ, হালকা বাতাসে দুলছে
 
 ```
-PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A sunny meadow full of colourful wildflowers swaying gently in a light breeze, soft green hills behind under a clear sky. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: soft natural sounds (a light gentle breeze) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "হে আমাদের রব, সঠিক পথ দেখানোর পর আমাদের অন্তর বাঁকা করো না, তোমার দয়া দাও, তুমিই সবচেয়ে বড় দাতা।" The same little boy says the whole line; no other voice speaks. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music. Make it vertical 9:16, not landscape.
+PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A sunny meadow full of colourful wildflowers swaying gently in a light breeze, soft green hills behind under a clear sky. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. NARRATOR VOICE: A YOUNG CHILD, a little boy about 8 years old, with a clearly childlike, high-pitched voice. NOT an adult man, NOT an adult woman. Audio: soft natural sounds (a light gentle breeze) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "হে আমাদের রব, সঠিক পথ দেখানোর পর আমাদের অন্তর বাঁকা করো না, তোমার দয়া দাও, তুমিই সবচেয়ে বড় দাতা।" The same little boy says the whole line; no other voice speaks. Remember: the voice must sound like a small child. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music. Make it vertical 9:16, not landscape.
 ```
 
 ভিডিও না আসা পর্যন্ত কোডে আঁকা দৃশ্য দেখানো হয়।
@@ -48,15 +48,15 @@ PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel
 | সময় | কী | বিষয় |
 |---|---|---|
 | ০:০০ | লেখা | একটা ছোট্ট দোয়া শিখি |
-| ০:০৭ | লেখা | رَبَّنَا لَا تُزِغْ قُلُوبَنَا
+| ০:০৬ | লেখা | رَبَّنَا لَا تُزِغْ قُلُوبَنَا
 بَعْدَ إِذْ هَدَيْتَنَا
 وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ
 إِنَّكَ أَنتَ الْوَهَّابُ |
-| ০:০৭ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ৩:৮ |
-| ০:০৯ | লেখা | সূরা আলে ইমরান, আয়াত ৮ |
-| ০:২৫ | লেখা | হে আমাদের রব, তুমি আমাদের সঠিক পথ দেখানোর পর আমাদের অন্তর বাঁকা করে দিয়ো না, আর তোমার কাছ থেকে আমাদের দয়া দাও। নিশ্চয়ই তুমিই সবচেয়ে বড় দাতা। |
-| ০:২৬ | লেখা | প্রতিদিন এই দোয়াটা পড়ি |
-| ০:৩৩ | শেষ | দৃশ্য মিলিয়ে যায়, শুধু "ছোট্ট মুমিন" নাম প্রায় দেড় সেকেন্ড |
+| ০:০৬ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ৩:৮ |
+| ০:০৮ | লেখা | সূরা আলে ইমরান, আয়াত ৮ |
+| ০:২৪ | লেখা | হে আমাদের রব, তুমি আমাদের সঠিক পথ দেখানোর পর আমাদের অন্তর বাঁকা করে দিয়ো না, আর তোমার কাছ থেকে আমাদের দয়া দাও। নিশ্চয়ই তুমিই সবচেয়ে বড় দাতা। |
+| ০:২৫ | লেখা | প্রতিদিন এই দোয়াটা পড়ি |
+| ০:৩২ | শেষ | দৃশ্য মিলিয়ে যায়, শুধু "ছোট্ট মুমিন" নাম প্রায় দেড় সেকেন্ড |
 
 পুরো সময় দৃশ্যের ওপর নরম অন্ধকার স্তর থাকবে, ওপরে ছোট লোগো। প্রকৃতির শব্দ বাজবে, কণ্ঠের সময় একটু কমে যাবে।
 
