@@ -2450,6 +2450,87 @@ export const reels: Reel[] = [
     ],
     unsure: ['শেষের বাংলা কণ্ঠে সময়ের জন্য "তোমার কাছ থেকে দয়া দাও" কে ছোট করে "তোমার দয়া দাও" বলা হয়েছে; পর্দার অনুবাদে পুরোটা আছে'],
   }),
+  geminiReel({
+    id: 'reel43',
+    theme: 'mint',
+    number: 43,
+    kind: 'ayah',
+    title: 'ছোট্ট সূরা: আল-কদর',
+    parts: [
+      {lines: [{style: 'title', text: 'ছোট্ট সূরা: আল-কদর'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ\nإِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ ۝\nوَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ ۝\nلَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ ۝'},
+          {style: 'source', text: 'সূরা আল-কদর, আয়াত ১–৩', delay: 2},
+        ],
+        // Bismillah, then the surah in two halves, ayah by ayah (42 s is too long for one clip)
+        quran: [{ref: '1:1'}, {ref: '97:1'}, {ref: '97:2'}, {ref: '97:3'}],
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا\nبِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ ۝\nسَلَامٌ هِيَ حَتَّىٰ مَطْلَعِ الْفَجْرِ'},
+          {style: 'source', text: 'সূরা আল-কদর, আয়াত ৪–৫', delay: 2},
+        ],
+        quran: [{ref: '97:4'}, {ref: '97:5'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'আল্লাহ বলেন: আমি কুরআন নাজিল করেছি কদরের রাতে। তুমি কি জানো কদরের রাত কী? কদরের রাত হাজার মাসের চেয়েও ভালো। সে রাতে ফেরেশতারা আর রুহ (জিবরাইল) রবের আদেশে সব কাজ নিয়ে নেমে আসে। ভোর হওয়া পর্যন্ত শুধু শান্তি।'},
+          {style: 'note', text: 'এসো, সূরাটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // four Gemini clips; clips 1 and 4 carry Gemini's Bengali voice, clips 2 and 3 carry the qari's recitation
+    scenes: [
+      {
+        art: 'starry-hills',
+        sound: 'night',
+        look: 'শান্ত অন্ধকার পাহাড়ের ওপর অগণিত তারায় ভরা রাতের আকাশ',
+        voice: 'এসো, এক মহান রাতের ছোট্ট সূরা শিখি।',
+        prompt: veoVoice('A clear night sky full of countless bright stars slowly turning above dark, quiet hills, a soft glow on the horizon.', 'a very quiet night breeze', 'এসো, এক মহান রাতের ছোট্ট সূরা শিখি।'),
+        tint: ['#A8E6CC', '#1E3A40'],
+      },
+      {
+        art: 'desert-night',
+        sound: 'wind',
+        look: 'রাতের মরুভূমির বালিয়াড়ির ওপর ছায়াপথ আর তারা (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('The Milky Way and countless stars shining over soft sand dunes in a quiet desert at night, the dunes lit gently by starlight, very calm and wide.', 'a soft desert night wind'),
+        tint: ['#9EDEC4', '#1A2E3E'],
+      },
+      {
+        art: 'moon-clouds',
+        sound: 'wind',
+        look: 'চাঁদের আলোয় উজ্জ্বল নরম মেঘ ধীরে ভেসে যাচ্ছে, মাঝে মাঝে তারা (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('Soft silver clouds glowing in bright moonlight, drifting slowly across a deep blue night sky with stars shining between them, very peaceful and wide.', 'a very soft night breeze'),
+        tint: ['#B2EAD2', '#22344A'],
+      },
+      {
+        art: 'dawn-river',
+        sound: 'water',
+        look: 'তারাভরা রাতের পর কুয়াশা ঢাকা নদীর উপত্যকায় ভোরের প্রথম নরম আলো',
+        voice: 'এই রাত হাজার মাসের চেয়েও ভালো, আর ভোর হওয়া পর্যন্ত শান্তি থাকে।',
+        prompt: veoVoice('The first soft light of dawn slowly appearing over a misty river valley after a starry night, the sky turning from deep blue to gentle pink and gold.', 'a quiet flowing river at dawn', 'এই রাত হাজার মাসের চেয়েও ভালো, আর ভোর হওয়া পর্যন্ত শান্তি থাকে।'),
+        tint: ['#BEEED8', '#3A4A4A'],
+      },
+    ],
+    sources: [
+      'সূরা আল-কদর ৯৭:1 — إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ',
+      'সূরা আল-কদর ৯৭:2 — وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ',
+      'সূরা আল-কদর ৯৭:3 — لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ',
+      'সূরা আল-কদর ৯৭:4 — تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ',
+      'সূরা আল-কদর ৯৭:5 — سَلَامٌ هِيَ حَتَّىٰ مَطْلَعِ الْفَجْرِ',
+    ],
+    checklist: [
+      'শুরুতে বিসমিল্লাহর আরবি ও হরকত ঠিক আছে কি না (সূরার আগে বিসমিল্লাহ পড়া)',
+      'পাঁচ আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো',
+      'অনুবাদ: নিশ্চয়ই আমি একে (কুরআন) নাজিল করেছি কদরের রাতে। আর তুমি কি জানো কদরের রাত কী? কদরের রাত হাজার মাসের চেয়ে উত্তম। সে রাতে ফেরেশতাগণ ও রুহ (জিবরাইল) তাদের রবের অনুমতিক্রমে প্রত্যেক বিষয় নিয়ে অবতরণ করে। শান্তি, ফজরের উদয় পর্যন্ত।',
+      '"الرُّوحُ" কে "জিবরাইল" বলা আর "مِّن كُلِّ أَمْرٍ" কে "সব কাজ নিয়ে" লেখা ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-কদর, আয়াত ১–৫',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['শুরুর বিসমিল্লাহ শায়খ মিশারির সূরা আল-ফাতিহার তিলাওয়াত (১:১) থেকে নেওয়া; এটা এই সূরার আয়াত নয়, তাই এর পাশে আয়াত চিহ্ন নেই', '"রুহ" এর ব্যাখ্যা হিসেবে "জিবরাইল" লেখা হয়েছে (অধিকাংশ তাফসির অনুযায়ী)'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
