@@ -1324,5 +1324,33 @@
         "soundEnd": 7.3
       }
     }
+  },
+  "reel45": {
+    "audio": {
+      "2-1": {
+        "file": "audio/reel45/q2-1.mp3",
+        "seconds": 6.14
+      },
+      "2-2": {
+        "file": "audio/reel45/q2-2.mp3",
+        "seconds": 7.97
+      },
+      "2-3": {
+        "file": "audio/reel45/q2-3.mp3",
+        "seconds": 6.32
+      },
+      "3-1": {
+        "file": "audio/reel45/q3-1.mp3",
+        "seconds": 6.95
+      },
+      "3-2": {
+        "file": "audio/reel45/q3-2.mp3",
+        "seconds": 9.38
+      },
+      "3-3": {
+        "file": "audio/reel45/q3-3.mp3",
+        "seconds": 9.01
+      }
+    }
   }
 }
