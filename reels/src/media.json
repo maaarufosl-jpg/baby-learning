@@ -1301,6 +1301,13 @@
         "file": "audio/reel44/q3-4.mp3",
         "seconds": 7.24
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel44/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 9.1
+      }
     }
   }
 }
