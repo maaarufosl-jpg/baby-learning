@@ -1413,6 +1413,13 @@
         "file": "audio/reel46/q3-4.mp3",
         "seconds": 4.21
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel46/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 5.7
+      }
     }
   }
 }
