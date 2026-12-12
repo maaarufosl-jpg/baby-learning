@@ -1436,5 +1436,69 @@
         "soundEnd": 8.9
       }
     }
+  },
+  "reel47": {
+    "audio": {
+      "2-1": {
+        "file": "audio/reel47/q2-1.mp3",
+        "seconds": 6.14
+      },
+      "2-2": {
+        "file": "audio/reel47/q2-2.mp3",
+        "seconds": 1.88
+      },
+      "2-3": {
+        "file": "audio/reel47/q2-3.mp3",
+        "seconds": 3.06
+      },
+      "2-4": {
+        "file": "audio/reel47/q2-4.mp3",
+        "seconds": 4.44
+      },
+      "2-5": {
+        "file": "audio/reel47/q2-5.mp3",
+        "seconds": 5.2
+      },
+      "2-6": {
+        "file": "audio/reel47/q2-6.mp3",
+        "seconds": 5.07
+      },
+      "3-1": {
+        "file": "audio/reel47/q3-1.mp3",
+        "seconds": 5.25
+      },
+      "3-2": {
+        "file": "audio/reel47/q3-2.mp3",
+        "seconds": 7.16
+      },
+      "3-3": {
+        "file": "audio/reel47/q3-3.mp3",
+        "seconds": 6.14
+      },
+      "3-4": {
+        "file": "audio/reel47/q3-4.mp3",
+        "seconds": 4.94
+      },
+      "3-5": {
+        "file": "audio/reel47/q3-5.mp3",
+        "seconds": 6.27
+      },
+      "3-6": {
+        "file": "audio/reel47/q3-6.mp3",
+        "seconds": 5.88
+      },
+      "4-1": {
+        "file": "audio/reel47/q4-1.mp3",
+        "seconds": 4.94
+      },
+      "4-2": {
+        "file": "audio/reel47/q4-2.mp3",
+        "seconds": 6.27
+      },
+      "4-3": {
+        "file": "audio/reel47/q4-3.mp3",
+        "seconds": 5.88
+      }
+    }
   }
 }
