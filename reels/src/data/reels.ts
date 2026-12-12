@@ -2901,6 +2901,68 @@ export const reels: Reel[] = [
     ],
     unsure: ['শুরুর বিসমিল্লাহ শায়খ মিশারির সূরা আল-ফাতিহার তিলাওয়াত (১:১) থেকে নেওয়া; এটা এই সূরার আয়াত নয়, তাই এর পাশে আয়াত চিহ্ন নেই', '"ضَالًّا" শব্দের অনুবাদ নিয়ে আলেমদের কয়েকটা মত আছে; নবী ﷺ-এর সম্মান রেখে "পথ না জানা অবস্থায়" লেখা হয়েছে', '"আল্লাহ তাঁর প্রিয় নবীকে বলছেন" কথাটা কুরআনের শব্দ নয়, তাফসির থেকে নেওয়া'],
   }),
+  geminiReel({
+    id: 'reel48',
+    theme: 'teal',
+    number: 48,
+    kind: 'ayah',
+    title: 'চেষ্টা করলে আল্লাহ পথ দেখান',
+    parts: [
+      {lines: [{style: 'title', text: 'চেষ্টা করলে আল্লাহ পথ দেখান'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'وَالَّذِينَ جَاهَدُوا فِينَا\nلَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ\nوَإِنَّ اللّٰهَ لَمَعَ الْمُحْسِنِينَ'},
+          {style: 'source', text: 'সূরা আল-আনকাবুত, আয়াত ৬৯', delay: 2},
+        ],
+        // the whole ayah, the last of the surah
+        quran: {ref: '29:69'},
+      },
+      {
+        lines: [
+          {style: 'body', text: 'যারা আমার জন্য চেষ্টা করে, আমি অবশ্যই তাদের আমার পথগুলো দেখিয়ে দেব। আর নিশ্চয়ই আল্লাহ ভালো কাজ করা মানুষদের সাথে আছেন।'},
+          {style: 'note', text: 'হাল ছেড়ো না, চেষ্টা করে যাও', delay: 1.5},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'single-peak',
+        sound: 'mountain-wind',
+        look: 'ভোরের আলোয় সবুজ পাহাড়ের গা বেয়ে ওপরে উঠে যাওয়া সরু প্রাকৃতিক পথ',
+        voice: 'এসো, চেষ্টা করার একটা সুন্দর আয়াত শিখি।',
+        prompt: veoVoice('A narrow natural dirt trail winding up a green mountainside in soft early morning light, mist in the valley below, the peak glowing ahead.', 'a soft mountain wind', 'এসো, চেষ্টা করার একটা সুন্দর আয়াত শিখি।'),
+        tint: ['#A8E0DA', '#1E3E40'],
+      },
+      {
+        art: 'canopy',
+        sound: 'leaves',
+        look: 'ঘন বনের ভেতর দিয়ে যাওয়া পথ, গাছের ফাঁক দিয়ে সূর্যের আলোর রেখা পথের ওপর পড়ছে (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A quiet natural path through a deep green forest, bright beams of sunlight falling between the tall trees and lighting up the path ahead, calm and hopeful.', 'soft rustling leaves and a gentle breeze'),
+        tint: ['#9ED8D0', '#1A3634'],
+      },
+      {
+        art: 'snow-peaks',
+        sound: 'mountain-wind',
+        look: 'পাহাড়ের চূড়া থেকে দেখা সূর্যোদয়, নিচে মেঘের সাগর',
+        voice: 'চেষ্টা করলে আল্লাহ পথ দেখান, আর আল্লাহ ভালো মানুষদের সাথে থাকেন।',
+        prompt: veoVoice('The view from a mountain top at sunrise, a sea of soft clouds below, the golden sun rising over distant peaks, wide and peaceful.', 'a gentle high mountain breeze', 'চেষ্টা করলে আল্লাহ পথ দেখান, আর আল্লাহ ভালো মানুষদের সাথে থাকেন।'),
+        tint: ['#B4E6DE', '#24404A'],
+      },
+    ],
+    sources: ['সূরা আল-আনকাবুত ২৯:৬৯ — وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ اللّٰهَ لَمَعَ الْمُحْسِنِينَ'],
+    checklist: [
+      'আরবি ও হরকত মুসহাফের সাথে মিলানো: وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ اللّٰهَ لَمَعَ الْمُحْسِنِينَ',
+      'অনুবাদ: আর যারা আমার পথে প্রচেষ্টা চালায়, আমি অবশ্যই তাদের আমার পথসমূহে পরিচালিত করব। আর নিশ্চয়ই আল্লাহ সৎকর্মশীলদের সাথে আছেন।',
+      '"جَاهَدُوا فِينَا" কে বাচ্চাদের জন্য "আমার জন্য চেষ্টা করে" লেখা ঠিক আছে কি না',
+      '"الْمُحْسِنِينَ" কে "ভালো কাজ করা মানুষ" লেখা ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("হাল ছেড়ো না, চেষ্টা করে যাও") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-আনকাবুত, আয়াত ৬৯ (সূরার শেষ আয়াত)',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['"جَاهَدُوا" শব্দের মূল অর্থ "চেষ্টা-সংগ্রাম করা"; বাচ্চাদের জন্য সহজ করে শুধু "চেষ্টা করে" লেখা হয়েছে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();

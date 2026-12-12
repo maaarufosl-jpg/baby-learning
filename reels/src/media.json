@@ -1500,5 +1500,13 @@
         "seconds": 5.88
       }
     }
+  },
+  "reel48": {
+    "audio": {
+      "2-1": {
+        "file": "audio/reel48/q2-1.mp3",
+        "seconds": 16.69
+      }
+    }
   }
 }
