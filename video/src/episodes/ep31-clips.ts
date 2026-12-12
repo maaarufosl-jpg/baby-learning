@@ -24,10 +24,10 @@ export const EP31_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'আল্লাহুম্মা আতইম মান আতআমানি,\nওয়াসকি মান সাকানি।', from: 0.36, to: 0.82, top: 730},
     {type: 'footnote', text: 'সহিহ মুসলিম ২০৫৫'},
   ],
-  // The Arabic is long, so the teaching panel shows the Bengali only; Umayer's extra line after 8.7s is cut.
+  // The Arabic is long, so the teaching panel shows the Bengali only. Umayer kept speaking ahead of Ma, so the parts were re-laid in strict turns
+  // (Ma's from scenes 3 and 4, Umayer's from scene 5) and the picture slowed to fit (original in assets/scene-originals/ep31).
   4: [
-    {type: 'dua', mode: 'broken', from: 0.0, to: 0.82, pop: true, align: 'right', scale: 0.5, hideArabic: true, times: [0.01, 0.257, 0.485, 0.693]},
-    {type: 'dua', mode: 'full', from: 0.82, showMeaning: true, pop: false, align: 'right', scale: 0.5, hideArabic: true},
+    {type: 'dua', mode: 'broken', from: 0.0, to: 1, pop: true, align: 'right', scale: 0.5, hideArabic: true, times: [0.024, 0.348, 0.607, 0.764]},
   ],
   5: [
     {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.05, to: 0.2},
@@ -67,7 +67,7 @@ export const EP31_CONFIG: ClipConfig = {
   trim: {
     2: [1.0, 7.4],
     3: [0.9, 8.4],
-    4: [0.0, 8.7],
+    4: [0.0, 12.3],
     5: [0.3, 9.8],
     6: [1.0, 8.6],
     7: [3.8, 8.6],
