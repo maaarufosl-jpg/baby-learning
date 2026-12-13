@@ -539,7 +539,7 @@ export const Character: React.FC<{placement: CharacterPlacement; prev?: Characte
 };
 
 export const characterName = (id: CharacterId): string =>
-  ({umayer: 'উমায়ের', safa: 'সাফা', ammu: 'মা', abbu: 'আব্বু', nanu: 'নানু', miu: 'মিউ', rafi: 'রাফি', junayed: 'জুনায়েদ'})[id];
+  ({umayer: 'উমায়ের', safa: 'সাফা', ammu: 'মা', abbu: 'বাবা', nanu: 'নানু', miu: 'মিউ', rafi: 'রাফি', junayed: 'জুনায়েদ'})[id];
 
 export const characterColor = (id: CharacterId): string =>
   ({umayer: colors.skyDark, safa: colors.peachDark, ammu: colors.sageDark, abbu: colors.sageDark, nanu: '#A98BB5', miu: colors.peachDark, rafi: '#5E9E6E', junayed: '#C99A2E'})[id];
