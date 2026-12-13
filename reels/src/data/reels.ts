@@ -2963,6 +2963,68 @@ export const reels: Reel[] = [
     ],
     unsure: ['"جَاهَدُوا" শব্দের মূল অর্থ "চেষ্টা-সংগ্রাম করা"; বাচ্চাদের জন্য সহজ করে শুধু "চেষ্টা করে" লেখা হয়েছে'],
   }),
+  geminiReel({
+    id: 'reel49',
+    theme: 'violet',
+    number: 49,
+    kind: 'dua',
+    title: 'ভুল হলে ক্ষমা চাওয়ার দোয়া',
+    parts: [
+      {lines: [{style: 'title', text: 'একটা ছোট্ট দোয়া শিখি'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'قَالَا رَبَّنَا ظَلَمْنَا أَنفُسَنَا\nوَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا\nلَنَكُونَنَّ مِنَ الْخَاسِرِينَ'},
+          {style: 'source', text: 'সূরা আল-আ‘রাফ, আয়াত ২৩', delay: 2},
+        ],
+        // the whole ayah: the dua of Adam and Hawwa, with the qari's "they both said" before it
+        quran: {ref: '7:23'},
+      },
+      {
+        lines: [
+          {style: 'body', text: 'তারা দুজন (আদম ও হাওয়া) বলল: হে আমাদের রব, আমরা নিজেদের ওপর অন্যায় করেছি। তুমি যদি আমাদের ক্ষমা না করো আর আমাদের দয়া না করো, তাহলে আমরা অবশ্যই ক্ষতিগ্রস্তদের দলে চলে যাব।'},
+          {style: 'note', text: 'ভুল হলে সাথে সাথে আল্লাহর কাছে ক্ষমা চাই', delay: 1.5},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'dawn-cove',
+        sound: 'waves',
+        look: 'ভোরের নরম আলোয় শান্ত সমুদ্রের ছোট্ট উপসাগর, ঢেউ আস্তে আস্তে তীরে আসছে',
+        voice: 'এসো, ভুল হয়ে গেলে আল্লাহর কাছে ক্ষমা চাওয়ার একটা দোয়া শিখি।',
+        prompt: veoVoice('Soft lavender and pink dawn light over a calm little sea cove, small gentle waves rolling slowly onto a smooth sandy shore.', 'soft gentle waves', 'এসো, ভুল হয়ে গেলে আল্লাহর কাছে ক্ষমা চাওয়ার একটা দোয়া শিখি।'),
+        tint: ['#D8C4F0', '#2C2440'],
+      },
+      {
+        art: 'rain-lake',
+        sound: 'rain',
+        look: 'শান্ত হ্রদে হালকা বৃষ্টি পড়ছে, পানিতে ছোট ছোট গোল ঢেউ (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('Light gentle rain falling on a calm lake, small round ripples spreading softly across the water, misty green hills in the background, calm and cleansing.', 'soft gentle rain on water'),
+        tint: ['#C8BCE6', '#24283C'],
+      },
+      {
+        art: 'rainbow-valley',
+        sound: 'wind',
+        look: 'বৃষ্টির পর সবুজ উপত্যকার ওপর রংধনু, মেঘ সরে রোদ উঠছে',
+        voice: 'হে আমাদের রব, আমরা নিজেদের ওপর অন্যায় করেছি। তুমি ক্ষমা না করলে আর দয়া না করলে আমরা ক্ষতিগ্রস্ত হয়ে যাব।',
+        prompt: veoVoice('A soft rainbow over a fresh green valley just after the rain, clouds drifting away and warm sunlight returning, wet grass glistening, peaceful and hopeful.', 'a light breeze and a few soft drips', 'হে আমাদের রব, আমরা নিজেদের ওপর অন্যায় করেছি। তুমি ক্ষমা না করলে আর দয়া না করলে আমরা ক্ষতিগ্রস্ত হয়ে যাব।'),
+        tint: ['#E0D0F6', '#3A3058'],
+      },
+    ],
+    sources: ['সূরা আল-আ‘রাফ ৭:২৩ — قَالَا رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ'],
+    checklist: [
+      'আরবি ও হরকত মুসহাফের সাথে মিলানো: قَالَا رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ',
+      'অনুবাদ: তারা উভয়ে বলল, হে আমাদের রব, আমরা নিজেদের প্রতি জুলুম করেছি। আর যদি আপনি আমাদের ক্ষমা না করেন এবং আমাদের প্রতি দয়া না করেন, তবে আমরা অবশ্যই ক্ষতিগ্রস্তদের অন্তর্ভুক্ত হব।',
+      'বন্ধনীর "(আদম ও হাওয়া)" ঠিক আছে কি না (আগের আয়াতগুলো থেকে বোঝা যায়)',
+      '"ظَلَمْنَا أَنفُسَنَا" কে "নিজেদের ওপর অন্যায় করেছি" লেখা ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("ভুল হলে সাথে সাথে আল্লাহর কাছে ক্ষমা চাই") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর পুরো দোয়ার অর্থ বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-আ‘রাফ, আয়াত ২৩',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['আয়াতের শুরুর "قَالَا" (তারা দুজন বলল) দোয়ার অংশ নয়; শায়খের তিলাওয়াতে এর পরে থামা নেই বলে পুরো আয়াত রাখা হয়েছে', 'শেষের বাংলা কণ্ঠে সময়ের জন্য দোয়ার অর্থ একটু ছোট করে বলা হয়েছে; পর্দার অনুবাদে পুরোটা আছে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();

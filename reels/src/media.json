@@ -1525,5 +1525,13 @@
         "soundEnd": 6.8
       }
     }
+  },
+  "reel49": {
+    "audio": {
+      "2-1": {
+        "file": "audio/reel49/q2-1.mp3",
+        "seconds": 17.71
+      }
+    }
   }
 }
