@@ -1518,6 +1518,11 @@
         "file": "clips/reel48/_ready/scene2.mp4",
         "seconds": 10.1,
         "soundEnd": 10
+      },
+      "3": {
+        "file": "clips/reel48/_ready/scene3.mp4",
+        "seconds": 10.1,
+        "soundEnd": 6.8
       }
     }
   }
