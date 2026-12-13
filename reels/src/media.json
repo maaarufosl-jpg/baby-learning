@@ -1507,6 +1507,13 @@
         "file": "audio/reel48/q2-1.mp3",
         "seconds": 16.69
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel48/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 3.8
+      }
     }
   }
 }
