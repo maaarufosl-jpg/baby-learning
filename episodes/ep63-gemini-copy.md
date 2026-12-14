@@ -58,6 +58,25 @@ Pronunciation: the Arabic words must be said clearly and completely, exactly as 
 Dialogue: In Bengali, very slowly, in exactly this order: Ma "রাব্বানা আফরিগ", then Umayer "রাব্বানা আফরিগ", then Ma "আলাইনা সাবরা", then Umayer "আলাইনা সাবরা!"
 ```
 
+**আবার বানানোর প্রম্পট (প্রথমবার দুইজন উমায়ের এসেছিল):**
+
+```
+8-second video, high-quality 3D animated family film style for toddlers, soft warm light, cute characters with natural proportions and five fingers on each hand. Soft natural sounds only, no music, no text, letters, names, calligraphy or subtitles anywhere on screen.
+
+Characters: Ma, the children's young mother with a kind gentle face, wearing a long lavender-blue khimar that covers her hair, ears, neck and chest and falls to her waist, over a sage-green abaya; Umayer, a 4-year-old Bangladeshi boy with big warm brown eyes, rosy cheeks, short dark brown hair, a white crocheted prayer cap, a light sky-blue knee-length panjabi, white pajama trousers.
+
+Setting: a bright, cozy Bangladeshi kitchen in the afternoon: a small wooden table with two little bowls of creamy white rice pudding cooling on it, soft steam rising gently from the bowls, two small spoons beside them, soft sunlight from a window, plain soft cream walls with nothing on them. No other people, no pictures, frames, signs, labels or writing, no toys, teddy bears or stuffed animals anywhere. Quiet and calm, a soft clink of a spoon.
+
+Exactly two people in the whole video: Ma and ONE boy, Umayer. There is only one boy; never show a second boy, a twin, a copy or any other child.
+
+Action: Ma and Umayer sit side by side at the table, Ma on the left and Umayer on the right, with their hands raised in dua. After a short calm pause, Ma always speaks first and Umayer repeats each part only after Ma has finished it. Ma says the words very slowly in two short parts, and Umayer repeats each part right after her, while soft golden sparkles float around them. Keep the characters low and to the left so the top right of the frame shows only the plain cream wall, with no window or objects there.
+
+Pronunciation: the Arabic words must be said clearly and completely, exactly as written: part one "Rabbana afrigh" (Rab-ba-naa af-righ), part two "'alayna sabra" (a-lay-naa sab-raa). Each part only once. Do not replace them with any other words.
+
+Dialogue: In Bengali, very slowly, in exactly this order: Ma "রাব্বানা আফরিগ", then Umayer "রাব্বানা আফরিগ", then Ma "আলাইনা সাবরা", then Umayer "আলাইনা সাবরা!"
+```
+
+
 ## দৃশ্য ৫: এবার তুমি বলো (সাফাসহ)
 
 ```
