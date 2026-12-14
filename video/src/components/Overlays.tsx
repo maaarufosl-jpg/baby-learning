@@ -152,7 +152,7 @@ export const DuaPanel: React.FC<{dua: Dua; display: DuaDisplay; layout: Layout; 
         {dua.arabic}
       </div>}
       {/* A single very long part is set smaller, since a part never wraps. */}
-      <div style={{fontFamily: TEXT_FONT, fontWeight: 700, fontSize: Math.round((card ? (dua.parts.length > 3 || dua.parts.join('').length > 40 ? 62 : 80) : 92) * (Math.max(...dua.parts.map((q) => q.length)) > 36 ? (card ? 0.58 : 0.64) : dua.parts.join('').length > 60 ? (card ? 0.62 : 0.7) : dua.parts.join('').length > 40 ? (card ? 0.68 : 0.78) : dua.parts.join('').length > 24 ? (card ? 0.72 : 0.85) : 1)), color: colors.inkSoft, marginTop: 6}}>
+      <div style={{fontFamily: TEXT_FONT, fontWeight: 700, fontSize: Math.round((card ? (dua.parts.length > 3 || dua.parts.join('').length > 40 ? 62 : 80) : 92) * (Math.max(...dua.parts.map((q) => q.length)) > 36 ? (card ? 0.58 : 0.64) : dua.parts.join('').length > 60 ? (card ? 0.62 : 0.7) : dua.parts.join('').length > 40 ? (card ? 0.68 : 0.78) : dua.parts.join('').length > 24 ? (card ? 0.72 : 0.85) : 1)), color: colors.inkSoft, marginTop: !card && dua.arabic.length <= 34 ? 56 : 6}}>
         {dua.parts.map((p, i) => {
           const isActive = active === i;
           const dim = active !== -1 && !isActive;
