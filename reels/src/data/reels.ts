@@ -3025,6 +3025,70 @@ export const reels: Reel[] = [
     ],
     unsure: ['আয়াতের শুরুর "قَالَا" (তারা দুজন বলল) দোয়ার অংশ নয়; শায়খের তিলাওয়াতে এর পরে থামা নেই বলে পুরো আয়াত রাখা হয়েছে', 'শেষের বাংলা কণ্ঠে সময়ের জন্য দোয়ার অর্থ একটু ছোট করে বলা হয়েছে; পর্দার অনুবাদে পুরোটা আছে'],
   }),
+  geminiReel({
+    id: 'reel50',
+    theme: 'orange',
+    number: 50,
+    kind: 'dua',
+    title: 'শয়তান থেকে আশ্রয় চাওয়ার দোয়া',
+    parts: [
+      {lines: [{style: 'title', text: 'একটা ছোট্ট দোয়া শিখি'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'وَقُل رَّبِّ أَعُوذُ بِكَ\nمِنْ هَمَزَاتِ الشَّيَاطِينِ ۝\nوَأَعُوذُ بِكَ رَبِّ أَن يَحْضُرُونِ'},
+          {style: 'source', text: 'সূরা আল-মুমিনুন, আয়াত ৯৭–৯৮', delay: 2},
+        ],
+        // the dua runs over two whole ayahs, so both are recited
+        quran: [{ref: '23:97'}, {ref: '23:98'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'আর বলো: হে আমার রব, আমি শয়তানদের কুমন্ত্রণা (খারাপ কাজের ফিসফিস) থেকে তোমার কাছে আশ্রয় চাই। আর হে আমার রব, তারা আমার কাছে আসা থেকেও তোমার কাছে আশ্রয় চাই।'},
+          {style: 'note', text: 'রাগ বা খারাপ চিন্তা এলে এই দোয়াটা পড়ি', delay: 1.5},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'autumn-forest',
+        sound: 'leaves',
+        look: 'বিকেলের সোনালি আলোয় কমলা-লাল পাতার শান্ত বন',
+        voice: 'এসো, শয়তান থেকে আল্লাহর কাছে আশ্রয় চাওয়ার একটা দোয়া শিখি।',
+        prompt: veoVoice('A calm autumn forest glowing in warm golden afternoon light, orange and red leaves on the trees, a few leaves drifting slowly down.', 'soft rustling leaves', 'এসো, শয়তান থেকে আল্লাহর কাছে আশ্রয় চাওয়ার একটা দোয়া শিখি।'),
+        tint: ['#F6C08A', '#4A2A18'],
+      },
+      {
+        art: 'lone-tree',
+        sound: 'wind',
+        look: 'খোলা পাহাড়ি মাঠে একটা বড় শক্ত গাছ, বাতাসেও স্থির দাঁড়িয়ে আছে, পেছনে মেঘ সরে যাচ্ছে (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A single large strong old tree standing firm on an open grassy hill while a breeze moves the grass and clouds drift past behind it in warm evening light, calm and safe.', 'a steady soft wind over grass'),
+        tint: ['#F2B880', '#3E2818'],
+      },
+      {
+        art: 'two-trees-sunset',
+        sound: 'wind',
+        look: 'সূর্যাস্তের কমলা আলোয় শান্ত পাহাড় আর উপত্যকা, আকাশ পরিষ্কার',
+        voice: 'হে আমার রব, শয়তানের কুমন্ত্রণা থেকে তোমার কাছে আশ্রয় চাই, আর তারা আমার কাছে আসা থেকেও তোমার কাছে আশ্রয় চাই।',
+        prompt: veoVoice('Calm hills and a quiet valley bathed in soft orange sunset light under a clear peaceful sky, everything still and safe.', 'a very soft evening breeze', 'হে আমার রব, শয়তানের কুমন্ত্রণা থেকে তোমার কাছে আশ্রয় চাই, আর তারা আমার কাছে আসা থেকেও তোমার কাছে আশ্রয় চাই।'),
+        tint: ['#F8C896', '#4A2C1C'],
+      },
+    ],
+    sources: [
+      'সূরা আল-মুমিনুন ২৩:৯৭ — وَقُل رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاطِينِ',
+      'সূরা আল-মুমিনুন ২৩:৯৮ — وَأَعُوذُ بِكَ رَبِّ أَن يَحْضُرُونِ',
+    ],
+    checklist: [
+      'আরবি ও হরকত মুসহাফের সাথে মিলানো: وَقُل رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاطِينِ ۝ وَأَعُوذُ بِكَ رَبِّ أَن يَحْضُرُونِ',
+      'অনুবাদ: আর বলুন, হে আমার রব, আমি শয়তানদের প্ররোচনা থেকে আপনার আশ্রয় চাই। আর হে আমার রব, তারা আমার কাছে উপস্থিত হওয়া থেকেও আপনার আশ্রয় চাই।',
+      '"هَمَزَاتِ الشَّيَاطِينِ" কে "শয়তানদের কুমন্ত্রণা (খারাপ কাজের ফিসফিস)" লেখা ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("রাগ বা খারাপ চিন্তা এলে এই দোয়াটা পড়ি") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর পুরো দোয়ার অর্থ বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-মুমিনুন, আয়াত ৯৭–৯৮',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['আয়াতের শুরুর "وَقُل" (আর বলো) আল্লাহর আদেশ, দোয়ার অংশ নয়; আয়াত না কেটে পুরোটা রাখা হয়েছে', 'বন্ধনীর "(খারাপ কাজের ফিসফিস)" বাচ্চাদের বোঝার জন্য দেওয়া ব্যাখ্যা'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
