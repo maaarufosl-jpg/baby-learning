@@ -65,7 +65,7 @@ Dialogue: In Bengali, very slowly, in exactly this order: Ma "রাব্বা
 
 Characters: Ma, the children's young mother with a kind gentle face, wearing a long lavender-blue khimar that covers her hair, ears, neck and chest and falls to her waist, over a sage-green abaya; Umayer, a 4-year-old Bangladeshi boy with big warm brown eyes, rosy cheeks, short dark brown hair, a white crocheted prayer cap, a light sky-blue knee-length panjabi, white pajama trousers.
 
-Setting: a bright, cozy Bangladeshi kitchen in the afternoon: a small wooden table with two little bowls of creamy white rice pudding cooling on it, soft steam rising gently from the bowls, two small spoons beside them, soft sunlight from a window, plain soft cream walls with nothing on them. No other people, no pictures, frames, signs, labels or writing, no toys, teddy bears or stuffed animals anywhere. Quiet and calm, a soft clink of a spoon.
+Setting: a bright, cozy Bangladeshi kitchen in the afternoon: a small wooden table with two little bowls of creamy white rice pudding cooling on it, one in front of Ma and one in front of Umayer, soft steam rising gently from the bowls, soft sunlight from a window, plain soft cream walls with nothing on them. No other people, no pictures, frames, signs, labels or writing, no toys, teddy bears or stuffed animals anywhere. Quiet and calm, a soft clink of a spoon.
 
 Exactly two people in the whole video: Ma and ONE boy, Umayer. There is only one boy; never show a second boy, a twin, a copy or any other child.
 
