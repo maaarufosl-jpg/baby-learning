@@ -25,7 +25,7 @@ export const EP33_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'ammu', text: 'মানে, আল্লাহ ছাড়া\nআর কোনো মাবুদ নেই।', from: 0.46, to: 0.69, top: 730},
     {type: 'footnote', text: 'তিরমিজি ৩৩৮৩, ইবনে মাজাহ ৩৮০০'},
   ],
-  // Ma and Umayer take the two parts in turns, then say it all together; Umayer's extra sound at 9.1s is cut.
+  // Ma and Umayer take the two parts in turns, then say it all together; Umayer's extra sound at 9.1s is cut. Music under the sparkles removed, voices only.
   4: [
     {type: 'dua', mode: 'broken', from: 0.05, to: 0.52, pop: true, align: 'right', times: [0.089, 0.297]},
     {type: 'dua', mode: 'full', from: 0.52, showMeaning: true, pop: false, align: 'right', scale: 0.5},
@@ -35,9 +35,9 @@ export const EP33_OVERLAYS: Record<number, ClipOverlay[]> = {
     {type: 'say', who: 'umayer', text: 'এবার তুমি বলো!', from: 0.12, to: 0.26},
     {type: 'repeat', parts: [0.406, 0.673], until: 1, align: 'right'},
   ],
+  // Safa only said "illallah", which alone changes the meaning, so her line is cut out (original in assets/scene-originals/ep33).
   6: [
-    {type: 'say', who: 'umayer', text: 'লা ইলাহা ইল্লাল্লাহ!', from: 0.11, to: 0.31, top: 880},
-    {type: 'say', who: 'safa', text: 'ইল্লাল্লাহ!', from: 0.32, to: 0.46, top: 880},
+    {type: 'say', who: 'umayer', text: 'লা ইলাহা ইল্লাল্লাহ!', from: 0.128, to: 0.36, top: 880},
   ],
   // Episode 7's goodbye stands in for this episode's own: same outfits, kept from the salam on.
   7: [
@@ -71,7 +71,7 @@ export const EP33_CONFIG: ClipConfig = {
     3: [1.1, 6.9],
     4: [0.6, 8.2],
     5: [1.0, 8.4],
-    6: [0.9, 9.6],
+    6: [0.9, 8.25],
     7: [3.8, 8.6],
   },
 };
