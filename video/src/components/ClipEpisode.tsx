@@ -5,7 +5,7 @@ import type {ClipConfig, ClipOverlay, SceneMedia} from '../episodes/clip-types';
 import {getLayout} from '../layout';
 import {colors} from '../theme';
 import {toBn} from './Episode';
-import {DuaPanel, Footnote, QuestionMark, SilencePrompt, SpeechBubble, Star, TEXT_FONT, Title} from './Overlays';
+import {DuaPanel, Footnote, QuestionMark, RiddleCountdown, SilencePrompt, SpeechBubble, Star, TEXT_FONT, Title, TurnPrompt} from './Overlays';
 
 const PLACEHOLDER_SECONDS = 3;
 
@@ -222,6 +222,18 @@ const Overlay: React.FC<{o: ClipOverlay; frames: number}> = ({o, frames}) => {
         <Window frames={frames} from={o.from}>
           <QuestionMark layout={{...layout, questionX: o.x ?? layout.questionX, questionY: o.y ?? layout.questionY}} />
           <Html5Audio src={staticFile('sfx/pop.wav')} />
+        </Window>
+      );
+    case 'countdown':
+      return (
+        <Window frames={frames} from={o.from} to={o.to}>
+          <RiddleCountdown layout={layout} beatFrames={Math.round((o.to - o.from) * frames)} x={o.x} y={o.y} />
+        </Window>
+      );
+    case 'turn':
+      return (
+        <Window frames={frames} from={o.from} to={o.to}>
+          <TurnPrompt layout={layout} beatFrames={Math.round((o.to - o.from) * frames)} />
         </Window>
       );
     case 'say':

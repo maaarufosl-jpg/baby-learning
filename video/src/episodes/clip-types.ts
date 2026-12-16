@@ -28,6 +28,10 @@ export type ClipOverlay =
   | {type: 'footnote'; text: string}
   | {type: 'card'; from: number; /** Use `dua2`. */ second?: boolean}
   | {type: 'question'; from: number; x?: number; y?: number}
+  /** Riddle thinking time: counts ৩-২-১ across [from, to]. */
+  | {type: 'countdown'; from: number; to: number; x?: number; y?: number}
+  /** Viewer's turn after a part: a 'তোমার পালা' chip whose bar fills across [from, to]. */
+  | {type: 'turn'; from: number; to: number}
   | {type: 'recap'; from: number; to: number}
   | {type: 'say'; who: CharacterId | 'narrator' | 'everyone'; text: string; from: number; to: number; label?: string; top?: number};
 

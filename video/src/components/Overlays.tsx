@@ -292,6 +292,75 @@ export const SilencePrompt: React.FC<{layout: Layout; beatFrames: number}> = ({l
   );
 };
 
+/** The riddle's thinking time: a big bouncing circle counting ৩, ২, ১ over its window. */
+export const RiddleCountdown: React.FC<{layout: Layout; beatFrames: number; x?: number; y?: number}> = ({layout, beatFrames, x, y}) => {
+  const frame = useCurrentFrame();
+  const pop = usePop(true, 7);
+  const step = beatFrames / 3;
+  const idx = Math.min(2, Math.floor(frame / step));
+  const local = frame - idx * step;
+  const bump = 1 + 0.18 * Math.max(0, 1 - local / 8);
+  const size = 260;
+  const cx = x ?? layout.questionX;
+  const cy = y ?? layout.questionY;
+  return (
+    <div style={{position: 'absolute', left: cx - size / 2, top: cy - size / 2 - 70, width: size, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18, transform: `scale(${pop})`}}>
+      <div style={{fontFamily: TEXT_FONT, fontWeight: 700, fontSize: 52, color: colors.white, background: colors.skyDark, borderRadius: 999, padding: '6px 30px', whiteSpace: 'nowrap', boxShadow: '0 8px 0 rgba(59,58,74,0.12)'}}>ভাবো তো!</div>
+      <div
+        style={{
+          width: size,
+          height: size,
+          borderRadius: 999,
+          background: colors.white,
+          border: `12px solid ${colors.gold}`,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          transform: `scale(${bump})`,
+          fontFamily: TEXT_FONT,
+          fontWeight: 700,
+          fontSize: 190,
+          color: colors.peachDark,
+          lineHeight: 1,
+          boxShadow: '0 12px 0 rgba(59,58,74,0.12)',
+        }}
+      >
+        {['৩', '২', '১'][idx]}
+      </div>
+    </div>
+  );
+};
+
+/** "Your turn" during a pause after Umayer says a part: a chip whose bar fills while the viewer speaks. */
+export const TurnPrompt: React.FC<{layout: Layout; beatFrames: number}> = ({layout, beatFrames}) => {
+  const frame = useCurrentFrame();
+  const pop = usePop(true, 8);
+  const fill = Math.min(1, frame / Math.max(1, beatFrames - 4));
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: layout.silenceY,
+        left: '50%',
+        transform: `translate(-50%, -50%) scale(${pop})`,
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        gap: 12,
+        background: colors.peachDark,
+        borderRadius: 40,
+        padding: '16px 44px 20px',
+        boxShadow: '0 10px 0 rgba(59,58,74,0.10)',
+      }}
+    >
+      <span style={{fontFamily: TEXT_FONT, fontWeight: 700, fontSize: 56, color: colors.white, whiteSpace: 'nowrap'}}>তোমার পালা!</span>
+      <span style={{width: 300, height: 18, borderRadius: 999, background: 'rgba(255,255,255,0.35)', overflow: 'hidden'}}>
+        <span style={{display: 'block', width: `${fill * 100}%`, height: '100%', borderRadius: 999, background: colors.white}} />
+      </span>
+    </div>
+  );
+};
+
 export const QuestionMark: React.FC<{layout: Layout}> = ({layout}) => {
   const frame = useCurrentFrame();
   const pop = usePop(true, 7);
