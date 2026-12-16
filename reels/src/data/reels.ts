@@ -3089,6 +3089,120 @@ export const reels: Reel[] = [
     ],
     unsure: ['আয়াতের শুরুর "وَقُل" (আর বলো) আল্লাহর আদেশ, দোয়ার অংশ নয়; আয়াত না কেটে পুরোটা রাখা হয়েছে', 'বন্ধনীর "(খারাপ কাজের ফিসফিস)" বাচ্চাদের বোঝার জন্য দেওয়া ব্যাখ্যা'],
   }),
+  geminiReel({
+    id: 'reel51',
+    theme: 'peach',
+    number: 51,
+    kind: 'ayah',
+    title: 'ছোট্ট সূরা: আত-তীন',
+    parts: [
+      {lines: [{style: 'title', text: 'ছোট্ট সূরা: আত-তীন'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ\nوَالتِّينِ وَالزَّيْتُونِ ۝\nوَطُورِ سِينِينَ ۝\nوَهَٰذَا الْبَلَدِ الْأَمِينِ ۝'},
+          {style: 'source', text: 'সূরা আত-তীন, আয়াত ১–৩', delay: 2},
+        ],
+        // Bismillah, then the surah in three parts, ayah by ayah
+        quran: [{ref: '1:1'}, {ref: '95:1'}, {ref: '95:2'}, {ref: '95:3'}],
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ ۝\nثُمَّ رَدَدْنَاهُ أَسْفَلَ سَافِلِينَ ۝\nإِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ\nفَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ ۝'},
+          {style: 'source', text: 'সূরা আত-তীন, আয়াত ৪–৬', delay: 2},
+        ],
+        quran: [{ref: '95:4'}, {ref: '95:5'}, {ref: '95:6'}],
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'فَمَا يُكَذِّبُكَ بَعْدُ بِالدِّينِ ۝\nأَلَيْسَ اللّٰهُ بِأَحْكَمِ الْحَاكِمِينَ'},
+          {style: 'source', text: 'সূরা আত-তীন, আয়াত ৭–৮', delay: 2},
+        ],
+        quran: [{ref: '95:7'}, {ref: '95:8'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'ডুমুর আর জয়তুনের কসম, সিনাই পাহাড়ের কসম, আর এই নিরাপদ শহরের (মক্কার) কসম। আমি মানুষকে সবচেয়ে সুন্দর গঠনে সৃষ্টি করেছি।'},
+          {style: 'note', text: 'আয়াত ১–৪ এর অর্থ', delay: 2},
+        ],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'তারপর তাকে নামিয়ে দিই সবচেয়ে নিচে, তবে যারা ঈমান আনে আর ভালো কাজ করে তাদের নয়; তাদের জন্য আছে কখনো শেষ না হওয়া পুরস্কার। তাহলে এরপর কিসে তোমাকে বিচার দিনকে অস্বীকার করায়? আল্লাহ কি সবচেয়ে বড় বিচারক নন?'},
+          {style: 'note', text: 'আয়াত ৫–৮ এর অর্থ · এসো, সূরাটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // six Gemini clips; clips 1 and 6 carry Gemini's Bengali voice, clips 2–4 carry the qari's recitation, clip 5 only natural sound under the first half of the meaning
+    scenes: [
+      {
+        art: 'orange-tree',
+        sound: 'leaves',
+        look: 'সকালের নরম রোদে পাহাড়ের গায়ে জয়তুন গাছের বাগান',
+        voice: 'এসো, ডুমুর আর জয়তুনের নামে একটা ছোট্ট সূরা শিখি।',
+        prompt: veoVoice('An old olive grove on gentle sunny hills in soft morning light, silvery-green leaves moving slightly in the breeze, warm and calm.', 'a soft breeze through leaves', 'এসো, ডুমুর আর জয়তুনের নামে একটা ছোট্ট সূরা শিখি।'),
+        tint: ['#F6CCA8', '#4A3024'],
+      },
+      {
+        art: 'mango-tree',
+        sound: 'leaves',
+        look: 'রোদে ঝলমলে ডুমুর গাছের ডালে পাকা ডুমুর, পেছনে পাথুরে পাহাড় (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('Close view of a fig tree branch with ripe purple figs and broad green leaves glowing in warm sunlight, tall rocky mountains softly blurred in the background.', 'a gentle breeze in the leaves'),
+        tint: ['#F2C6A0', '#3E2A22'],
+      },
+      {
+        art: 'misty-lake',
+        sound: 'water',
+        look: 'সূর্যোদয়ে আয়নার মতো শান্ত হ্রদ, চারপাশে পাহাড়ের ছায়া (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('A perfectly still lake at sunrise like a mirror, reflecting soft pink and peach clouds and the mountains around it, thin mist on the water, beautiful and calm.', 'very soft lapping water'),
+        tint: ['#F8D0B4', '#2E2A34'],
+      },
+      {
+        art: 'starry-hills',
+        sound: 'night',
+        look: 'শান্ত পাহাড়ের ওপর তারায় ভরা বিশাল রাতের আকাশ (তিলাওয়াতের তৃতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('A vast clear night sky full of countless bright stars and the soft band of the Milky Way above quiet dark hills, majestic and peaceful, not scary.', 'a very soft night breeze'),
+        tint: ['#E8C8B8', '#141828'],
+      },
+      {
+        art: 'white-blossom',
+        sound: 'leaves',
+        look: 'বসন্তের রোদে সাদা-গোলাপি ফুলে ভরা গাছের ডাল, হালকা বাতাসে দুলছে (অর্থের সময়, কোনো কথা নেই)',
+        prompt: veo('Branches covered in soft white and pale pink blossoms swaying gently in a light spring breeze, warm sunlight and a clear blue sky behind, calm and fresh.', 'a gentle spring breeze'),
+        tint: ['#F8D6C4', '#4A3030'],
+      },
+      {
+        art: 'wildflowers',
+        sound: 'wind',
+        look: 'বিকেলের সোনালি আলোয় রংবেরঙের বুনো ফুলে ভরা সবুজ মাঠ',
+        voice: 'আল্লাহ আমাদের সবচেয়ে সুন্দর করে বানিয়েছেন। এসো, ঈমান আনি আর ভালো কাজ করি।',
+        prompt: veoVoice('A green meadow full of colourful wildflowers in warm golden afternoon light, soft hills behind under a clear sky, the flowers swaying gently.', 'a light gentle breeze', 'আল্লাহ আমাদের সবচেয়ে সুন্দর করে বানিয়েছেন। এসো, ঈমান আনি আর ভালো কাজ করি।'),
+        tint: ['#F8D8BC', '#4A3424'],
+      },
+    ],
+    sources: [
+      'সূরা আত-তীন ৯৫:1 — وَالتِّينِ وَالزَّيْتُونِ',
+      'সূরা আত-তীন ৯৫:2 — وَطُورِ سِينِينَ',
+      'সূরা আত-তীন ৯৫:3 — وَهَٰذَا الْبَلَدِ الْأَمِينِ',
+      'সূরা আত-তীন ৯৫:4 — لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ',
+      'সূরা আত-তীন ৯৫:5 — ثُمَّ رَدَدْنَاهُ أَسْفَلَ سَافِلِينَ',
+      'সূরা আত-তীন ৯৫:6 — إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ',
+      'সূরা আত-তীন ৯৫:7 — فَمَا يُكَذِّبُكَ بَعْدُ بِالدِّينِ',
+      'সূরা আত-তীন ৯৫:8 — أَلَيْسَ اللّٰهُ بِأَحْكَمِ الْحَاكِمِينَ',
+    ],
+    checklist: [
+      'শুরুতে বিসমিল্লাহর আরবি ও হরকত ঠিক আছে কি না (সূরার আগে বিসমিল্লাহ পড়া)',
+      'আট আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো',
+      'অনুবাদ: শপথ তীন (ডুমুর) ও যাইতুনের, শপথ সিনাই পর্বতের, আর শপথ এই নিরাপদ নগরীর। আমি মানুষকে সৃষ্টি করেছি সর্বোত্তম গঠনে। অতঃপর তাকে ফিরিয়ে দিয়েছি নীচদের নীচে। তবে যারা ঈমান এনেছে ও সৎকর্ম করেছে, তাদের জন্য আছে নিরবচ্ছিন্ন পুরস্কার। অতঃপর কিসে তোমাকে প্রতিদান দিবস সম্পর্কে অবিশ্বাসী করে? আল্লাহ কি বিচারকদের মধ্যে শ্রেষ্ঠ বিচারক নন?',
+      '"أَسْفَلَ سَافِلِينَ" কে "সবচেয়ে নিচে" লেখা ঠিক আছে কি না (তাফসিরে বার্ধক্য বা জাহান্নাম, দুই মতই আছে)',
+      'বন্ধনীর "(মক্কার)" আর "الدِّينِ" কে "বিচার দিন" লেখা ঠিক আছে কি না',
+      '"أَحْكَمِ الْحَاكِمِينَ" কে "সবচেয়ে বড় বিচারক" লেখা ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("আল্লাহ আমাদের সবচেয়ে সুন্দর করে বানিয়েছেন। এসো, ঈমান আনি আর ভালো কাজ করি") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আত-তীন, আয়াত ১–৮',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['শুরুর বিসমিল্লাহ শায়খ মিশারির সূরা আল-ফাতিহার তিলাওয়াত (১:১) থেকে নেওয়া; এটা এই সূরার আয়াত নয়, তাই এর পাশে আয়াত চিহ্ন নেই', '"أَسْفَلَ سَافِلِينَ" এর অর্থ নিয়ে তাফসিরে কয়েকটা মত আছে; বাচ্চাদের জন্য শুধু শব্দের অর্থ "সবচেয়ে নিচে" রাখা হয়েছে', 'বন্ধনীর "(মক্কার)" কুরআনের শব্দ নয়, তাফসির থেকে নেওয়া'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
