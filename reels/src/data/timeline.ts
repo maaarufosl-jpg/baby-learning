@@ -48,7 +48,23 @@ export const buildTimeline = (reel: Reel, media: ReelMedia = {}): Timeline => {
       // a clip with Gemini's voice is cut a moment after the speech ends, so no long silence follows
       const clip = media.clips?.[String(si + 1)];
       const spoken = reel.scenes[si]?.voice && clip?.soundEnd;
-      const seconds = clip ? (spoken ? Math.min(clip.seconds, Math.max(5, clip.soundEnd! + 1.8)) : clip.seconds) : 8;
+      // from reel 51 on, nothing lingers after its sound: a voiced clip ends just after the voice (unless its text needs a little
+      // longer to read), a recited part ends just after the recitation, and a silent text-only part lasts as long as its text
+      // takes to read; earlier reels keep their original timing
+      const tight = reel.number >= 51;
+      const chars = step.lines.filter((l) => l.style === 'body' || l.style === 'note').reduce((n, l) => n + [...l.text].length, 0);
+      const read = chars ? 1.5 + chars * 0.05 : 3;
+      const seconds = !clip
+        ? 8
+        : !tight
+          ? spoken
+            ? Math.min(clip.seconds, Math.max(5, clip.soundEnd! + 1.8))
+            : clip.seconds
+          : spoken
+            ? Math.min(clip.seconds, Math.max(4, clip.soundEnd! + 0.8, Math.min(read, clip.soundEnd! + 3)))
+            : step.say.length
+              ? 0
+              : Math.max(4, read);
       scenesAt.push({from, seconds});
       const starts: number[] = [];
       let at = from + 0.4;
@@ -60,7 +76,7 @@ export const buildTimeline = (reel: Reel, media: ReelMedia = {}): Timeline => {
         at += len + GAP;
       });
       // a recitation longer than its clip stretches the scene (the clip is slowed to fit, down to 0.7x for a voiced clip, 0.3x for a silent one)
-      const to = Math.max(from + seconds, at - GAP + 0.6);
+      const to = tight ? Math.max(from + seconds, step.say.length ? at - GAP + 0.8 : from) : Math.max(from + seconds, at - GAP + 0.6);
       scenesAt[si].seconds = to - from;
       cards.push({from: from + 0.2, to: to - 0.2, lines: step.lines.map((l) => ({...l, at: Math.min((l.with !== undefined ? starts[l.with] ?? from : from + 0.2) + (l.delay ?? 0), to - 1)}))});
       from = to - CROSSFADE;
