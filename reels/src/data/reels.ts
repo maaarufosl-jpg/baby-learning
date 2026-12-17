@@ -3203,6 +3203,120 @@ export const reels: Reel[] = [
     ],
     unsure: ['শুরুর বিসমিল্লাহ শায়খ মিশারির সূরা আল-ফাতিহার তিলাওয়াত (১:১) থেকে নেওয়া; এটা এই সূরার আয়াত নয়, তাই এর পাশে আয়াত চিহ্ন নেই', '"أَسْفَلَ سَافِلِينَ" এর অর্থ নিয়ে তাফসিরে কয়েকটা মত আছে; বাচ্চাদের জন্য শুধু শব্দের অর্থ "সবচেয়ে নিচে" রাখা হয়েছে', 'বন্ধনীর "(মক্কার)" কুরআনের শব্দ নয়, তাফসির থেকে নেওয়া'],
   }),
+  geminiReel({
+    id: 'reel52',
+    theme: 'lime',
+    number: 52,
+    kind: 'ayah',
+    title: 'ছোট্ট সূরা: আয-যিলযাল',
+    parts: [
+      {lines: [{style: 'title', text: 'ছোট্ট সূরা: আয-যিলযাল'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ\nإِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا ۝\nوَأَخْرَجَتِ الْأَرْضُ أَثْقَالَهَا ۝\nوَقَالَ الْإِنسَانُ مَا لَهَا ۝'},
+          {style: 'source', text: 'সূরা আয-যিলযাল, আয়াত ১–৩', delay: 2},
+        ],
+        // Bismillah, then the surah in three parts, ayah by ayah
+        quran: [{ref: '1:1'}, {ref: '99:1'}, {ref: '99:2'}, {ref: '99:3'}],
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا ۝\nبِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا ۝\nيَوْمَئِذٍ يَصْدُرُ النَّاسُ أَشْتَاتًا\nلِّيُرَوْا أَعْمَالَهُمْ ۝'},
+          {style: 'source', text: 'সূরা আয-যিলযাল, আয়াত ৪–৬', delay: 2},
+        ],
+        quran: [{ref: '99:4'}, {ref: '99:5'}, {ref: '99:6'}],
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝\nوَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ'},
+          {style: 'source', text: 'সূরা আয-যিলযাল, আয়াত ৭–৮', delay: 2},
+        ],
+        quran: [{ref: '99:7'}, {ref: '99:8'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'যখন পৃথিবীকে ভীষণভাবে কাঁপিয়ে দেওয়া হবে, আর পৃথিবী তার ভেতরের ভারী জিনিসগুলো বের করে দেবে, আর মানুষ বলবে: এর কী হলো? সেদিন পৃথিবী তার সব খবর বলে দেবে, কারণ তোমার রব তাকে এমনটা করতে বলেছেন।'},
+          {style: 'note', text: 'আয়াত ১–৫ এর অর্থ', delay: 2},
+        ],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'সেদিন মানুষ দলে দলে বের হবে, যেন তাদের কাজগুলো তাদের দেখানো হয়। তাই কেউ অণু পরিমাণ ভালো কাজ করলে সে তা দেখবে, আর কেউ অণু পরিমাণ খারাপ কাজ করলে সেটাও দেখবে।'},
+          {style: 'note', text: 'আয়াত ৬–৮ এর অর্থ · এসো, সূরাটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // six Gemini clips; clips 1 and 6 carry Gemini's Bengali voice, clips 2–4 carry the qari's recitation, clip 5 only natural sound under the first half of the meaning
+    scenes: [
+      {
+        art: 'tea-hills',
+        sound: 'wind',
+        look: 'সকালের নরম আলোয় কুয়াশা মাখা বিশাল সবুজ পাহাড় আর উপত্যকা',
+        voice: 'এসো, ছোট্ট ভালো কাজের কথা বলা একটা সূরা শিখি।',
+        prompt: veoVoice('Soft morning light over wide rolling green hills and valleys, gentle mist lying in the low places, fresh and calm.', 'a soft morning breeze', 'এসো, ছোট্ট ভালো কাজের কথা বলা একটা সূরা শিখি।'),
+        tint: ['#D8EAA4', '#34442A'],
+      },
+      {
+        art: 'red-canyon',
+        sound: 'mountain-wind',
+        look: 'কালো পাথুরে আগ্নেয় ভূমির ফাটল থেকে ধীরে ধীরে ধোঁয়ার মতো বাষ্প উঠছে, নাটকীয় আকাশ (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A vast rugged volcanic landscape of dark rocks, soft white steam rising slowly from cracks in the ground under a dramatic cloudy sky, powerful but calm, not scary.', 'a low distant wind'),
+        tint: ['#CFE0A0', '#262A24'],
+      },
+      {
+        art: 'dawn-field',
+        sound: 'wind',
+        look: 'ভোরের আলোয় বিশাল খোলা প্রান্তর, ওপরে বিরাট আকাশে মেঘ ধীরে চলছে (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('A huge empty open plain at dawn under an enormous sky, soft clouds moving slowly overhead, first light on the horizon, wide and quiet.', 'a soft steady breeze'),
+        tint: ['#D4E6A6', '#2C3A30'],
+      },
+      {
+        art: 'dew-leaves',
+        sound: 'leaves',
+        look: 'সবুজ পাতার ওপর একটা ছোট্ট শিশিরবিন্দু রোদে ঝিকমিক করছে, খুব কাছ থেকে (তিলাওয়াতের তৃতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('An extreme close-up of a single tiny dewdrop resting on a fresh green leaf, sparkling in soft morning sunlight, the background softly blurred, calm and delicate.', 'a very faint gentle breeze'),
+        tint: ['#DEEEB0', '#30402A'],
+      },
+      {
+        art: 'golden-rice',
+        sound: 'wind',
+        look: 'বিকেলের রোদে সোনালি গমের খেত হালকা বাতাসে ঢেউ খেলছে (অর্থের সময়, কোনো কথা নেই)',
+        prompt: veo('A golden wheat field waving softly in a light breeze under warm afternoon sunlight, a clear sky above, peaceful and wide.', 'a soft breeze through the wheat'),
+        tint: ['#E2EEB0', '#44442A'],
+      },
+      {
+        art: 'spring-ferns',
+        sound: 'leaves',
+        look: 'রোদে মাটি থেকে বের হওয়া ছোট্ট সবুজ চারাগাছ, খুব কাছ থেকে',
+        voice: 'ছোট্ট একটা ভালো কাজও আল্লাহ দেখেন। এসো, প্রতিদিন ভালো কাজ করি।',
+        prompt: veoVoice('A close view of a small fresh green seedling growing out of dark rich soil in warm sunlight, its two little leaves opening, the background softly blurred.', 'a gentle breeze and soft leaves', 'ছোট্ট একটা ভালো কাজও আল্লাহ দেখেন। এসো, প্রতিদিন ভালো কাজ করি।'),
+        tint: ['#E0F0B4', '#34482C'],
+      },
+    ],
+    sources: [
+      'সূরা আয-যিলযাল ৯৯:1 — إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا',
+      'সূরা আয-যিলযাল ৯৯:2 — وَأَخْرَجَتِ الْأَرْضُ أَثْقَالَهَا',
+      'সূরা আয-যিলযাল ৯৯:3 — وَقَالَ الْإِنسَانُ مَا لَهَا',
+      'সূরা আয-যিলযাল ৯৯:4 — يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا',
+      'সূরা আয-যিলযাল ৯৯:5 — بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا',
+      'সূরা আয-যিলযাল ৯৯:6 — يَوْمَئِذٍ يَصْدُرُ النَّاسُ أَشْتَاتًا لِّيُرَوْا أَعْمَالَهُمْ',
+      'সূরা আয-যিলযাল ৯৯:7 — فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ',
+      'সূরা আয-যিলযাল ৯৯:8 — وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ',
+    ],
+    checklist: [
+      'শুরুতে বিসমিল্লাহর আরবি ও হরকত ঠিক আছে কি না (সূরার আগে বিসমিল্লাহ পড়া)',
+      'আট আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো',
+      'অনুবাদ: যখন পৃথিবী তার প্রবল কম্পনে প্রকম্পিত হবে, আর পৃথিবী তার ভেতরের বোঝা বের করে দেবে, আর মানুষ বলবে, এর কী হলো? সেদিন পৃথিবী তার বৃত্তান্ত বর্ণনা করবে, কারণ আপনার রব তাকে আদেশ করবেন। সেদিন মানুষ বিভিন্ন দলে বের হবে, যাতে তাদের কর্ম তাদের দেখানো হয়। অতএব কেউ অণু পরিমাণ সৎকর্ম করলে তা দেখবে, আর কেউ অণু পরিমাণ অসৎকর্ম করলে তাও দেখবে।',
+      '"أَثْقَالَهَا" কে "ভেতরের ভারী জিনিসগুলো" লেখা ঠিক আছে কি না (তাফসিরে মৃত মানুষ ও গুপ্তধন, দুটোই বলা হয়েছে)',
+      '"أَوْحَىٰ لَهَا" কে "এমনটা করতে বলেছেন" লেখা ঠিক আছে কি না',
+      '"مِثْقَالَ ذَرَّةٍ" কে "অণু পরিমাণ" লেখা ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("ছোট্ট একটা ভালো কাজও আল্লাহ দেখেন। এসো, প্রতিদিন ভালো কাজ করি") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আয-যিলযাল, আয়াত ১–৮',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই, আর কোনো ধ্বংস বা ভয়ের দৃশ্য নেই',
+    ],
+    unsure: ['শুরুর বিসমিল্লাহ শায়খ মিশারির সূরা আল-ফাতিহার তিলাওয়াত (১:১) থেকে নেওয়া; এটা এই সূরার আয়াত নয়, তাই এর পাশে আয়াত চিহ্ন নেই', '"أَثْقَالَهَا" এর অর্থ নিয়ে তাফসিরে কয়েকটা মত আছে; বাচ্চাদের জন্য শব্দের অর্থ "ভেতরের ভারী জিনিস" রাখা হয়েছে', 'ভূমিকম্পের বিষয় বলে ভিডিওতে কোনো ধ্বংস দেখানো হয়নি, শুধু শান্ত প্রকৃতি'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
