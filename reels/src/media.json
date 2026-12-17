@@ -1618,6 +1618,13 @@
         "file": "audio/reel51/q4-2.mp3",
         "seconds": 8.44
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel51/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 6.2
+      }
     }
   }
 }
