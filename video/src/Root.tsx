@@ -70,6 +70,7 @@ import {EP62_CONFIG} from './episodes/ep62-clips';
 import {EP63_CONFIG} from './episodes/ep63-clips';
 import {EP64_CONFIG} from './episodes/ep64-clips';
 import {EP65_CONFIG} from './episodes/ep65-clips';
+import {EP66_CONFIG} from './episodes/ep66-clips';
 import {promoFrames, ToyPromo} from './components/ToyPromo';
 import {loadAllFonts} from './fonts';
 
@@ -172,6 +173,7 @@ export const Root: React.FC = () => (
     <Composition id="Ep63Clips" component={ClipEpisode} durationInFrames={clipEpisodeFrames(FPS, EP63_CONFIG)} fps={FPS} width={1920} height={1080} defaultProps={{cfg: EP63_CONFIG}} />
     <Composition id="Ep64Clips" component={ClipEpisode} durationInFrames={clipEpisodeFrames(FPS, EP64_CONFIG)} fps={FPS} width={1920} height={1080} defaultProps={{cfg: EP64_CONFIG}} />
     <Composition id="Ep65Clips" component={ClipEpisode} durationInFrames={clipEpisodeFrames(FPS, EP65_CONFIG)} fps={FPS} width={1920} height={1080} defaultProps={{cfg: EP65_CONFIG}} />
+    <Composition id="Ep66Clips" component={ClipEpisode} durationInFrames={clipEpisodeFrames(FPS, EP66_CONFIG)} fps={FPS} width={1920} height={1080} defaultProps={{cfg: EP66_CONFIG}} />
     <Composition id="ToyPromo" component={ToyPromo} durationInFrames={promoFrames()} fps={FPS} width={1920} height={1080} />
     <Composition
       id="Ep01"
