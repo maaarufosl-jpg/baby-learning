@@ -3317,6 +3317,71 @@ export const reels: Reel[] = [
     ],
     unsure: ['শুরুর বিসমিল্লাহ শায়খ মিশারির সূরা আল-ফাতিহার তিলাওয়াত (১:১) থেকে নেওয়া; এটা এই সূরার আয়াত নয়, তাই এর পাশে আয়াত চিহ্ন নেই', '"أَثْقَالَهَا" এর অর্থ নিয়ে তাফসিরে কয়েকটা মত আছে; বাচ্চাদের জন্য শব্দের অর্থ "ভেতরের ভারী জিনিস" রাখা হয়েছে', 'ভূমিকম্পের বিষয় বলে ভিডিওতে কোনো ধ্বংস দেখানো হয়নি, শুধু শান্ত প্রকৃতি'],
   }),
+  geminiReel({
+    id: 'reel53',
+    theme: 'coral',
+    number: 53,
+    kind: 'ayah',
+    title: 'সকাল-বিকেল আল্লাহকে মনে করি',
+    parts: [
+      {lines: [{style: 'title', text: 'সকাল-বিকেল আল্লাহকে মনে করি'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'يَا أَيُّهَا الَّذِينَ آمَنُوا\nاذْكُرُوا اللّٰهَ ذِكْرًا كَثِيرًا ۝\nوَسَبِّحُوهُ بُكْرَةً وَأَصِيلًا'},
+          {style: 'source', text: 'সূরা আল-আহযাব, আয়াত ৪১–৪২', delay: 2},
+        ],
+        // two whole ayahs, one command
+        quran: [{ref: '33:41'}, {ref: '33:42'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'হে ঈমানদাররা, তোমরা আল্লাহকে বেশি বেশি স্মরণ করো, আর সকাল-বিকেল তাঁর পবিত্রতা ঘোষণা করো।'},
+          {style: 'note', text: 'ঘুম থেকে উঠে আর বিকেলে আল্লাহকে মনে করি', delay: 1.5},
+        ],
+      },
+    ],
+    // three Gemini clips; clips 1 and 3 carry Gemini's Bengali voice, clip 2 carries the qari's recitation
+    scenes: [
+      {
+        art: 'sunrise-hills',
+        sound: 'waves',
+        look: 'ভোরে শান্ত সমুদ্রের ওপর সূর্য উঠছে, আকাশ প্রবাল-গোলাপি',
+        voice: 'এসো, সকাল-বিকেল আল্লাহকে মনে রাখার একটা আয়াত শিখি।',
+        prompt: veoVoice('The sun rising slowly over a calm sea at dawn, the sky glowing soft coral pink and gold, small gentle waves catching the first light.', 'soft gentle waves', 'এসো, সকাল-বিকেল আল্লাহকে মনে রাখার একটা আয়াত শিখি।'),
+        tint: ['#F8BCA8', '#3E2428'],
+      },
+      {
+        art: 'misty-lake',
+        sound: 'water',
+        look: 'পাহাড়ি হ্রদের ওপর দিয়ে গোলাপি মেঘ ধীরে ভেসে যাচ্ছে, পানিতে তার ছায়া (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('Soft coral-pink clouds drifting slowly over a calm mountain lake, their colours reflected in the still water, gentle light, peaceful and wide.', 'very soft lapping water'),
+        tint: ['#F4B6A6', '#2E2430'],
+      },
+      {
+        art: 'sunset-beach',
+        sound: 'waves',
+        look: 'বিকেলের শেষ আলোয় সমুদ্রতীরে সূর্য ডুবছে, ঢেউ আস্তে আস্তে আসছে',
+        voice: 'এসো, সকাল-বিকেল বেশি বেশি আল্লাহকে মনে করি।',
+        prompt: veoVoice('A peaceful sunset over the sea in the late afternoon, the sun sinking low and warm, soft waves rolling gently onto a quiet sandy beach.', 'soft rolling waves', 'এসো, সকাল-বিকেল বেশি বেশি আল্লাহকে মনে করি।'),
+        tint: ['#F8C4AC', '#44282C'],
+      },
+    ],
+    sources: [
+      'সূরা আল-আহযাব ৩৩:৪১ — يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا اللّٰهَ ذِكْرًا كَثِيرًا',
+      'সূরা আল-আহযাব ৩৩:৪২ — وَسَبِّحُوهُ بُكْرَةً وَأَصِيلًا',
+    ],
+    checklist: [
+      'আরবি ও হরকত মুসহাফের সাথে মিলানো: يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا اللّٰهَ ذِكْرًا كَثِيرًا ۝ وَسَبِّحُوهُ بُكْرَةً وَأَصِيلًا',
+      'অনুবাদ: হে মুমিনগণ, তোমরা আল্লাহকে অধিক পরিমাণে স্মরণ করো, এবং সকাল-সন্ধ্যা তাঁর পবিত্রতা ঘোষণা করো।',
+      '"أَصِيلًا" কে "বিকেল" লেখা ঠিক আছে কি না (অনেক অনুবাদে "সন্ধ্যা")',
+      '"سَبِّحُوهُ" কে "তাঁর পবিত্রতা ঘোষণা করো" লেখা ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("ঘুম থেকে উঠে আর বিকেলে আল্লাহকে মনে করি") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-আহযাব, আয়াত ৪১–৪২',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['"أَصِيلًا" এর অর্থ বিকেল থেকে সন্ধ্যা পর্যন্ত সময়; বাচ্চাদের জন্য "বিকেল" লেখা হয়েছে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();

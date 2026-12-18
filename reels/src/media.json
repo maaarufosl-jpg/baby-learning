@@ -1723,5 +1723,17 @@
         "soundEnd": 8.5
       }
     }
+  },
+  "reel53": {
+    "audio": {
+      "2-1": {
+        "file": "audio/reel53/q2-1.mp3",
+        "seconds": 8.62
+      },
+      "2-2": {
+        "file": "audio/reel53/q2-2.mp3",
+        "seconds": 4.7
+      }
+    }
   }
 }
