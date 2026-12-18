@@ -3382,6 +3382,110 @@ export const reels: Reel[] = [
     ],
     unsure: ['"أَصِيلًا" এর অর্থ বিকেল থেকে সন্ধ্যা পর্যন্ত সময়; বাচ্চাদের জন্য "বিকেল" লেখা হয়েছে'],
   }),
+  geminiReel({
+    id: 'reel54',
+    theme: 'teal',
+    number: 54,
+    kind: 'ayah',
+    title: 'আয়াতুল কুরসি',
+    parts: [
+      {lines: [{style: 'title', text: 'আয়াতুল কুরসি'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'اللّٰهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ\nلَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ\nلَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ'},
+          {style: 'source', text: 'সূরা আল-বাকারা, আয়াত ২৫৫ (১ম অংশ)', delay: 2},
+        ],
+        // one long ayah in three parts, each cut at the qari's stop (waqf)
+        quran: {ref: '2:255', words: [1, 19]},
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ\nيَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ\nوَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ'},
+          {style: 'source', text: 'সূরা আল-বাকারা, আয়াত ২৫৫ (২য় অংশ)', delay: 2},
+        ],
+        quran: {ref: '2:255', words: [20, 40]},
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ\nوَلَا يَئُودُهُ حِفْظُهُمَا ۚ\nوَهُوَ الْعَلِيُّ الْعَظِيمُ'},
+          {style: 'source', text: 'সূরা আল-বাকারা, আয়াত ২৫৫ (শেষ অংশ)', delay: 2},
+        ],
+        quran: {ref: '2:255', words: [41, 50]},
+      },
+      {
+        lines: [
+          {style: 'body', text: 'আল্লাহ, তিনি ছাড়া কোনো উপাস্য নেই। তিনি চিরঞ্জীব, সবকিছুর ধারক। তাঁকে তন্দ্রাও ধরে না, ঘুমও না। আসমান আর জমিনে যা কিছু আছে সব তাঁর। তাঁর অনুমতি ছাড়া কে তাঁর কাছে সুপারিশ করতে পারে?'},
+          {style: 'note', text: 'আয়াতের ১ম অর্ধেকের অর্থ', delay: 2},
+        ],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'তাদের সামনে আর পেছনে যা আছে, তিনি সব জানেন। তিনি যতটুকু চান, তার বাইরে তাঁর জ্ঞানের কিছুই কেউ জানতে পারে না। তাঁর কুরসি আসমান আর জমিন জুড়ে আছে, আর এগুলো দেখে রাখতে তাঁর একটুও কষ্ট হয় না। তিনিই সবচেয়ে উঁচু, সবচেয়ে মহান।'},
+          {style: 'note', text: 'বাকি অর্ধেকের অর্থ · এসো, আয়াতটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // six Gemini clips; clips 1 and 6 carry Gemini's Bengali voice, clips 2–4 carry the qari's recitation, clip 5 only natural sound under the first half of the meaning
+    scenes: [
+      {
+        art: 'snow-peaks',
+        sound: 'mountain-wind',
+        look: 'সূর্যোদয়ে মেঘের সাগরের ওপর মাথা তুলে থাকা বিশাল পাহাড়ের সারি',
+        voice: 'এসো, আল্লাহর মহত্ত্বের একটা সুন্দর আয়াত শিখি।',
+        prompt: veoVoice('A vast range of tall mountains rising above a sea of clouds at sunrise, golden light on the peaks, enormous and calm.', 'a soft high mountain wind', 'এসো, আল্লাহর মহত্ত্বের একটা সুন্দর আয়াত শিখি।'),
+        tint: ['#A8E0DA', '#1E3A40'],
+      },
+      {
+        art: 'starry-lake',
+        sound: 'night',
+        look: 'শান্ত হ্রদের ওপর তারায় ভরা রাতের আকাশ, তারাগুলো ধীরে ঘুরছে (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A clear night sky full of bright stars slowly turning above a calm mountain lake, the stars reflected in the still water, peaceful and majestic, not dark or scary.', 'a very soft night breeze'),
+        tint: ['#9ED8D4', '#121C2C'],
+      },
+      {
+        art: 'clouds-part',
+        sound: 'waves',
+        look: 'বিশাল সমুদ্রের ওপর মেঘের ফাঁক দিয়ে সূর্যের আলোর রেখা নামছে (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('Bright beams of sunlight breaking through big clouds and shining down onto a vast calm ocean, the light moving slowly over the water, wide and awe-inspiring.', 'soft distant waves'),
+        tint: ['#A4DCD8', '#1C3440'],
+      },
+      {
+        art: 'clouds-valley',
+        sound: 'wind',
+        look: 'ওপর থেকে দেখা বিশাল সবুজ উপত্যকা আর নদী, মাথার ওপর বিরাট আকাশ (তিলাওয়াতের তৃতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('A very wide high view over a huge green valley with a winding river and distant mountains under an enormous bright sky with soft clouds, the whole land and sky together, calm and grand.', 'a soft steady wind'),
+        tint: ['#B0E4DC', '#203C40'],
+      },
+      {
+        art: 'turquoise-falls',
+        sound: 'waterfall',
+        look: 'সবুজ পাহাড়ি খাদে নীলচে-সবুজ পানির ঝরনা ঝরে পড়ছে (অর্থের সময়, কোনো কথা নেই)',
+        prompt: veo('A beautiful waterfall pouring into a clear turquoise pool in a lush green gorge, soft mist rising, sunlight in the spray, calm and fresh.', 'a soft steady waterfall'),
+        tint: ['#A2DED6', '#1A3836'],
+      },
+      {
+        art: 'single-peak',
+        sound: 'mountain-wind',
+        look: 'উজ্জ্বল রোদে ঝলমলে বরফঢাকা এক বিশাল পাহাড়চূড়া, নীল আকাশ',
+        voice: 'আল্লাহ কখনো ঘুমান না, আসমান আর জমিন সব তিনিই দেখে রাখেন।',
+        prompt: veoVoice('One huge snowy mountain peak shining in bright sunlight against a deep blue sky, thin clouds drifting past it, majestic and peaceful.', 'a gentle high mountain breeze', 'আল্লাহ কখনো ঘুমান না, আসমান আর জমিন সব তিনিই দেখে রাখেন।'),
+        tint: ['#B8E8E0', '#24404A'],
+      },
+    ],
+    sources: ['সূরা আল-বাকারা ২:২৫৫ (আয়াতুল কুরসি) — اللّٰهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ'],
+    checklist: [
+      'পুরো আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো (তিন ভাগে ভাগ করা, কিন্তু পুরো আয়াত আছে)',
+      'তিন ভাগের সীমানা (শব্দ ১–১৯ / ২০–৪০ / ৪১–৫০) শায়খের থামার জায়গায় আর ওয়াকফ চিহ্নে পড়েছে কি না',
+      'অনুবাদ: আল্লাহ, তিনি ছাড়া কোনো ইলাহ নেই, তিনি চিরঞ্জীব, সর্বসত্তার ধারক। তন্দ্রা ও নিদ্রা তাঁকে স্পর্শ করে না। আসমান ও জমিনে যা কিছু আছে সব তাঁরই। কে আছে যে তাঁর অনুমতি ছাড়া তাঁর কাছে সুপারিশ করবে? তাদের সামনে ও পেছনে যা আছে তিনি জানেন। আর তিনি যা চান তা ছাড়া তাঁর জ্ঞানের কিছুই তারা আয়ত্ত করতে পারে না। তাঁর কুরসি আসমান ও জমিন পরিব্যাপ্ত, আর এগুলোর রক্ষণাবেক্ষণ তাঁকে ক্লান্ত করে না। তিনি সুউচ্চ, মহান।',
+      '"الْقَيُّومُ" কে "সবকিছুর ধারক" আর "كُرْسِيُّهُ" কে "কুরসি" (অনুবাদ না করে) রাখা ঠিক আছে কি না',
+      '"وَلَا يَئُودُهُ حِفْظُهُمَا" কে "এগুলো দেখে রাখতে তাঁর একটুও কষ্ট হয় না" লেখা ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("আল্লাহ কখনো ঘুমান না, আসমান আর জমিন সব তিনিই দেখে রাখেন") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-বাকারা, আয়াত ২৫৫',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['একটা আয়াতকে তিনটা ভিডিওতে ভাগ করা হয়েছে; প্রতিটা ভাগ শায়খের থামার জায়গায় কাটা, তবু শুনে নিশ্চিত হওয়া দরকার কোনো শব্দ কাটা পড়েনি', '"আয়াতুল কুরসি" নামটা আয়াতের কুরসি শব্দ থেকে প্রচলিত নাম; এর ফজিলত হাদিসে আছে বলে রিলে বলা হয়নি (শুধু কুরআন)'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
