@@ -1690,6 +1690,13 @@
         "file": "audio/reel52/q4-2.mp3",
         "seconds": 9.51
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel52/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 5.8
+      }
     }
   }
 }
