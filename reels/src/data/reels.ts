@@ -3486,6 +3486,110 @@ export const reels: Reel[] = [
     ],
     unsure: ['একটা আয়াতকে তিনটা ভিডিওতে ভাগ করা হয়েছে; প্রতিটা ভাগ শায়খের থামার জায়গায় কাটা, তবু শুনে নিশ্চিত হওয়া দরকার কোনো শব্দ কাটা পড়েনি', '"আয়াতুল কুরসি" নামটা আয়াতের কুরসি শব্দ থেকে প্রচলিত নাম; এর ফজিলত হাদিসে আছে বলে রিলে বলা হয়নি (শুধু কুরআন)'],
   }),
+  geminiReel({
+    id: 'reel55',
+    theme: 'mint',
+    number: 55,
+    kind: 'ayah',
+    title: 'আল্লাহ সবকিছু জানেন',
+    parts: [
+      {lines: [{style: 'title', text: 'আল্লাহ সবকিছু জানেন'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'وَعِندَهُ مَفَاتِحُ الْغَيْبِ\nلَا يَعْلَمُهَا إِلَّا هُوَ ۚ\nوَيَعْلَمُ مَا فِي الْبَرِّ وَالْبَحْرِ ۚ'},
+          {style: 'source', text: 'সূরা আল-আন‘আম, আয়াত ৫৯ (১ম অংশ)', delay: 2},
+        ],
+        // one long ayah in three parts, each cut at the qari's stop (waqf)
+        quran: {ref: '6:59', words: [1, 12]},
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'وَمَا تَسْقُطُ مِن وَرَقَةٍ إِلَّا يَعْلَمُهَا\nوَلَا حَبَّةٍ فِي ظُلُمَاتِ الْأَرْضِ'},
+          {style: 'source', text: 'সূরা আল-আন‘আম, আয়াত ৫৯ (২য় অংশ)', delay: 2},
+        ],
+        // the qari recites "وَلَا حَبَّةٍ فِي ظُلُمَاتِ الْأَرْضِ" twice; both are kept
+        quran: {ref: '6:59', words: [13, 23]},
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'وَلَا رَطْبٍ وَلَا يَابِسٍ\nإِلَّا فِي كِتَابٍ مُّبِينٍ'},
+          {style: 'source', text: 'সূরা আল-আন‘আম, আয়াত ৫৯ (শেষ অংশ)', delay: 2},
+        ],
+        quran: {ref: '6:59', words: [24, 31]},
+      },
+      {
+        lines: [
+          {style: 'body', text: 'অদৃশ্যের চাবিগুলো আল্লাহর কাছে, তিনি ছাড়া কেউ সেগুলো জানে না। স্থলে আর সাগরে যা কিছু আছে, তিনি সব জানেন। একটা পাতাও ঝরে পড়ে না, যা তিনি জানেন না।'},
+          {style: 'note', text: 'আয়াতের ১ম অর্ধেকের অর্থ', delay: 2},
+        ],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'মাটির অন্ধকারে লুকানো একটা দানাও না, কোনো ভেজা বা শুকনো জিনিসও না, যা একটা স্পষ্ট কিতাবে লেখা নেই।'},
+          {style: 'note', text: 'বাকি অর্ধেকের অর্থ · এসো, আয়াতটা মুখস্থ করি', delay: 2},
+        ],
+      },
+    ],
+    // six Gemini clips; clips 1 and 6 carry Gemini's Bengali voice, clips 2–4 carry the qari's recitation (no nature sound under it), clip 5 only natural sound under the first half of the meaning
+    scenes: [
+      {
+        art: 'canopy',
+        sound: 'leaves',
+        look: 'ভোরের কুয়াশা মাখা সবুজ বন, গাছের ফাঁকে নরম আলো',
+        voice: 'এসো, আল্লাহর জ্ঞানের একটা সুন্দর আয়াত শিখি।',
+        prompt: veoVoice('A quiet green forest in soft early morning mist, gentle beams of light between the tall trees, fresh and calm.', 'soft rustling leaves', 'এসো, আল্লাহর জ্ঞানের একটা সুন্দর আয়াত শিখি।'),
+        tint: ['#B4E8CC', '#1E3A30'],
+      },
+      {
+        art: 'dawn-cove',
+        sound: 'waves',
+        look: 'ওপর থেকে দেখা যেখানে সবুজ স্থল আর নীল সাগর মিশেছে, ঢেউ তীরে আসছে (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A high wide view of a green coastline where the land meets the blue sea, gentle white waves rolling onto the shore, soft sunlight, calm and grand.', 'soft distant waves'),
+        tint: ['#ACE2C8', '#1C3638'],
+      },
+      {
+        art: 'autumn-forest',
+        sound: 'leaves',
+        look: 'বনের ভেতর একটা মাত্র পাতা আস্তে আস্তে ঝরে মাটিতে পড়ছে (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('A single leaf slowly drifting and turning as it falls through soft light in a quiet forest, landing gently on the forest floor, calm and delicate.', 'a very soft breeze'),
+        tint: ['#B8E4C4', '#2A3624'],
+      },
+      {
+        art: 'dew-leaves',
+        sound: 'leaves',
+        look: 'বনের মাটিতে সবুজ তাজা পাতা আর শুকনো বাদামি পাতা পাশাপাশি, খুব কাছ থেকে (তিলাওয়াতের তৃতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('A close view of the forest floor with fresh green leaves wet with dew lying beside dry brown fallen leaves, soft sunlight, calm and detailed.', 'a faint gentle breeze'),
+        tint: ['#BCE6CC', '#2C3828'],
+      },
+      {
+        art: 'sea-moon',
+        sound: 'waves',
+        look: 'শান্ত নীল সাগরে আস্তে আস্তে ঢেউ উঠছে, ওপরে পরিষ্কার আকাশ (অর্থের সময়, কোনো কথা নেই)',
+        prompt: veo('A calm blue sea with slow gentle waves under a clear bright sky, sunlight sparkling on the water, peaceful and wide.', 'soft gentle waves'),
+        tint: ['#B0E6D0', '#1C3A3C'],
+      },
+      {
+        art: 'golden-meadow',
+        sound: 'wind',
+        look: 'রোদে ঝলমলে মাঠে মাটি থেকে বের হওয়া ছোট ছোট সবুজ চারা',
+        voice: 'একটা ছোট্ট পাতা ঝরলেও আল্লাহ জানেন। আল্লাহ সবকিছু জানেন।',
+        prompt: veoVoice('A sunny field of tiny fresh green sprouts coming up from dark soil in neat soft rows, warm light, the background softly blurred, calm and hopeful.', 'a gentle breeze', 'একটা ছোট্ট পাতা ঝরলেও আল্লাহ জানেন। আল্লাহ সবকিছু জানেন।'),
+        tint: ['#C4ECD0', '#2A4030'],
+      },
+    ],
+    sources: ['সূরা আল-আন‘আম ৬:৫৯ — وَعِندَهُ مَفَاتِحُ الْغَيْبِ لَا يَعْلَمُهَا إِلَّا هُوَ ۚ وَيَعْلَمُ مَا فِي الْبَرِّ وَالْبَحْرِ ۚ وَمَا تَسْقُطُ مِن وَرَقَةٍ إِلَّا يَعْلَمُهَا وَلَا حَبَّةٍ فِي ظُلُمَاتِ الْأَرْضِ وَلَا رَطْبٍ وَلَا يَابِسٍ إِلَّا فِي كِتَابٍ مُّبِينٍ'],
+    checklist: [
+      'পুরো আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো (তিন ভাগে ভাগ করা, কিন্তু পুরো আয়াত আছে)',
+      'তিন ভাগের সীমানা (শব্দ ১–১২ / ১৩–২৩ / ২৪–৩১) শায়খের থামার জায়গায় পড়েছে কি না; ২য় ভাগে শায়খ "وَلَا حَبَّةٍ فِي ظُلُمَاتِ الْأَرْضِ" দুবার পড়েছেন',
+      'অনুবাদ: আর তাঁর কাছেই রয়েছে অদৃশ্যের চাবিসমূহ, তিনি ছাড়া কেউ তা জানে না। স্থলে ও সমুদ্রে যা কিছু আছে তিনি জানেন। এমন কোনো পাতা ঝরে না যা তিনি জানেন না, আর মাটির অন্ধকারে এমন কোনো দানা নেই, কোনো আর্দ্র বা শুষ্ক বস্তু নেই, যা সুস্পষ্ট কিতাবে নেই।',
+      '"كِتَابٍ مُّبِينٍ" কে "একটা স্পষ্ট কিতাব" লেখা ঠিক আছে কি না (তাফসিরে লাওহে মাহফুজ)',
+      'বাচ্চাদের জন্য শিক্ষা ("একটা ছোট্ট পাতা ঝরলেও আল্লাহ জানেন। আল্লাহ সবকিছু জানেন") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-আন‘আম, আয়াত ৫৯',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['একটা আয়াতকে তিনটা ভিডিওতে ভাগ করা হয়েছে; প্রতিটা ভাগ শায়খের থামার জায়গায় কাটা, তবু শুনে নিশ্চিত হওয়া দরকার কোনো শব্দ কাটা পড়েনি', 'শায়খ মাঝের একটা অংশ দুবার পড়েছেন; পর্দায় লেখা একবারই আছে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
