@@ -1767,6 +1767,18 @@
         "file": "audio/reel54/q4-1.mp3",
         "seconds": 11.96
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel54/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 4.9
+      },
+      "2": {
+        "file": "clips/reel54/_ready/scene2.mp4",
+        "seconds": 10.1,
+        "soundEnd": 10
+      }
     }
   }
 }
