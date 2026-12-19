@@ -165,7 +165,8 @@ export const ReelVideo: React.FC<{reel: Reel}> = ({reel}) => {
   // nature sound dips under the voice, and almost disappears under the recitation
   const duck = (sec: number) => {
     const s = tl.sounds.find((x) => x.file && sec >= x.at - 0.25 && sec <= x.at + x.seconds + 0.25);
-    return s ? (s.arabic ? 0.12 : 0.28) : 1;
+    // from reel 54 on, the recitation plays alone, with no nature sound under it at all
+    return s ? (s.arabic ? (reel.number >= 54 ? 0 : 0.12) : 0.28) : 1;
   };
   const sceneFrames = Math.round(tl.sceneSeconds * fps);
   const endFrom = Math.round(tl.endAt * fps);
