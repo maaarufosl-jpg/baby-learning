@@ -1815,6 +1815,13 @@
         "file": "audio/reel55/q4-1.mp3",
         "seconds": 10.84
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel55/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 4.7
+      }
     }
   }
 }
