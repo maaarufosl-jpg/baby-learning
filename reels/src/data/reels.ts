@@ -3590,6 +3590,97 @@ export const reels: Reel[] = [
     ],
     unsure: ['একটা আয়াতকে তিনটা ভিডিওতে ভাগ করা হয়েছে; প্রতিটা ভাগ শায়খের থামার জায়গায় কাটা, তবু শুনে নিশ্চিত হওয়া দরকার কোনো শব্দ কাটা পড়েনি', 'শায়খ মাঝের একটা অংশ দুবার পড়েছেন; পর্দায় লেখা একবারই আছে'],
   }),
+  geminiReel({
+    id: 'reel56',
+    theme: 'sky',
+    number: 56,
+    kind: 'ayah',
+    title: 'আকাশ আর পৃথিবী নিয়ে ভাবি',
+    parts: [
+      {lines: [{style: 'title', text: 'আকাশ আর পৃথিবী নিয়ে ভাবি'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'الَّذِينَ يَذْكُرُونَ اللّٰهَ قِيَامًا وَقُعُودًا\nوَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ\nفِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ'},
+          {style: 'source', text: 'সূরা আলে ইমরান, আয়াত ১৯১ (১ম অংশ)', delay: 2},
+        ],
+        // one ayah in two parts, cut at the qari's stop
+        quran: {ref: '3:191', words: [1, 12]},
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا\nسُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ'},
+          {style: 'source', text: 'সূরা আলে ইমরান, আয়াত ১৯১ (শেষ অংশ)', delay: 2},
+        ],
+        // the qari recites this dua twice; his second, complete recitation is used
+        quran: {ref: '3:191', words: [13, 21]},
+      },
+      {
+        lines: [
+          {style: 'body', text: 'যারা দাঁড়িয়ে, বসে আর শুয়ে আল্লাহকে স্মরণ করে, আর আসমান ও জমিনের সৃষ্টি নিয়ে ভাবে (আর বলে): হে আমাদের রব, তুমি এগুলো অকারণে সৃষ্টি করোনি। তুমি পবিত্র। তাই আমাদের আগুনের শাস্তি থেকে বাঁচাও।'},
+          {style: 'note', text: 'আয়াতের অর্থ', delay: 2},
+        ],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'আকাশ, পাহাড়, নদী দেখে আল্লাহকে মনে করি।'},
+          {style: 'note', text: 'এসো, আয়াতটা মুখস্থ করি', delay: 1.5},
+        ],
+      },
+    ],
+    // five Gemini clips; clips 1 and 5 carry Gemini's Bengali voice, clips 2–3 carry the qari's recitation (no nature sound under it), clip 4 only natural sound under the meaning
+    scenes: [
+      {
+        art: 'clouds-valley',
+        sound: 'wind',
+        look: 'সকালের আলোয় বিশাল নীল আকাশের নিচে সবুজ উপত্যকা, মেঘ ভেসে যাচ্ছে',
+        voice: 'এসো, আকাশ আর পৃথিবী দেখে আল্লাহকে মনে করার একটা আয়াত শিখি।',
+        prompt: veoVoice('A huge bright blue sky with soft white clouds drifting slowly over a wide green valley in clear morning light, fresh and open.', 'a soft breeze', 'এসো, আকাশ আর পৃথিবী দেখে আল্লাহকে মনে করার একটা আয়াত শিখি।'),
+        tint: ['#B8DCF4', '#22405A'],
+      },
+      {
+        art: 'aurora-night',
+        sound: 'night',
+        look: 'রাতের আকাশে তারা আর আকাশগঙ্গা ধীরে ঘুরছে, নিচে শান্ত পাহাড় (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('A clear night sky with the Milky Way and countless stars slowly turning above quiet dark mountains, deep blue and peaceful, awe-inspiring, not scary.', 'a very soft night breeze'),
+        tint: ['#A8CCEC', '#101828'],
+      },
+      {
+        art: 'river-valley',
+        sound: 'stream',
+        look: 'ভোরের আলোয় পাহাড়ের মাঝ দিয়ে বয়ে যাওয়া নদী, আকাশে সূর্য উঠছে (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('A wide river winding between green mountains at sunrise, the sky turning from pink to blue, soft light spreading over the land and water, calm and grand.', 'a softly flowing river'),
+        tint: ['#BCDEF2', '#203C50'],
+      },
+      {
+        art: 'snowy-pines',
+        sound: 'wind',
+        look: 'নীল আকাশের নিচে বরফঢাকা পাইন বন আর পাহাড়, ঝকঝকে রোদ (অর্থের সময়, কোনো কথা নেই)',
+        prompt: veo('Snow-covered pine trees and white mountains under a deep clear blue sky, bright sunlight sparkling on the snow, still and peaceful.', 'a gentle cold breeze'),
+        tint: ['#C4E2F6', '#243E58'],
+      },
+      {
+        art: 'bluehour-lake',
+        sound: 'water',
+        look: 'সন্ধ্যার নীল আলোয় শান্ত হ্রদ, পানিতে আকাশ আর পাহাড়ের ছায়া',
+        voice: 'আকাশ, পাহাড়, নদী দেখে আল্লাহকে মনে করি। আল্লাহ কিছুই অকারণে বানাননি।',
+        prompt: veoVoice('A calm lake at the blue hour after sunset, the soft blue and pink sky and the mountains reflected in the still water, peaceful and quiet.', 'very soft lapping water', 'আকাশ, পাহাড়, নদী দেখে আল্লাহকে মনে করি। আল্লাহ কিছুই অকারণে বানাননি।'),
+        tint: ['#C0DCF2', '#1C3048'],
+      },
+    ],
+    sources: ['সূরা আলে ইমরান ৩:১৯১ — الَّذِينَ يَذْكُرُونَ اللّٰهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ'],
+    checklist: [
+      'পুরো আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো (দুই ভাগে ভাগ করা, কিন্তু পুরো আয়াত আছে)',
+      'দুই ভাগের সীমানা (শব্দ ১–১২ / ১৩–২১) শায়খের থামার জায়গায় পড়েছে কি না; শায়খ দোয়ার অংশ দুবার পড়েছেন, দ্বিতীয়বারের পুরো তিলাওয়াত রাখা হয়েছে',
+      'অনুবাদ: যারা দাঁড়িয়ে, বসে ও শুয়ে আল্লাহকে স্মরণ করে এবং আসমান ও জমিনের সৃষ্টি নিয়ে চিন্তা করে (এবং বলে): হে আমাদের রব, আপনি এগুলো অনর্থক সৃষ্টি করেননি, আপনি পবিত্র, অতএব আমাদের আগুনের শাস্তি থেকে রক্ষা করুন।',
+      'বন্ধনীর "(আর বলে)" ঠিক আছে কি না (আরবিতে উহ্য)',
+      '"بَاطِلًا" কে "অকারণে" লেখা ঠিক আছে কি না',
+      'বাচ্চাদের জন্য শিক্ষা ("আকাশ, পাহাড়, নদী দেখে আল্লাহকে মনে করি। আল্লাহ কিছুই অকারণে বানাননি") ঠিক আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আলে ইমরান, আয়াত ১৯১',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['শায়খ দোয়ার অংশ (رَبَّنَا ... سُبْحَانَكَ) দুবার পড়েছেন; প্রথমবারেরটা বাদ দিয়ে দ্বিতীয়বারের পুরোটা (শেষ পর্যন্ত) রাখা হয়েছে', 'বন্ধনীর "(আর বলে)" আরবিতে উহ্য, বোঝার জন্য দেওয়া'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();

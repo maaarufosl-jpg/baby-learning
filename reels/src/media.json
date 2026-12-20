@@ -1848,5 +1848,17 @@
         "soundEnd": 7.1
       }
     }
+  },
+  "reel56": {
+    "audio": {
+      "2-1": {
+        "file": "audio/reel56/q2-1.mp3",
+        "seconds": 17.45
+      },
+      "3-1": {
+        "file": "audio/reel56/q3-1.mp3",
+        "seconds": 11.47
+      }
+    }
   }
 }
