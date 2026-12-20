@@ -79,7 +79,7 @@ Setting: a bright, cozy Bangladeshi living room on a sunny afternoon: a low roun
 
 Exactly three people in the whole video: Ma, ONE boy Umayer and ONE little girl Safa. Never show a second boy, a second girl, a copy or any other person.
 
-Action: Ma comes back to the low table smiling proudly, carrying a small bowl with one more big golden mango slice. She kneels on the left and gives the big slice to Umayer in the middle, gently patting his head. Umayer's face lights up with surprise and joy, and Safa on the right claps once happily with her mango in her hand. Ma speaks warmly. Keep the top right of the frame as plain cream wall.
+Action: Ma comes back to the low table smiling proudly, carrying a small bowl with one more big golden mango slice. She kneels on the left and gives the big slice to Umayer in the middle, gently patting his head. Umayer's face lights up with surprise and joy, and Safa on the right wiggles happily with her mango in her hand. Ma speaks warmly. Keep the top right of the frame as plain cream wall.
 
 Pronunciation: "MashaAllah" (Maa-shaa-al-laah).
 
