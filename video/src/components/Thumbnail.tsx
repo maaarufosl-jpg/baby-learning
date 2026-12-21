@@ -170,4 +170,5 @@ export const EPISODE_THUMBNAILS = [
   {number: 68, image: 'thumb/ep68-bg.jpg', line1: 'বাবা-মায়ের জন্য', line2: 'কী দোয়া করি?', corner: 'tr' as Corner},
   {number: 69, image: 'thumb/ep69-bg.jpg', line1: 'একটাই আমের টুকরো', line2: 'কে পাবে?', corner: 'tr' as Corner},
   {number: 70, image: 'thumb/ep70-bg.jpg', line1: 'সুস্থ থাকতে', line2: 'কী দোয়া করি?', corner: 'tr' as Corner},
+  {number: 71, image: 'thumb/ep71-bg.jpg', line1: 'ভালো নামাজি হতে', line2: 'কী দোয়া করি?', corner: 'tr' as Corner},
 ];
