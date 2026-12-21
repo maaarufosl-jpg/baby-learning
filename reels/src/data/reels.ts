@@ -3681,6 +3681,102 @@ export const reels: Reel[] = [
     ],
     unsure: ['শায়খ দোয়ার অংশ (رَبَّنَا ... سُبْحَانَكَ) দুবার পড়েছেন; প্রথমবারেরটা বাদ দিয়ে দ্বিতীয়বারের পুরোটা (শেষ পর্যন্ত) রাখা হয়েছে', 'বন্ধনীর "(আর বলে)" আরবিতে উহ্য, বোঝার জন্য দেওয়া'],
   }),
+  geminiReel({
+    id: 'reel57',
+    theme: 'gold',
+    number: 57,
+    kind: 'ayah',
+    title: 'পড়ো তোমার রবের নামে',
+    parts: [
+      {lines: [{style: 'title', text: 'পড়ো তোমার রবের নামে'}]},
+      {
+        lines: [
+          {style: 'arabic', text: 'بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ\nاقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝\nخَلَقَ الْإِنسَانَ مِنْ عَلَقٍ ۝'},
+          {style: 'source', text: 'সূরা আল-আলাক, আয়াত ১–২', delay: 2},
+        ],
+        // Bismillah, then the first five ayahs of the surah in two parts, ayah by ayah
+        quran: [{ref: '1:1'}, {ref: '96:1'}, {ref: '96:2'}],
+      },
+      {
+        lines: [
+          {style: 'arabic', text: 'اقْرَأْ وَرَبُّكَ الْأَكْرَمُ ۝\nالَّذِي عَلَّمَ بِالْقَلَمِ ۝\nعَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ ۝'},
+          {style: 'source', text: 'সূরা আল-আলাক, আয়াত ৩–৫', delay: 2},
+        ],
+        quran: [{ref: '96:3'}, {ref: '96:4'}, {ref: '96:5'}],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'পড়ো তোমার রবের নামে, যিনি সৃষ্টি করেছেন। তিনি মানুষকে সৃষ্টি করেছেন জমাট রক্ত থেকে। পড়ো, আর তোমার রব সবচেয়ে দয়ালু, যিনি কলমের সাহায্যে শিখিয়েছেন। তিনি মানুষকে শিখিয়েছেন যা সে জানত না।'},
+          {style: 'note', text: 'আয়াত ১–৫ এর অর্থ', delay: 2},
+        ],
+      },
+      {
+        lines: [
+          {style: 'body', text: 'আল্লাহ আমাদের শেখান।'},
+          {style: 'note', text: 'এসো, আয়াতগুলো মুখস্থ করি', delay: 1.5},
+        ],
+      },
+    ],
+    // five Gemini clips; clips 1 and 5 carry Gemini's Bengali voice, clips 2–3 carry the qari's recitation (no nature sound under it), clip 4 only natural sound under the meaning
+    scenes: [
+      {
+        art: 'sunrise-hills',
+        sound: 'wind',
+        look: 'ভোরের সোনালি আলো কুয়াশা মাখা পাহাড়ের ওপর ছড়িয়ে পড়ছে',
+        voice: 'এসো, পড়া আর শেখার কয়েকটা সুন্দর আয়াত শিখি।',
+        prompt: veoVoice('Golden sunrise light slowly spreading over misty rolling hills, the sky glowing warm gold, fresh and calm.', 'a soft morning breeze', 'এসো, পড়া আর শেখার কয়েকটা সুন্দর আয়াত শিখি।'),
+        tint: ['#F4D48C', '#3E3020'],
+      },
+      {
+        art: 'red-canyon',
+        sound: 'mountain-wind',
+        look: 'ভোরের আলোয় সোনালি হয়ে ওঠা নির্জন পাথুরে পাহাড়, পরিষ্কার আকাশ (তিলাওয়াতের সময়, কোনো কথা নেই)',
+        prompt: veo('Quiet rocky mountains glowing golden in the first light of dawn under a clear sky, the light slowly moving down the slopes, calm and still.', 'a low soft wind'),
+        tint: ['#F0CC84', '#382A1C'],
+      },
+      {
+        art: 'fajr-horizon',
+        sound: 'water',
+        look: 'শান্ত হ্রদের ওপর মেঘের ফাঁক দিয়ে সোনালি আলো নামছে (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই)',
+        prompt: veo('Warm golden light breaking through soft clouds over a calm lake in the early morning, the light shining on the still water, gentle and bright.', 'very soft lapping water'),
+        tint: ['#F2D090', '#30281E'],
+      },
+      {
+        art: 'golden-rice',
+        sound: 'wind',
+        look: 'বিকেলের সোনালি রোদে লম্বা ঘাসের মাঠ হালকা বাতাসে দুলছে (অর্থের সময়, কোনো কথা নেই)',
+        prompt: veo('A meadow of tall golden grass swaying softly in warm afternoon sunlight, soft hills behind under a clear sky, peaceful and wide.', 'a soft breeze through the grass'),
+        tint: ['#F6D898', '#44361E'],
+      },
+      {
+        art: 'two-trees-sunset',
+        sound: 'wind',
+        look: 'সূর্যাস্তের সোনালি আলোয় খোলা মাঠে একটা বড় গাছ',
+        voice: 'আল্লাহ আমাদের শেখান। এসো, মন দিয়ে পড়ি আর শিখি।',
+        prompt: veoVoice('One big old tree standing in an open field glowing in warm golden sunset light, soft clouds in the sky, calm and peaceful.', 'a gentle evening breeze', 'আল্লাহ আমাদের শেখান। এসো, মন দিয়ে পড়ি আর শিখি।'),
+        tint: ['#F8DA9C', '#463420'],
+      },
+    ],
+    sources: [
+      'সূরা আল-আলাক ৯৬:1 — اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ',
+      'সূরা আল-আলাক ৯৬:2 — خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ',
+      'সূরা আল-আলাক ৯৬:3 — اقْرَأْ وَرَبُّكَ الْأَكْرَمُ',
+      'সূরা আল-আলাক ৯৬:4 — الَّذِي عَلَّمَ بِالْقَلَمِ',
+      'সূরা আল-আলাক ৯৬:5 — عَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ',
+    ],
+    checklist: [
+      'শুরুতে বিসমিল্লাহর আরবি ও হরকত ঠিক আছে কি না (সূরার শুরু থেকে পড়া, তাই বিসমিল্লাহ)',
+      'পাঁচ আয়াতের আরবি ও হরকত মুসহাফের সাথে মিলানো',
+      'অনুবাদ: পড়ুন আপনার রবের নামে, যিনি সৃষ্টি করেছেন। সৃষ্টি করেছেন মানুষকে আলাক (জমাট রক্ত) থেকে। পড়ুন, আর আপনার রব মহা সম্মানিত (সবচেয়ে দয়ালু), যিনি কলমের সাহায্যে শিক্ষা দিয়েছেন। শিক্ষা দিয়েছেন মানুষকে যা সে জানত না।',
+      '"عَلَقٍ" কে "জমাট রক্ত" লেখা ঠিক আছে কি না (কিছু অনুবাদে "ঝুলে থাকা পিণ্ড")',
+      '"الْأَكْرَمُ" কে "সবচেয়ে দয়ালু" লেখা ঠিক আছে কি না (অনেক অনুবাদে "মহা সম্মানিত")',
+      'এটা সূরার শুধু প্রথম পাঁচ আয়াত; পুরো সূরা নয়, তা স্পষ্ট আছে কি না',
+      'Gemini-র বাংলা কণ্ঠ একটাই, ছোট ছেলের, আর ঠিক কথাগুলো বলেছে কি না (কণ্ঠে কোনো আরবি নেই)',
+      'সূত্র: সূরা আল-আলাক, আয়াত ১–৫',
+      'Gemini ভিডিওতে কোনো মানুষ, প্রাণী, পাখি, লেখা বা মিউজিক নেই',
+    ],
+    unsure: ['শুরুর বিসমিল্লাহ শায়খ মিশারির সূরা আল-ফাতিহার তিলাওয়াত (১:১) থেকে নেওয়া; এটা এই সূরার আয়াত নয়, তাই এর পাশে আয়াত চিহ্ন নেই', 'এগুলো প্রথম নাজিল হওয়া আয়াত বলে প্রসিদ্ধ, কিন্তু সেটা হাদিসের কথা, তাই রিলে বলা হয়নি', '"عَلَقٍ" এর অনুবাদে কয়েকটা মত আছে'],
+  }),
 ];
 // every drawn scene belongs to one reel only, so no two reels look alike
 const seen = new Map<string, string>();
