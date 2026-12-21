@@ -1859,6 +1859,13 @@
         "file": "audio/reel56/q3-1.mp3",
         "seconds": 11.47
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel56/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 6.5
+      }
     }
   }
 }
