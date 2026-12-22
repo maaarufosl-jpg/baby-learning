@@ -2816,18 +2816,12 @@ export const reels: Reel[] = [
       },
       {
         lines: [
-          {style: 'body', text: 'আল্লাহ তাঁর প্রিয় নবীকে বলছেন: সকালের আলোর কসম, আর রাতের কসম যখন তা শান্ত হয়ে চারদিক ঢেকে দেয়। তোমার রব তোমাকে ছেড়ে যাননি, তোমার ওপর অসন্তুষ্টও হননি। তোমার জন্য পরের জীবন আগের চেয়ে ভালো। আর তোমার রব তোমাকে এত দেবেন যে তুমি খুশি হয়ে যাবে।'},
-          {style: 'note', text: 'আয়াত ১–৫ এর অর্থ', delay: 2},
-        ],
-      },
-      {
-        lines: [
-          {style: 'body', text: 'তিনি কি তোমাকে এতিম পেয়ে আশ্রয় দেননি? তিনি তোমাকে পথ না জানা অবস্থায় পেয়ে পথ দেখিয়েছেন। তোমাকে অভাবী পেয়ে অভাব দূর করেছেন। তাই এতিমের সাথে কঠোর হয়ো না, যে কিছু চায় তাকে ধমক দিও না, আর তোমার রবের দেওয়া নিয়ামতের কথা বলো।'},
-          {style: 'note', text: 'আয়াত ৬–১১ এর অর্থ · এসো, সূরাটা মুখস্থ করি', delay: 2},
+          {style: 'body', text: 'আল্লাহ তাঁর প্রিয় নবীকে বলছেন: সকালের আলোর কসম, আর রাতের কসম যখন তা শান্ত হয়ে চারদিক ঢেকে দেয়। তোমার রব তোমাকে ছেড়ে যাননি, তোমার ওপর অসন্তুষ্টও হননি। তোমার জন্য পরের জীবন আগের চেয়ে ভালো। আর তোমার রব তোমাকে এত দেবেন যে তুমি খুশি হয়ে যাবে। তিনি কি তোমাকে এতিম পেয়ে আশ্রয় দেননি? তিনি তোমাকে পথ না জানা অবস্থায় পেয়ে পথ দেখিয়েছেন। তোমাকে অভাবী পেয়ে অভাব দূর করেছেন। তাই এতিমের সাথে কঠোর হয়ো না, যে কিছু চায় তাকে ধমক দিও না, আর তোমার রবের দেওয়া নিয়ামতের কথা বলো।'},
+          {style: 'note', text: 'সূরার অর্থ · এসো, সূরাটা মুখস্থ করি', delay: 2},
         ],
       },
     ],
-    // six Gemini clips; clips 1 and 6 carry Gemini's Bengali voice, clips 2–4 carry the qari's recitation, clip 5 only natural sound under the first half of the meaning
+    // five Gemini clips; clips 1 and 5 carry Gemini's Bengali voice, clips 2–4 carry the qari's recitation; the meaning shows only over the last voiced clip
     scenes: [
       {
         art: 'dawn-river',
@@ -2857,13 +2851,6 @@ export const reels: Reel[] = [
         look: 'সকালের আলোয় পাথরের ওপর দিয়ে বয়ে যাওয়া স্বচ্ছ ছোট্ট ঝরনা (তিলাওয়াতের তৃতীয় অংশ, কোনো কথা নেই)',
         prompt: veo('A small crystal-clear stream flowing gently over smooth round stones in soft morning light, green ferns along the banks, calm and fresh.', 'a gently babbling stream'),
         tint: ['#F0C8D0', '#2E2830'],
-      },
-      {
-        art: 'rose-garden',
-        sound: 'leaves',
-        look: 'ভোরের আলোয় শিশিরভেজা গোলাপি গোলাপ ফুল, হালকা বাতাসে দুলছে (অর্থের সময়, কোনো কথা নেই)',
-        prompt: veo('Soft pink roses covered in morning dew, swaying very gently in a light breeze, warm early sunlight behind them, close and calm.', 'a gentle breeze through leaves'),
-        tint: ['#F8CCD6', '#4C2836'],
       },
       {
         art: 'sunflower-field',

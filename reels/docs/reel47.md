@@ -1,6 +1,6 @@
 # রিল ৪৭: ছোট্ট সূরা: আদ-দুহা
 
-ধরন: ছোট আয়াত · দৈর্ঘ্য: প্রায় ৯১ সেকেন্ড · খাড়া ১০৮০×১৯২০ · ৬টি প্রকৃতির দৃশ্য
+ধরন: ছোট আয়াত · দৈর্ঘ্য: প্রায় ৮৪ সেকেন্ড · খাড়া ১০৮০×১৯২০ · ৫টি প্রকৃতির দৃশ্য
 
 ## পোস্টের ক্যাপশন (কপি করে রিলের বিবরণে দিন)
 
@@ -8,7 +8,7 @@
 ছোট্ট সূরা শিখি: সূরা আদ-দুহা, আল্লাহ কখনো তাঁর প্রিয় বান্দাকে ছেড়ে যান না ☀️ (সূরা আদ-দুহা, আয়াত ১–১১) #ছোট_সূরা #ছোট্ট_মুমিন #IslamicReels
 ```
 
-## Gemini ভিডিও (৬টি, প্রতিটি ৮ সেকেন্ড)
+## Gemini ভিডিও (৫টি, প্রতিটি ৮ সেকেন্ড)
 
 1. "ভিডিও ১" এর প্রম্পট পুরোটা কপি করে Gemini-তে দিন। ভিডিও খাড়া (9:16) রাখুন।
 2. ভিডিও তৈরি হলে চ্যাটে পাঠান, লিখুন: "রিল ৪৭, ভিডিও ১"।
@@ -39,13 +39,7 @@ PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel
 PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A small crystal-clear stream flowing gently over smooth round stones in soft morning light, green ferns along the banks, calm and fresh. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — a gently babbling stream. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
 ```
 
-### ভিডিও ৫: ভোরের আলোয় শিশিরভেজা গোলাপি গোলাপ ফুল, হালকা বাতাসে দুলছে (অর্থের সময়, কোনো কথা নেই)
-
-```
-PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. Soft pink roses covered in morning dew, swaying very gently in a light breeze, warm early sunlight behind them, close and calm. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. Audio: only natural sounds — a gentle breeze through leaves. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no logos, no watermark, no music, no voice, only natural sounds. Make it vertical 9:16, not landscape.
-```
-
-### ভিডিও ৬: নীল আকাশের নিচে উজ্জ্বল সূর্যমুখী ফুলের মাঠ
+### ভিডিও ৫: নীল আকাশের নিচে উজ্জ্বল সূর্যমুখী ফুলের মাঠ
 
 ```
 PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel), 8 seconds, photorealistic cinematic nature footage. A bright field of sunflowers facing the sun under a clear blue sky, the flowers swaying softly, warm and happy light. Very slow, calm camera movement. Soft natural light, peaceful mood, gentle colours. Keep the middle of the frame soft and uncluttered so text can be placed over it. NARRATOR VOICE: A YOUNG CHILD, a little boy about 8 years old, with a clearly childlike, high-pitched voice. NOT an adult man, NOT an adult woman. Audio: soft natural sounds (a soft summer breeze) and only ONE voice in the whole clip, a single narrator and never a second voice: a little Bangladeshi boy of about 8, with a small, sweet, high childlike voice, calm, warm and kind, smiling slightly, never an adult, man or woman, never robotic, speaking slowly and clearly in Bengali as a voiceover with no one on screen, starting after one second and saying exactly: "আল্লাহ কখনো আমাদের ভুলে যান না। এসো, আমরাও এতিম আর গরিবদের ভালোবাসি।" The same little boy says the whole line; no other voice speaks. Remember: the voice must sound like a small child. No people, no animals, no birds or insects visible, no faces, no hands, no buildings, no text, no subtitles, no logos, no watermark, no music. Make it vertical 9:16, not landscape.
@@ -61,8 +55,7 @@ PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel
 | ২ | সকালের সোনালি রোদ ধীরে ধীরে খোলা মাঠ আর পাহাড়ে ছড়িয়ে পড়ছে (তিলাওয়াতের সময়, কোনো কথা নেই) | ঘাসের ওপর বাতাস |
 | ৩ | শান্ত রাতে পাতলা মেঘের ফাঁকে চাঁদ, নিচে চুপচাপ হ্রদে চাঁদের আলো (তিলাওয়াতের দ্বিতীয় অংশ, কোনো কথা নেই) | শান্ত রাতের বাতাস |
 | ৪ | সকালের আলোয় পাথরের ওপর দিয়ে বয়ে যাওয়া স্বচ্ছ ছোট্ট ঝরনা (তিলাওয়াতের তৃতীয় অংশ, কোনো কথা নেই) | ছোট নদীর পানির শব্দ |
-| ৫ | ভোরের আলোয় শিশিরভেজা গোলাপি গোলাপ ফুল, হালকা বাতাসে দুলছে (অর্থের সময়, কোনো কথা নেই) | গাছের পাতার মৃদু শব্দ |
-| ৬ | নীল আকাশের নিচে উজ্জ্বল সূর্যমুখী ফুলের মাঠ | ঘাসের ওপর বাতাস |
+| ৫ | নীল আকাশের নিচে উজ্জ্বল সূর্যমুখী ফুলের মাঠ | ঘাসের ওপর বাতাস |
 
 ## পর্দায় ও কণ্ঠে যা থাকবে
 
@@ -95,11 +88,9 @@ PORTRAIT video, aspect ratio 9:16 (vertical, taller than wide, like a phone reel
 | ০:৫৭ | লেখা | সূরা আদ-দুহা, আয়াত ৯–১১ |
 | ০:৬০ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ৯৩:১০ |
 | ০:৬৭ | কুরআন | তিলাওয়াত (মিশারি রাশিদ আল-আফাসি): ৯৩:১১ |
-| ০:৭৩ | লেখা | আল্লাহ তাঁর প্রিয় নবীকে বলছেন: সকালের আলোর কসম, আর রাতের কসম যখন তা শান্ত হয়ে চারদিক ঢেকে দেয়। তোমার রব তোমাকে ছেড়ে যাননি, তোমার ওপর অসন্তুষ্টও হননি। তোমার জন্য পরের জীবন আগের চেয়ে ভালো। আর তোমার রব তোমাকে এত দেবেন যে তুমি খুশি হয়ে যাবে। |
-| ০:৭৫ | লেখা | আয়াত ১–৫ এর অর্থ |
-| ০:৮০ | লেখা | তিনি কি তোমাকে এতিম পেয়ে আশ্রয় দেননি? তিনি তোমাকে পথ না জানা অবস্থায় পেয়ে পথ দেখিয়েছেন। তোমাকে অভাবী পেয়ে অভাব দূর করেছেন। তাই এতিমের সাথে কঠোর হয়ো না, যে কিছু চায় তাকে ধমক দিও না, আর তোমার রবের দেওয়া নিয়ামতের কথা বলো। |
-| ০:৮২ | লেখা | আয়াত ৬–১১ এর অর্থ · এসো, সূরাটা মুখস্থ করি |
-| ০:৮৮ | শেষ | দৃশ্য মিলিয়ে যায়, শুধু "ছোট্ট মুমিন" নাম প্রায় দেড় সেকেন্ড |
+| ০:৭৩ | লেখা | আল্লাহ তাঁর প্রিয় নবীকে বলছেন: সকালের আলোর কসম, আর রাতের কসম যখন তা শান্ত হয়ে চারদিক ঢেকে দেয়। তোমার রব তোমাকে ছেড়ে যাননি, তোমার ওপর অসন্তুষ্টও হননি। তোমার জন্য পরের জীবন আগের চেয়ে ভালো। আর তোমার রব তোমাকে এত দেবেন যে তুমি খুশি হয়ে যাবে। তিনি কি তোমাকে এতিম পেয়ে আশ্রয় দেননি? তিনি তোমাকে পথ না জানা অবস্থায় পেয়ে পথ দেখিয়েছেন। তোমাকে অভাবী পেয়ে অভাব দূর করেছেন। তাই এতিমের সাথে কঠোর হয়ো না, যে কিছু চায় তাকে ধমক দিও না, আর তোমার রবের দেওয়া নিয়ামতের কথা বলো। |
+| ০:৭৫ | লেখা | সূরার অর্থ · এসো, সূরাটা মুখস্থ করি |
+| ০:৮১ | শেষ | দৃশ্য মিলিয়ে যায়, শুধু "ছোট্ট মুমিন" নাম প্রায় দেড় সেকেন্ড |
 
 পুরো সময় দৃশ্যের ওপর নরম অন্ধকার স্তর থাকবে, ওপরে ছোট লোগো। প্রকৃতির শব্দ বাজবে, কণ্ঠের সময় একটু কমে যাবে।
 

@@ -35,7 +35,8 @@ const lineStyle = (l: Line, T: Theme): React.CSSProperties => {
     case 'title':
       return {fontFamily: BN, fontWeight: 700, fontSize: 92, color: B.colors.text, lineHeight: 1.25};
     case 'body':
-      return {fontFamily: BN, fontWeight: 600, fontSize: 64, color: B.colors.text, lineHeight: 1.4};
+      // a long meaning (a whole surah over the last clip) gets a smaller size so it fits on one screen
+      return {fontFamily: BN, fontWeight: 600, fontSize: [...l.text].length > 330 ? 50 : [...l.text].length > 260 ? 56 : 64, color: B.colors.text, lineHeight: 1.4};
     case 'note':
       return {fontFamily: BN, fontWeight: 400, fontSize: 44, color: T.soft, lineHeight: 1.4};
     case 'source':
