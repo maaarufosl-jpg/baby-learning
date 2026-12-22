@@ -1942,5 +1942,21 @@
         "soundEnd": 8.2
       }
     }
+  },
+  "reel58": {
+    "audio": {
+      "2-1": {
+        "file": "audio/reel58/q2-1.mp3",
+        "seconds": 18.55
+      },
+      "3-1": {
+        "file": "audio/reel58/q3-1.mp3",
+        "seconds": 15.83
+      },
+      "4-1": {
+        "file": "audio/reel58/q4-1.mp3",
+        "seconds": 13.27
+      }
+    }
   }
 }
