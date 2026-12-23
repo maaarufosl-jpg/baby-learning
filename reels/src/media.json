@@ -1957,6 +1957,13 @@
         "file": "audio/reel58/q4-1.mp3",
         "seconds": 13.27
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel58/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 8.3
+      }
     }
   }
 }
