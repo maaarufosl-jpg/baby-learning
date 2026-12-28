@@ -106,7 +106,8 @@ const SceneLayer: React.FC<{reel: Reel; i: number; media: Media; seconds: number
         <OffthreadVideo
           src={staticFile(clip.file)}
           playbackRate={Math.min(1, Math.max(scene.voice ? 0.7 : 0.3, clip.seconds / need))}
-          volume={(f) => (loud ? 1 : 0.7) * duck(offset + f / fps)}
+          // from reel 54 on, a clip that carries the recitation plays with its own sound off for its whole length
+          volume={(f) => (reel.number >= 54 && !scene.voice ? 0 : (loud ? 1 : 0.7) * duck(offset + f / fps))}
           style={{width: '100%', height: '100%', objectFit: 'cover'}}
         />
       ) : (

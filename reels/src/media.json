@@ -2045,6 +2045,11 @@
         "file": "clips/reel59/_ready/scene4.mp4",
         "seconds": 10.1,
         "soundEnd": 7.7
+      },
+      "5": {
+        "file": "clips/reel59/_ready/scene5.mp4",
+        "seconds": 10.1,
+        "soundEnd": 7.2
       }
     }
   }
