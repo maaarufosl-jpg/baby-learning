@@ -2024,6 +2024,13 @@
         "file": "audio/reel59/q4-2.mp3",
         "seconds": 11.3
       }
+    },
+    "clips": {
+      "1": {
+        "file": "clips/reel59/_ready/scene1.mp4",
+        "seconds": 10.1,
+        "soundEnd": 6.2
+      }
     }
   }
 }
